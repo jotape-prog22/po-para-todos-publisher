@@ -1077,6 +1077,84 @@
       "ajuste": null,
       "resultado": null,
       "erro": null
+    },
+    {
+      "id": "2026-12-23-fome-optimus:post",
+      "pasta": "instagram/2026-12-23-fome-optimus",
+      "formato": "post",
+      "quando": "2026-12-23T12:00:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
+    },
+    {
+      "id": "2026-12-26-troca-de-rins:post",
+      "pasta": "instagram/2026-12-26-troca-de-rins",
+      "formato": "post",
+      "quando": "2026-12-26T12:00:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
+    },
+    {
+      "id": "2027-01-03-sddp-energia:post",
+      "pasta": "instagram/2027-01-03-sddp-energia",
+      "formato": "post",
+      "quando": "2027-01-03T12:00:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
+    },
+    {
+      "id": "2027-01-10-tabela-do-brasileirao:post",
+      "pasta": "instagram/2027-01-10-tabela-do-brasileirao",
+      "formato": "post",
+      "quando": "2027-01-10T12:00:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
+    },
+    {
+      "id": "2027-01-12-ambulancias:post",
+      "pasta": "instagram/2027-01-12-ambulancias",
+      "formato": "post",
+      "quando": "2027-01-12T12:00:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
+    },
+    {
+      "id": "2027-01-14-onibus-escolares-boston:post",
+      "pasta": "instagram/2027-01-14-onibus-escolares-boston",
+      "formato": "post",
+      "quando": "2027-01-14T12:00:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
     }
   ]
 }
