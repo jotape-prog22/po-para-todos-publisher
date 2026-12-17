@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { acharNavegador, ErroNavegador } from "../design-system/scripts/navegador.mjs";
 import { servir } from "../design-system/scripts/motion/servidor.mjs";
-import { renderizar, fotografar, argsVideo, abrirPlayer, ErroMotion } from "../design-system/scripts/motion/renderizar.mjs";
+import { renderizar, fotografar, argsVideo, tetoLivre, abrirPlayer, ErroMotion } from "../design-system/scripts/motion/renderizar.mjs";
 import { ErroMotion as ErroDoMotor } from "../design-system/motion/movimento.mjs";
 import { montarComposicao } from "../design-system/motion/composicao.mjs";
 import { validarCena } from "../design-system/motion/cenas/index.mjs";
@@ -19,6 +19,11 @@ test("argsVideo: com áudio usa o WAV; sem áudio, faixa muda", () => {
   const sem = argsVideo("/t/x.mp4", {});
   assert.ok(sem.includes("anullsrc=channel_layout=stereo:sample_rate=44100"));
   for (const par of [["-framerate", "30"], ["-c:v", "libx264"], ["-pix_fmt", "yuv420p"], ["-c:a", "aac"], ["-map", "1:a"]]) assert.ok(sem.some((a, j) => a === par[0] && sem[j + 1] === par[1]), par.join(" "));
+});
+
+test("tetoLivre: 12M no vídeo curto; no longo, o que cabe em 32 MB", () => {
+  assert.equal(tetoLivre(10), "12000k");
+  for (const s of [30, 45, 60, 90]) assert.ok((parseInt(tetoLivre(s)) * (s + 1) + 192 * s) * 1000 / 8 <= 32e6, `${s} s`);
 });
 
 const comp = (extra = {}) => montarComposicao([validarCena({ duracao: 3, kicker: "TESTE", titulo: "FUNÇÃO ÓTIMA", ...extra }, "cena", { formato: "reel" }).cena], { formato: "reel", usuario: "pesquisaoperacionalparatodos" });

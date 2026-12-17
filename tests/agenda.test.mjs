@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, writeFileSync, unlinkSync } from "node:fs";
+import { mkdtempSync, writeFileSync, unlinkSync, truncateSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { RAIZ, ErroAgenda, lerAgenda, gravarAgenda, formatosDaPasta, verificarPasta, pastaRelativa, adicionar, lerModelo, validarModelo, distribuir, mover, devidos, passouDaJanela, pastasLiberadas, reabrir, remover, statusTexto, ARQUIVO_MODELO, enfileirar, enviarAgenda, atualizarAgenda, configurarNuvem } from "../scripts/agenda.mjs";
@@ -53,6 +53,14 @@ test("verificarPasta(reel): corte passa; cenas exige checagem; falta o mp4", () 
   const p = criarPastaReel(raiz, "sem-mp4");
   unlinkSync(join(p, "reel.mp4"));
   assert.throws(() => verificarPasta(p, "reel"), erro(/reel\.mp4/));
+});
+
+test("verificarPasta(reel): arquivo grande demais para a API do GitHub é recusado antes de subir", () => {
+  const p = criarPastaReel(raizTemporaria(), "grande");
+  truncateSync(join(p, "reel.mp4"), 44e6);
+  assert.throws(() => verificarPasta(p, "reel"), erro(/44 MB/));
+  truncateSync(join(p, "reel.mp4"), 33e6);
+  assert.deepEqual(verificarPasta(p, "reel"), []);
 });
 
 test("verificarPasta(stories): sequência com sticker (manual) é recusada; sem checagem também", () => {

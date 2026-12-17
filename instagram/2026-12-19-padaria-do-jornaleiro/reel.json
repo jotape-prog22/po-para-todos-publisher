@@ -1,0 +1,727 @@
+{
+  "tipo": "historia",
+  "titulo": "Sobrou sonho de novo!",
+  "trilha": "tutorial-animado",
+  "planos": [
+    {
+      "fundo": "padaria",
+      "opcoes": {
+        "noite": true,
+        "sonhos": 6
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 520,
+          "y": 980,
+          "z": 1.1
+        },
+        {
+          "em": "f1.fim",
+          "x": 510,
+          "y": 985,
+          "z": 1.13,
+          "curva": "linear"
+        },
+        {
+          "em": "f1.fim+0.35",
+          "x": 545,
+          "y": 1000,
+          "z": 1.19
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "ze",
+          "x": 770,
+          "y": 1535,
+          "pose": "parado",
+          "humor": "neutro",
+          "olha": -0.6,
+          "acoes": [
+            {
+              "em": "f1:sonho",
+              "humor": "surpreso",
+              "olha": -0.8
+            },
+            {
+              "em": "f2",
+              "pose": "cintura",
+              "humor": "esperto",
+              "olha": -0.4
+            },
+            {
+              "em": "f2:propósito",
+              "giro": 0.07,
+              "olha": 0.1
+            }
+          ]
+        },
+        {
+          "quem": "cida",
+          "x": 250,
+          "pose": "apontar",
+          "humor": "irritado",
+          "olha": 0.7,
+          "acoes": [
+            {
+              "em": "f1:novo",
+              "pose": "duvida",
+              "pulo": 26
+            },
+            {
+              "em": "f2:propósito",
+              "pose": "cintura",
+              "humor": "surpreso"
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "texto": "SOBROU!",
+          "ate": "f1.fim",
+          "y": 440,
+          "tam": 170
+        },
+        {
+          "em": "f2:propósito",
+          "texto": "DE PROPÓSITO?",
+          "y": 385,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": 0,
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "cida",
+          "texto": "Zé, sobrou sonho de novo!"
+        },
+        {
+          "quem": "ze",
+          "texto": "É de propósito, Cida."
+        }
+      ]
+    },
+    {
+      "fundo": "padaria",
+      "opcoes": {
+        "noite": true,
+        "sonhos": 6
+      },
+      "cauda": 0.8,
+      "camera": [
+        {
+          "em": 0,
+          "x": 760,
+          "y": 1110,
+          "z": 1.6
+        },
+        {
+          "em": "f1:Mas-0.15",
+          "x": 745,
+          "y": 1120,
+          "z": 1.68,
+          "curva": "linear"
+        },
+        {
+          "em": "f1:Mas+0.35",
+          "x": 540,
+          "y": 960,
+          "z": 1.06
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "ze",
+          "x": 790,
+          "y": 1535,
+          "pose": "cintura",
+          "humor": "triste",
+          "olha": 0,
+          "acoes": [
+            {
+              "em": "f1:Mas",
+              "humor": "esperto",
+              "pose": "apontar",
+              "olha": -0.7
+            },
+            {
+              "em": "f1:conta+0.5",
+              "humor": "feliz",
+              "olha": -0.2,
+              "giro": -0.06
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "caderno",
+          "camada": "frente",
+          "x": 325,
+          "y": 860,
+          "linhas": [
+            [
+              "faz por",
+              "R$ 1",
+              "vermelho"
+            ],
+            [
+              "vende por",
+              "R$ 4",
+              "verde"
+            ]
+          ],
+          "marcos": [
+            "f1:Mas",
+            "f1:fez-0.1",
+            "f1:conta+0.1"
+          ]
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:fez",
+          "som": "caneta"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Parece desperdício. Mas o Zé fez a conta."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1:vale-0.2",
+          "z": 1.02,
+          "curva": "linear"
+        },
+        {
+          "em": "f1:vale+0.3",
+          "x": 548,
+          "y": 960,
+          "z": 1.05
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "gangorra",
+          "y": 1180,
+          "esquerda": {
+            "rotulo": "SOBROU",
+            "moedas": 1,
+            "valor": "−R$ 1"
+          },
+          "direita": {
+            "rotulo": "FALTOU",
+            "moedas": 3,
+            "valor": "−R$ 3"
+          },
+          "marcos": [
+            0,
+            "f1:sobra-0.15",
+            "f1:falta-0.15",
+            "f1:vale",
+            "f1:perde",
+            "f1:venda-0.1"
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0.1,
+          "texto": "O QUE DÓI MAIS?",
+          "y": 430,
+          "ate": "f1:E"
+        },
+        {
+          "em": "f1:vale",
+          "texto": "FALTAR!",
+          "y": 430,
+          "cor": "amarelo",
+          "tam": 170
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:falta+0.2",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Se sobra um sonho, ele perde o que gastou. Se falta, perde a venda. E a venda vale mais."
+        }
+      ]
+    },
+    {
+      "fundo": "padaria",
+      "opcoes": {
+        "noite": true,
+        "sonhos": 6
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 430,
+          "y": 960,
+          "z": 1.22
+        },
+        {
+          "em": "f1:duzentos",
+          "x": 540,
+          "y": 960,
+          "z": 1.02
+        },
+        {
+          "em": "f2.fim",
+          "x": 540,
+          "y": 960,
+          "z": 1.1,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "ze",
+          "x": 770,
+          "y": 1535,
+          "pose": "cintura",
+          "humor": "neutro",
+          "olha": -0.6,
+          "acoes": [
+            {
+              "em": "f1:duzentos+0.2",
+              "pose": "mao-na-cabeca",
+              "humor": "surpreso",
+              "olha": 0
+            },
+            {
+              "em": "f2:prejuízo",
+              "pose": "duvida",
+              "humor": "triste",
+              "olha": -0.2
+            }
+          ]
+        },
+        {
+          "quem": "cida",
+          "x": 250,
+          "pose": "apontar-cima",
+          "humor": "feliz",
+          "olha": 0.6,
+          "acoes": [
+            {
+              "em": "f1:duzentos",
+              "pose": "comemora",
+              "humor": "rindo",
+              "pulo": 50
+            },
+            {
+              "em": "f2:não",
+              "pose": "mao-na-cabeca",
+              "humor": "surpreso",
+              "olha": 0.2
+            },
+            {
+              "em": "f2:prejuízo",
+              "pose": "duvida",
+              "humor": "triste"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "fornada",
+          "camada": "frente",
+          "total": 200,
+          "marcos": [
+            "f1:duzentos",
+            "f2:vira"
+          ],
+          "extras": [
+            {
+              "em": "f2:prejuízo+0.35",
+              "x": 762,
+              "y": 560
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:duzentos",
+          "texto": "200?!",
+          "ate": "f2:demais",
+          "y": 420,
+          "cor": "amarelo",
+          "tam": 190
+        },
+        {
+          "em": "f2:prejuízo",
+          "texto": "PREJUÍZO!",
+          "y": 420
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:duzentos",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "cida",
+          "texto": "Então faz logo duzentos!"
+        },
+        {
+          "quem": "narrador",
+          "texto": "Aí também não. Sobra demais vira prejuízo."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "marinho"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.05,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "jornal",
+          "y": 862,
+          "manchete": [
+            "O PROBLEMA DO",
+            "JORNALEIRO"
+          ],
+          "linha": "Quantos comprar pra hoje?",
+          "marcos": [
+            0,
+            "f1:operacional",
+            0.45
+          ]
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:problema",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na pesquisa operacional, é o problema do jornaleiro."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "cauda": 0.9,
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.02,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "gangorra",
+          "y": 1180,
+          "esquerda": {
+            "rotulo": "SOBRAR",
+            "moedas": 1,
+            "valor": "dói 1×"
+          },
+          "direita": {
+            "rotulo": "FALTAR",
+            "moedas": 3,
+            "valor": "dói 3×"
+          },
+          "marcos": [
+            -1,
+            -0.2,
+            "f1:Faltar",
+            "f1:vezes"
+          ],
+          "ate": "f1:Então-0.15"
+        },
+        {
+          "tipo": "dias",
+          "marcos": [
+            "f1:Então-0.05",
+            "f1:Então+0.25",
+            "f1:ter",
+            "f1:suficiente+0.3",
+            "f1:em+0.1",
+            "f1:de",
+            "f1:quatro"
+          ]
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:quatro",
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Faltar dói três vezes mais que sobrar. Então o certo é ter sonho suficiente em três de cada quatro dias."
+        }
+      ]
+    },
+    {
+      "fundo": "padaria",
+      "opcoes": {
+        "sonhos": 0,
+        "dia": 4,
+        "acabou": {
+          "em": "f1:sonho"
+        }
+      },
+      "cauda": 0.5,
+      "camera": [
+        {
+          "em": 0,
+          "x": 540,
+          "y": 970,
+          "z": 1.04
+        },
+        {
+          "em": "f1:cadê",
+          "x": 500,
+          "y": 985,
+          "z": 1.14
+        },
+        {
+          "em": "f2",
+          "x": 560,
+          "y": 985,
+          "z": 1.2
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "ze",
+          "x": 770,
+          "y": 1535,
+          "pose": "acenar",
+          "humor": "feliz",
+          "olha": -0.6,
+          "acoes": [
+            {
+              "em": "f1:sonho",
+              "pose": "barriga",
+              "humor": "neutro",
+              "olha": 0.5
+            },
+            {
+              "em": "f2-0.25",
+              "humor": "esperto",
+              "olha": -0.5
+            },
+            {
+              "em": "f2:quarto",
+              "pose": "duvida",
+              "humor": "esperto",
+              "giro": 0.08
+            }
+          ]
+        },
+        {
+          "quem": "cida",
+          "x": -160,
+          "pose": "acenar",
+          "humor": "feliz",
+          "olha": 0.7,
+          "acoes": [
+            {
+              "em": 0,
+              "x": 250,
+              "dur": 0.75
+            },
+            {
+              "em": "f1:cadê-0.1",
+              "pose": "apontar",
+              "humor": "surpreso"
+            },
+            {
+              "em": "f1.fim",
+              "pose": "duvida",
+              "humor": "duvida"
+            },
+            {
+              "em": "f2:quarto",
+              "humor": "irritado",
+              "pose": "cintura"
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f2:quarto",
+          "texto": "QUARTO DIA!",
+          "y": 385,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:sonho",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "cida",
+          "texto": "Zé… cadê o meu sonho?",
+          "pausa": 0.35
+        },
+        {
+          "quem": "ze",
+          "texto": "Hoje é o quarto dia.",
+          "pausa": 0.5
+        }
+      ]
+    },
+    {
+      "fundo": "padaria",
+      "opcoes": {
+        "sonhos": 0,
+        "dia": 4,
+        "acabou": {
+          "em": -1
+        }
+      },
+      "corte": "seco",
+      "camera": [
+        {
+          "em": 0,
+          "x": 400,
+          "y": 1010,
+          "z": 1.3
+        },
+        {
+          "em": "f1:sempre",
+          "x": 540,
+          "y": 965,
+          "z": 1.1
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "ze",
+          "x": 770,
+          "y": 1535,
+          "pose": "cintura",
+          "humor": "esperto",
+          "olha": -0.3,
+          "acoes": [
+            {
+              "em": "f1:sempre",
+              "pose": "duvida",
+              "humor": "rindo",
+              "giro": -0.08,
+              "olha": 0
+            }
+          ]
+        },
+        {
+          "quem": "cida",
+          "x": 250,
+          "pose": "cintura",
+          "humor": "irritado",
+          "olha": 0.6,
+          "acoes": [
+            {
+              "em": "f1:quem",
+              "olha": 0,
+              "humor": "irritado",
+              "pulo": 24
+            },
+            {
+              "em": "f1:sempre",
+              "pose": "bracos",
+              "olha": -0.4
+            },
+            {
+              "em": "f1:demais",
+              "olha": 0.5,
+              "giro": 0.06
+            }
+          ]
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Manda pra quem sempre faz comida demais."
+        }
+      ]
+    }
+  ],
+  "legenda": {
+    "gancho": "Por que a padaria deixa sobrar sonho de propósito?",
+    "corpo": "Sonho que sobra dá prejuízo. Sonho que falta dá mais: o freguês vai embora e a venda vai junto.\n\nOs números do vídeo são um exemplo. O Zé gasta R$ 1 em cada sonho e vende por R$ 4. Se sobra um, perde R$ 1. Se falta um, deixa de ganhar R$ 3. A conta 3 ÷ (3 + 1) dá 75%: ele faz uma quantidade que atende todo mundo em 3 de cada 4 dias.\n\nÉ o problema do jornaleiro, que precisa decidir quantos jornais comprar antes de saber quantos vai vender. Vale para pão, marmita e qualquer coisa que estraga.",
+    "hashtags_tema": [
+      "#ProblemaDoJornaleiro",
+      "#Estoque",
+      "#Padaria",
+      "#Matematica"
+    ]
+  },
+  "youtube": {
+    "titulo": "A padaria faz doce pra SOBRAR (e está certa) #shorts",
+    "descricao": "Por que a padaria deixa sobrar sonho de propósito?\n\nSonho que sobra dá prejuízo. Sonho que falta dá mais: o freguês vai embora e a venda vai junto.\n\nOs números do vídeo são um exemplo. O Zé gasta R$ 1 em cada sonho e vende por R$ 4. Se sobra um, perde R$ 1. Se falta um, deixa de ganhar R$ 3. A conta 3 ÷ (3 + 1) dá 75%: ele faz uma quantidade que atende todo mundo em 3 de cada 4 dias.\n\nÉ o problema do jornaleiro, que precisa decidir quantos jornais comprar antes de saber quantos vai vender. Vale para pão, marmita e qualquer coisa que estraga.\n\n🎙️ Personagens desenhados e vozes geradas por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #ProblemaDoJornaleiro #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "problema do jornaleiro",
+      "newsvendor",
+      "estoque",
+      "padaria",
+      "matemática",
+      "UNIRIO"
+    ]
+  }
+}

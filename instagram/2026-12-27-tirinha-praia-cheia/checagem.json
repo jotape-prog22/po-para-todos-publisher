@@ -1,0 +1,27 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "card 5",
+      "texto": "Quando todo mundo confia na mesma previsão, a previsão falha.",
+      "tipo": "fonte",
+      "fonte": "https://ocw.tudelft.nl/wp-content/uploads/ElFarolArtur1994.pdf",
+      "resultado": "confirmada",
+      "como": "Li o artigo: 'any commonalty of expectations gets broken up: if all believe few will go, all will go. But this would invalidate that belief. Similarly, if all believe most will go, nobody will go, invalidating that belief.' É exatamente a situação da tirinha."
+    },
+    {
+      "onde": "card 5",
+      "texto": "O economista Brian Arthur descreveu isso em 1994, com um bar que lotava.",
+      "tipo": "fonte",
+      "fonte": "https://ocw.tudelft.nl/wp-content/uploads/ElFarolArtur1994.pdf",
+      "resultado": "confirmada",
+      "como": "Capa do PDF: American Economic Review, vol. 84, n. 2, maio de 1994, p. 406-411, autor W. Brian Arthur (Santa Fe Institute). O bar é o El Farol, em Santa Fe; a noite é boa se houver menos de 60 das 100 pessoas."
+    },
+    {
+      "onde": "cards 1 a 4",
+      "texto": "Todos às sete: praia cheia às sete e vazia às dez.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Refeito em Python com a regra do artigo (100 pessoas, limite de 60): se todos preveem 20, vão 100; se todos preveem 90, vão 0. As duas previsões se desmentem. Horários e praia são da história."
+    }
+  ]
+}

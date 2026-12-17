@@ -1,0 +1,54 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "plano 2",
+      "texto": "O violão, sozinho, come mais da metade da mala (6 de 10 espaços).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história: 6 ÷ 10 = 60%, mais que a metade (5 espaços). No desenho, o violão cobre 3 × 2 = 6 dos 5 × 2 = 10 quadradinhos."
+    },
+    {
+      "onde": "plano 3",
+      "texto": "Depois entrou o tênis, e não coube mais nada. O casaco e a toalha ficaram de fora.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Conta: pela ordem de preferência, violão (6 espaços) entra; casaco (5) não cabe nos 4 que sobram; tênis (3) entra, total 9 de 10; a toalha (2) não cabe no 1 que resta. Nota 10 + 5 = 15."
+    },
+    {
+      "onde": "plano 4",
+      "texto": "Sem o violão: casaco, tênis e toalha. Cabe tudo, e vale mais (10 espaços, nota 17).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "5 + 3 + 2 = 10 espaços e 8 + 5 + 4 = 17 de nota, contra 15. Outro caminho: script com as 16 combinações; 11 cabem em 10 espaços, a maior nota é 17 e só esta combinação chega lá (a segunda melhor é violão + tênis, 15). As três peças também se encaixam de verdade na grade desenhada."
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Na pesquisa operacional, é o problema da mochila.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li as notas de aula da professora Marina Andretta (ICMC-USP): cada objeto tem valor e peso, a mochila tem capacidade, e 'o objetivo do problema é encontrar uma coleção de objetos mais valiosa possível que respeite a capacidade da mochila'.",
+      "fonte": "https://sites.icmc.usp.br/andretta/ensino/aulas/sme0216-5826-2-15/aula5-mochila.pdf"
+    },
+    {
+      "onde": "plano 5",
+      "texto": "O melhor conjunto nem sempre leva o item favorito.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Basta um exemplo, e a própria história é um: entre as 16 combinações, a única com nota 17 não tem o violão (nota 10, a maior). Somar as notas supõe que o valor de cada coisa não depende das outras, hipótese do problema clássico."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Com quatro coisas, dá pra testar tudo: 16 malas (11 cabem, 5 não).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Cada coisa vai ou não vai: 2 × 2 × 2 × 2 = 16, contando a mala vazia. Script listou as 16 com itertools; 5 passam de 10 espaços: violão+casaco 11, violão+casaco+tênis 14, violão+casaco+toalha 13, violão+tênis+toalha 11 e as quatro juntas 16."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Com quarenta, já passa de um trilhão de malas (1.099.511.627.776).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "2 elevado a 40 = 1.099.511.627.776 (python). Outro caminho: 2^10 = 1.024, e 1.024^4 = 1.099.511.627.776, acima de 1 trilhão. Conta todas as combinações, inclusive as que não cabem. Não quer dizer que o problema seja insolúvel: há métodos que evitam testar tudo."
+    }
+  ]
+}

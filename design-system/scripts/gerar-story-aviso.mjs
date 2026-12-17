@@ -10,6 +10,7 @@ import { join, resolve, relative, dirname } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { ehErroDoPipeline, validarCenas, gravarComposicao, LIMITES, USUARIO } from "./gerar-story-video.mjs";
 import { montarComposicao } from "../motion/composicao.mjs";
+import { ehDoElenco, composicaoDoAvisoElenco } from "./cards-elenco.mjs";
 import { verComposicoes } from "./motion/ver.mjs";
 
 const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
@@ -43,6 +44,7 @@ export function cenaDoAviso(cards) {
 }
 
 export function composicaoDoAviso(cards) {
+  if (ehDoElenco(cards?.tipo)) return composicaoDoAvisoElenco(cards, { usuario: USUARIO });   // tirinha e colinha: a cena da capa, animada
   const [cena] = validarCenas([cenaDoAviso(cards)]);
   return montarComposicao([cena], { formato: "story", semSticker: true, usuario: USUARIO });
 }

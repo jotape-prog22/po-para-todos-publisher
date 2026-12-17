@@ -1,0 +1,49 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "plano 3",
+      "texto": "Custa R$ 1 e vende a R$ 4: sobrar custa 1, faltar custa 3 (a margem perdida).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história. Custo de sobra Co = custo = 1; custo de falta Cu = preço − custo = 3. Mesma definição em MIT 15.772 (underage cost = p − c) e na Wikipedia (Newsvendor model). Pressupõe que o sonho que sobra não vale nada.",
+      "fonte": "https://ocw.mit.edu/courses/15-772j-d-lab-supply-chains-fall-2014/6952be57b43aa185119c6f114908bcc5_MIT15_772JF14_Newsboy.pdf"
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Na pesquisa operacional, é o problema do jornaleiro.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li a dissertação da UNESP: 'O Problema do Jornaleiro é um problema clássico da literatura sobre otimização sob [incerteza]…', com o jornaleiro decidindo quantos jornais comprar antes de saber a demanda. Em inglês: newsvendor/newsboy.",
+      "fonte": "https://repositorio.unesp.br/bitstreams/6adbc616-d655-46b9-b2fa-944ca20f1389/download"
+    },
+    {
+      "onde": "plano 6",
+      "texto": "A razão crítica é Cu/(Cu+Co) = 3/(3+1) = 75%, e a quantidade ótima é o quantil da demanda nesse nível.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li o PDF do MIT 15.772: escolhe-se o primeiro Q tal que F(Q) ≥ underage/(underage+overage). Na Wikipedia a condição aparece como F(q*) = (p−c)/p, igual a 3/4 aqui, e o ponto é máximo global.",
+      "fonte": "https://ocw.mit.edu/courses/15-772j-d-lab-supply-chains-fall-2014/6952be57b43aa185119c6f114908bcc5_MIT15_772JF14_Newsboy.pdf"
+    },
+    {
+      "onde": "plano 6",
+      "texto": "3 ÷ (3+1) = 75%.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história. Caminho 1, conta direta: 3/4 = 0,75. Caminho 2, simulação em python do lucro 4·min(Q,D) − 1·Q com 100 mil dias: demanda uniforme 0–100 deu Q* = 75, com P(D≤Q*) = 75,2%; demanda Poisson(50) deu Q* = 55 (P = 78%, efeito de demanda discreta: primeiro Q com F ≥ 75%). Em todos os casos o nível ótimo é o do quantil de 75%."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Faltar dói três vezes mais que sobrar.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história: custo de falta 3 contra custo de sobra 1, razão de 3 para 1."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Então o certo é ter sonho suficiente em três de cada quatro dias.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Frase já reescrita. A probabilidade de a demanda caber no estoque, no ponto ótimo, é 3/(3+1) = 75%: em média, falta sonho em 1 de cada 4 dias. Confirmado pela fórmula e por simulação."
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "tipo": "tirinha",
+  "cor": "azul",
+  "cards": [
+    {
+      "tipo": "quadros",
+      "titulo": [
+        "SEU ZÉ ABRIU",
+        "MAIS UM CAIXA"
+      ],
+      "quadros": [
+        {
+          "fundo": "padaria",
+          "opcoes": {
+            "sonhos": 6
+          },
+          "camera": {
+            "x": 530,
+            "y": 1110,
+            "z": 0.84
+          },
+          "elenco": [
+            {
+              "quem": "ze",
+              "x": 830,
+              "y": 1535,
+              "pose": "apontar-cima",
+              "humor": "surpreso",
+              "olha": -0.6
+            },
+            {
+              "quem": "cida",
+              "x": 300,
+              "y": 1600,
+              "pose": "cintura",
+              "humor": "cansado",
+              "olha": 0.7
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "gente",
+              "pessoas": [
+                {
+                  "i": 1,
+                  "x": 110,
+                  "y": 1585,
+                  "olha": 0.8,
+                  "pose": "celular",
+                  "humor": "cansado"
+                },
+                {
+                  "i": 4,
+                  "x": -60,
+                  "y": 1580,
+                  "olha": 0.8,
+                  "pose": "bracos",
+                  "humor": "irritado"
+                }
+              ]
+            },
+            {
+              "tipo": "registradora",
+              "camada": "frente",
+              "x": 600,
+              "y": 1186,
+              "rotulo": "CAIXA"
+            },
+            {
+              "tipo": "gente",
+              "camada": "frente",
+              "pessoas": [
+                {
+                  "i": 6,
+                  "x": 20,
+                  "y": 1910,
+                  "olha": 0.7,
+                  "pose": "mao-na-cabeca",
+                  "humor": "irritado"
+                },
+                {
+                  "i": 9,
+                  "x": 560,
+                  "y": 1940,
+                  "olha": -0.8,
+                  "pose": "cintura",
+                  "humor": "cansado"
+                },
+                {
+                  "i": 3,
+                  "x": 790,
+                  "y": 1930,
+                  "olha": -0.8,
+                  "pose": "bracos",
+                  "humor": "duvida"
+                },
+                {
+                  "i": 12,
+                  "x": 1020,
+                  "y": 1945,
+                  "olha": -0.8,
+                  "pose": "celular",
+                  "humor": "neutro"
+                }
+              ]
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "ze",
+              "texto": "Que fila! Vou abrir mais um caixa.",
+              "x": 330,
+              "y": 420,
+              "larg": 480
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quadros",
+      "quadros": [
+        {
+          "fundo": "padaria",
+          "opcoes": {
+            "sonhos": 6
+          },
+          "camera": {
+            "x": 530,
+            "y": 1090,
+            "z": 0.86
+          },
+          "narracao": "Uma semana depois",
+          "elenco": [
+            {
+              "quem": "ze",
+              "x": 730,
+              "y": 1535,
+              "pose": "bracos",
+              "humor": "neutro",
+              "olha": -0.6
+            },
+            {
+              "quem": "leo",
+              "x": 1030,
+              "y": 1535,
+              "pose": "parado",
+              "humor": "neutro",
+              "olha": -0.6
+            },
+            {
+              "quem": "cida",
+              "x": 290,
+              "y": 1600,
+              "pose": "duvida",
+              "humor": "irritado",
+              "olha": 0.7
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "gente",
+              "pessoas": [
+                {
+                  "i": 1,
+                  "x": 100,
+                  "y": 1585,
+                  "olha": 0.8,
+                  "pose": "celular",
+                  "humor": "cansado"
+                },
+                {
+                  "i": 4,
+                  "x": -60,
+                  "y": 1580,
+                  "olha": 0.8,
+                  "pose": "bracos",
+                  "humor": "irritado"
+                }
+              ]
+            },
+            {
+              "tipo": "registradora",
+              "camada": "frente",
+              "x": 575,
+              "y": 1186,
+              "rotulo": "CAIXA 1"
+            },
+            {
+              "tipo": "registradora",
+              "camada": "frente",
+              "x": 880,
+              "y": 1186,
+              "rotulo": "CAIXA 2"
+            },
+            {
+              "tipo": "gente",
+              "camada": "frente",
+              "pessoas": [
+                {
+                  "i": 6,
+                  "x": 20,
+                  "y": 1930,
+                  "olha": 0.7,
+                  "pose": "mao-na-cabeca",
+                  "humor": "irritado"
+                },
+                {
+                  "i": 9,
+                  "x": 560,
+                  "y": 1960,
+                  "olha": -0.8,
+                  "pose": "cintura",
+                  "humor": "cansado"
+                },
+                {
+                  "i": 3,
+                  "x": 790,
+                  "y": 1950,
+                  "olha": -0.8,
+                  "pose": "bracos",
+                  "humor": "duvida"
+                },
+                {
+                  "i": 12,
+                  "x": 1020,
+                  "y": 1965,
+                  "olha": -0.8,
+                  "pose": "celular",
+                  "humor": "neutro"
+                }
+              ]
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "cida",
+              "texto": "Dois caixas, e a fila continua igual.",
+              "x": 330,
+              "y": 290,
+              "larg": 520
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quadros",
+      "quadros": [
+        {
+          "fundo": "padaria",
+          "opcoes": {
+            "sonhos": 6
+          },
+          "camera": {
+            "x": 560,
+            "y": 1020,
+            "z": 0.92
+          },
+          "elenco": [
+            {
+              "quem": "ze",
+              "x": 735,
+              "y": 1535,
+              "pose": "ombros",
+              "humor": "surpreso",
+              "olha": -0.3
+            },
+            {
+              "quem": "leo",
+              "x": 1030,
+              "y": 1535,
+              "pose": "barriga",
+              "humor": "cansado",
+              "olha": 0.2
+            },
+            {
+              "quem": "cida",
+              "x": 270,
+              "y": 1600,
+              "pose": "apontar",
+              "humor": "esperto",
+              "olha": 0.8
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "registradora",
+              "camada": "frente",
+              "x": 580,
+              "y": 1186,
+              "rotulo": "CAIXA 1",
+              "visor": "z z z"
+            },
+            {
+              "tipo": "registradora",
+              "camada": "frente",
+              "x": 890,
+              "y": 1186,
+              "rotulo": "CAIXA 2",
+              "visor": "z z z"
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "cida",
+              "texto": "Zé, os dois estão parados.",
+              "x": 270,
+              "y": 180,
+              "larg": 400
+            },
+            {
+              "quem": "ze",
+              "texto": "Parados por quê?",
+              "x": 800,
+              "y": 130,
+              "larg": 420
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quadros",
+      "quadros": [
+        {
+          "fundo": "padaria",
+          "camera": {
+            "x": 540,
+            "y": 1090,
+            "z": 1
+          },
+          "narracao": "Todo mundo esperando o pão.",
+          "elenco": [
+            {
+              "quem": "ze",
+              "x": 210,
+              "y": 1640,
+              "pose": "mao-na-cabeca",
+              "humor": "surpreso",
+              "olha": 0.8
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "forno",
+              "x": 740,
+              "y": 1470,
+              "paes": 4
+            },
+            {
+              "tipo": "gente",
+              "camada": "frente",
+              "pessoas": [
+                {
+                  "i": 4,
+                  "x": 70,
+                  "y": 2030,
+                  "olha": 0.9,
+                  "humor": "surpreso"
+                },
+                {
+                  "i": 1,
+                  "x": 330,
+                  "y": 2070,
+                  "olha": 0.9,
+                  "humor": "duvida"
+                },
+                {
+                  "i": 9,
+                  "x": 600,
+                  "y": 2080,
+                  "olha": 0.4,
+                  "humor": "surpreso"
+                },
+                {
+                  "i": 3,
+                  "x": 860,
+                  "y": 2070,
+                  "olha": -0.5,
+                  "humor": "cansado"
+                },
+                {
+                  "quem": "cida",
+                  "x": 1080,
+                  "y": 2030,
+                  "olha": -0.7,
+                  "humor": "esperto"
+                }
+              ]
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "ze",
+              "texto": "Ih. É o forno.",
+              "x": 330,
+              "y": 230,
+              "larg": 420
+            }
+          ],
+          "opcoes": {
+            "balcao": false
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "conceito",
+      "titulo": "GARGALO",
+      "cor": "azulEscuro",
+      "texto": "A fila anda no ritmo da etapa *mais lenta*. Melhorar qualquer outra não muda nada. Antes de gastar, *ache a sua*.",
+      "elenco": [
+        {
+          "quem": "ze",
+          "x": 270,
+          "y": 1290,
+          "escala": 1.15,
+          "pose": "duvida",
+          "humor": "surpreso",
+          "olha": 0.7
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "garrafa",
+          "x": 760,
+          "y": 790,
+          "escala": 0.92
+        }
+      ]
+    }
+  ],
+  "aviso": {
+    "camera": {
+      "x": 530,
+      "y": 1050
+    }
+  }
+}

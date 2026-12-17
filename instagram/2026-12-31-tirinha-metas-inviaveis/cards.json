@@ -1,0 +1,243 @@
+{
+  "tipo": "tirinha",
+  "cor": "azulEscuro",
+  "cards": [
+    {
+      "tipo": "quadros",
+      "titulo": [
+        "AS METAS",
+        "DO LÉO"
+      ],
+      "quadros": [
+        {
+          "fundo": "praia",
+          "opcoes": {
+            "noite": true,
+            "fogos": 1
+          },
+          "camera": {
+            "x": 540,
+            "y": 1080,
+            "z": 0.98
+          },
+          "elenco": [
+            {
+              "quem": "leo",
+              "x": 360,
+              "y": 1600,
+              "escala": 1.3,
+              "pose": "comemora",
+              "humor": "rindo",
+              "olha": 0.4
+            },
+            {
+              "quem": "bia",
+              "x": 790,
+              "y": 1600,
+              "escala": 1.2,
+              "pose": "bracos",
+              "humor": "duvida",
+              "olha": -0.6
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "leo",
+              "texto": "Ano que vem, vou fazer *TUDO*.",
+              "x": 640,
+              "y": 420,
+              "larg": 520
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quadros",
+      "quadros": [
+        {
+          "fundo": "praia",
+          "opcoes": {
+            "noite": true,
+            "fogos": 1
+          },
+          "camera": {
+            "x": 540,
+            "y": 1080,
+            "z": 1
+          },
+          "elenco": [
+            {
+              "quem": "leo",
+              "x": 830,
+              "y": 1620,
+              "escala": 1.3,
+              "pose": "apontar",
+              "humor": "esperto",
+              "olha": -0.6
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "metas",
+              "modo": "lista",
+              "camada": "frente",
+              "x": 360,
+              "y": 640,
+              "escala": 1.12,
+              "giro": -2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quadros",
+      "quadros": [
+        {
+          "fundo": "praia",
+          "opcoes": {
+            "noite": true,
+            "fogos": 1
+          },
+          "camera": {
+            "x": 540,
+            "y": 1070,
+            "z": 1
+          },
+          "elenco": [
+            {
+              "quem": "bia",
+              "x": 290,
+              "y": 1600,
+              "escala": 1.3,
+              "pose": "apontar-cima",
+              "humor": "duvida",
+              "olha": 0.6
+            },
+            {
+              "quem": "leo",
+              "x": 800,
+              "y": 1600,
+              "escala": 1.3,
+              "pose": "duvida",
+              "humor": "feliz",
+              "olha": -0.5
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "bia",
+              "texto": "Léo, isso dá *vinte e nove* horas.",
+              "x": 400,
+              "y": 170,
+              "larg": 520
+            },
+            {
+              "quem": "leo",
+              "texto": "E daí?",
+              "x": 860,
+              "y": 215,
+              "larg": 400,
+              "tam": 72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quadros",
+      "quadros": [
+        {
+          "fundo": "praia",
+          "opcoes": {
+            "noite": true
+          },
+          "camera": {
+            "x": 540,
+            "y": 1030,
+            "z": 0.86
+          },
+          "elenco": [
+            {
+              "quem": "bia",
+              "x": 105,
+              "y": 1640,
+              "escala": 1.2,
+              "pose": "bracos",
+              "humor": "esperto",
+              "olha": 0.6
+            },
+            {
+              "quem": "leo",
+              "x": 985,
+              "y": 1640,
+              "escala": 1.2,
+              "pose": "mao-na-cabeca",
+              "humor": "triste",
+              "olha": -0.4
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "metas",
+              "modo": "pilha",
+              "x": 540,
+              "y": 1640,
+              "escala": 1.08,
+              "u": 27
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "bia",
+              "texto": "O dia tem *vinte e quatro*.",
+              "x": 400,
+              "y": 150,
+              "larg": 640
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "conceito",
+      "titulo": [
+        "MODELO",
+        "INVIÁVEL"
+      ],
+      "cor": "azulEscuro",
+      "texto": "É quando nenhuma solução respeita *todos os limites* ao mesmo tempo. Aí só tem dois jeitos: afrouxar um limite ou tirar uma meta. *Feliz 2027!*",
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 260,
+          "y": 1400,
+          "escala": 1.05,
+          "pose": "acenar",
+          "humor": "feliz",
+          "olha": 0.4
+        },
+        {
+          "quem": "leo",
+          "x": 810,
+          "y": 1400,
+          "escala": 1.05,
+          "pose": "ombros",
+          "humor": "cansado",
+          "olha": -0.4
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "metas",
+          "modo": "conta",
+          "x": 540,
+          "y": 410,
+          "escala": 0.9
+        }
+      ],
+      "letra": 48
+    }
+  ]
+}

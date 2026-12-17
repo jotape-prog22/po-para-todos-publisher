@@ -2,14 +2,25 @@
 // window.__carregar(comp) e window.__quadro(t) para quem grava. Sem ?render na URL, vira a prévia:
 // lista os vídeos de /composicoes.json, toca com o som e deixa arrastar a linha do tempo.
 
-import { desenharQuadro } from "./quadro.mjs";
+import { desenharQuadro as desenharCenas } from "./quadro.mjs";
+import { desenharHistoria } from "./historia/quadro.mjs";
+import { desenharCartao } from "./historia/cartao.mjs";
 import { medirLayout } from "./layout.mjs";
 import { mulberry32 } from "./util.mjs";
 import MOVIMENTO from "./movimento.mjs";
 
 const canvas = document.getElementById("quadro");
 const ctx = canvas.getContext("2d");
-let comp = null, kit = null;
+let comp = null, kit = null, livre = null;
+const desenharQuadro = (c, co, t, k) => co.formato === "livre" ? desenharLivre(c, co, t, k) : (co.formato === "cartao" ? desenharCartao(c, co, k) : (co.formato === "historia" ? desenharHistoria : desenharCenas)(c, co, t, k));
+
+// Reel "livre": o visual inteiro é da pasta (cena.mjs). desenhar pode ser assíncrona (sequência de imagens do Blender).
+function desenharLivre(c, co, t, k) {
+  let i = co.cenas.findIndex((x) => t < x.fim); if (i < 0) i = co.cenas.length - 1;
+  const cena = co.cenas[i];
+  c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = "source-over"; c.filter = "none";
+  return livre.desenhar(c, { comp: co, cena, i, lt: t - cena.inicio, t, W: c.canvas.width, H: c.canvas.height, kit: k, legenda: co.legenda.find((b) => t >= b.t0 && t < b.t1) ?? null });
+}
 
 const carregarImagem = (src) => new Promise((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
 
@@ -30,7 +41,12 @@ window.__carregar = async (c) => {
   const icones = {};
   for (const nome of new Set(c.cenas.map((x) => x.icone).filter(Boolean))) icones[nome] = await carregarImagem(`../miniaturas/icones/${nome}.svg`);
   kit = { ...medirLayout(document), movimento: MOVIMENTO, usuario: c.usuario, imagens: { logo: await carregarImagem("../assets/Marca/logo-po-fundo-escuro.png"), icones }, grao: texturaGrao() };
-  desenharQuadro(ctx, comp, 0, kit);
+  if (c.formato === "livre") {
+    livre = await import(c.modulo);
+    const base = c.modulo.slice(0, c.modulo.lastIndexOf("/") + 1);
+    await livre.preparar?.({ comp, kit, base, imagem: (nome) => carregarImagem(base + nome) });
+  }
+  await desenharQuadro(ctx, comp, 0, kit);
   return true;
 };
 

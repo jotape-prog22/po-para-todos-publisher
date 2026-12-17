@@ -1,0 +1,58 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "plano 2",
+      "texto": "A placa promete um ônibus a cada dez minutos. E, na média, é verdade.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história: os ônibus saem a cada 10 min; com o trânsito passam no ponto com intervalos alternados de 5 e 15, cuja média continua (5+15)/2 = 10 min."
+    },
+    {
+      "onde": "plano 3",
+      "texto": "Eles saem certinho, só que o trânsito embola: um vem coladinho, e o outro demora.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Saída regular de 10 em 10 é premissa da história. Que os ônibus se juntam no caminho (bus bunching) é o ponto de partida do artigo de Quek et al. (2020). 'Trânsito' é simplificação: o acúmulo de passageiros no ponto também embola.",
+      "fonte": "https://arxiv.org/pdf/2004.13022"
+    },
+    {
+      "onde": "plano 3-4",
+      "texto": "Chegando numa hora qualquer, é bem mais fácil cair no buraco grande do que no pequeno.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li as notas de aula de Yibi Huang (Univ. de Chicago, Lecture 18, seção 7.7): 'The longer the cycle, the greater the chance' de ser sorteado, P(Xi é escolhido) = Xi/T. É a explicação intuitiva do paradoxo. Vale para quem chega sem olhar a tabela de horários, independente dos ônibus.",
+      "fonte": "https://www.stat.uchicago.edu/~yibi/teaching/stat317/2021/Lectures/Lecture18.pdf"
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Três em cada quatro vezes (75%: 15 de 20 min) a chegada cai no intervalo longo.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história. Por dois caminhos: (a) cálculo, 15/(5+15) = 75%; (b) simulação em python (400 mil chegadas aleatórias numa linha do tempo com intervalos 5, 15, 5, 15…): 74,96% caíram no intervalo de 15. Vale como probabilidade de cada chegada aleatória, não como contagem exata em quatro idas."
+    },
+    {
+      "onde": "plano 7",
+      "texto": "Espera média de 6,25 min com intervalos de 5 e 15, contra 5 min com intervalo regular de 10.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história. Fórmula E[X²]/(2E[X]) (confirmada em Huang, Lecture 18: 'E[Y(t)] → E[Xi²]/(2E[Xi]) ≥ E[Xi]/2 = 5 min'): (25+225)/2 = 125; 125/(2·10) = 6,25. Simulação em python (400 mil chegadas): 6,24 min com 5/15 e 5,00 min com 10 fixo.",
+      "fonte": "https://www.stat.uchicago.edu/~yibi/teaching/stat317/2021/Lectures/Lecture18.pdf"
+    },
+    {
+      "onde": "plano 6",
+      "texto": "É o paradoxo da inspeção (nome em português).",
+      "tipo": "fonte",
+      "resultado": "nao-confirmada",
+      "como": "O nome 'inspection paradox' está confirmado em inglês (Huang, Lecture 18, seção 7.7). Não abri nenhum texto em português que use 'paradoxo da inspeção'; a tradução literal é natural, mas não tem fonte lida. Pode manter, ou dizer 'o chamado paradoxo da inspeção'.",
+      "fonte": "https://www.stat.uchicago.edu/~yibi/teaching/stat317/2021/Lectures/Lecture18.pdf"
+    },
+    {
+      "onde": "plano 7",
+      "texto": "Segurar um pouco o ônibus que colou no da frente faz o intervalo voltar ao normal, e a espera no ponto cai.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li Quek, Chung, Saw e Chew (2020), seção 'Stop-based Holding': segurar o ônibus de trás aumenta a distância dele para o da frente e compensa o embolamento; na simulação do artigo, a espera caiu até 50%. Vale quando os ônibus andam em velocidades parecidas (ressalva do próprio resumo); quem já está dentro do ônibus segurado espera um pouco mais. Nos números do exemplo, a espera média cai de 6,25 para 5 min.",
+      "fonte": "https://arxiv.org/pdf/2004.13022"
+    }
+  ]
+}

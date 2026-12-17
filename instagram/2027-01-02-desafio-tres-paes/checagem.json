@@ -1,0 +1,34 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "story 2",
+      "texto": "Três pães, dois lugares, 1 minuto por lado: 3 minutos.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Busca em largura em Python sobre todos os estados (quais lados já foram, até dois pães por minuto, nunca os dois lados do mesmo pão juntos): mínimo 3. Plano A1 B1 | A2 C1 | B2 C2."
+    },
+    {
+      "onde": "story 3",
+      "texto": "Fazer A e B, depois o C, leva 4 minutos.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "A e B: 2 min; C sozinho: mais 2 min, com um lugar vazio. Total 4."
+    },
+    {
+      "onde": "story 3",
+      "texto": "São 6 lados e cabem 2 por minuto: 6 ÷ 2 = 3.",
+      "tipo": "fonte",
+      "fonte": "https://nrich.maths.org/node/62582",
+      "resultado": "confirmada",
+      "como": "Li o problema 'Broken Toaster' do NRICH (Cambridge), equivalente: 'there are a total of 6 sides to be toasted', só dois por vez, e o plano 1-2, 3-2, 1-3. Lá cada rodada leva 2 min (total 6); aqui leva 1 (total 3). O tempo de virar foi ignorado."
+    },
+    {
+      "onde": "story 3",
+      "texto": "Na Pesquisa Operacional, isso é programação de tarefas.",
+      "tipo": "fonte",
+      "fonte": "https://web-static.stern.nyu.edu/om/faculty/pinedo/scheduling/shakhlevich/handout07.pdf",
+      "resultado": "confirmada",
+      "como": "Li o material de Shakhlevich (curso do livro de Pinedo, NYU Stern): em máquinas paralelas, o tempo total não pode ser menor que a carga média por máquina, o mesmo raciocínio de 6 ÷ 2. A tradução de 'scheduling' é nossa."
+    }
+  ]
+}

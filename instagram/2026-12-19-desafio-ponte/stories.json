@@ -1,0 +1,618 @@
+{
+  "tipo": "stories",
+  "publicacao": "api",
+  "stories": [
+    {
+      "tipo": "historia",
+      "planos": [
+        {
+          "fundo": "ponte",
+          "opcoes": {
+            "tabuleiro": 1030,
+            "margem": 1250
+          },
+          "minimo": 15,
+          "camera": [
+            {
+              "em": 0,
+              "x": 540,
+              "y": 960,
+              "z": 1
+            }
+          ],
+          "elenco": [
+            {
+              "quem": "bia",
+              "x": 150,
+              "y": 1335,
+              "escala": 0.74,
+              "olha": 0.6,
+              "pose": "parado",
+              "humor": "feliz",
+              "acoes": [
+                {
+                  "em": 0.9,
+                  "pose": "acenar",
+                  "humor": "feliz",
+                  "pulo": 50
+                },
+                {
+                  "em": 5.5,
+                  "pose": "cintura",
+                  "olha": 0.3
+                },
+                {
+                  "em": 11.2,
+                  "pose": "apontar-cima",
+                  "humor": "esperto"
+                }
+              ]
+            },
+            {
+              "quem": "leo",
+              "x": 405,
+              "y": 1335,
+              "escala": 0.74,
+              "olha": 0.3,
+              "pose": "parado",
+              "humor": "neutro",
+              "acoes": [
+                {
+                  "em": 1.6,
+                  "pose": "comemora",
+                  "humor": "feliz",
+                  "pulo": 50
+                },
+                {
+                  "em": 5.5,
+                  "pose": "duvida",
+                  "humor": "duvida"
+                },
+                {
+                  "em": 11.2,
+                  "pose": "mao-na-cabeca"
+                }
+              ]
+            },
+            {
+              "quem": "cida",
+              "x": 665,
+              "y": 1335,
+              "escala": 0.74,
+              "olha": -0.3,
+              "pose": "parado",
+              "humor": "neutro",
+              "acoes": [
+                {
+                  "em": 2.3,
+                  "pose": "cintura",
+                  "humor": "esperto",
+                  "pulo": 34
+                },
+                {
+                  "em": 8,
+                  "humor": "duvida"
+                },
+                {
+                  "em": 11.2,
+                  "pose": "bracos",
+                  "humor": "esperto"
+                }
+              ]
+            },
+            {
+              "quem": "ze",
+              "x": 925,
+              "y": 1335,
+              "escala": 0.74,
+              "olha": -0.5,
+              "pose": "parado",
+              "humor": "cansado",
+              "acoes": [
+                {
+                  "em": 3,
+                  "pose": "barriga",
+                  "humor": "cansado",
+                  "pulo": 16
+                },
+                {
+                  "em": 8,
+                  "pose": "ombros",
+                  "humor": "triste"
+                },
+                {
+                  "em": 11.2,
+                  "pose": "duvida",
+                  "humor": "surpreso"
+                }
+              ]
+            }
+          ],
+          "letreiros": [
+            {
+              "em": 0,
+              "texto": [
+                "A PONTE E",
+                "A LANTERNA"
+              ],
+              "y": 436,
+              "cor": "amarelo",
+              "tam": 108
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 0.9,
+              "texto": "Bia\n1 min",
+              "x": 150,
+              "y": 1418,
+              "tam": 40,
+              "cor": "amarelo"
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 1.6,
+              "texto": "Léo\n2 min",
+              "x": 405,
+              "y": 1418,
+              "tam": 40,
+              "cor": "amarelo"
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 2.3,
+              "texto": "Dona Cida\n5 min",
+              "x": 665,
+              "y": 1418,
+              "tam": 40,
+              "cor": "amarelo"
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 3,
+              "texto": "Seu Zé\n10 min",
+              "x": 925,
+              "y": 1418,
+              "tam": 40,
+              "cor": "amarelo"
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 4.6,
+              "texto": "Só passam *dois por vez*",
+              "y": 592,
+              "tam": 40
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 6.4,
+              "texto": "sempre *com a lanterna*",
+              "y": 680,
+              "tam": 40
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 8.2,
+              "texto": "no passo *do mais lento*",
+              "y": 768,
+              "tam": 40
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 11,
+              "texto": "Qual é o menor tempo para os quatro atravessarem?",
+              "y": 1580,
+              "tam": 50,
+              "larg": 800,
+              "cor": "vermelho",
+              "letra": "branco"
+            }
+          ],
+          "sons": [
+            {
+              "em": 0.05,
+              "som": "impacto"
+            },
+            {
+              "em": 0.9,
+              "som": "pop"
+            },
+            {
+              "em": 1.6,
+              "som": "pop"
+            },
+            {
+              "em": 2.3,
+              "som": "pop"
+            },
+            {
+              "em": 3,
+              "som": "pop"
+            },
+            {
+              "em": 4.6,
+              "som": "tick"
+            },
+            {
+              "em": 6.4,
+              "som": "tick"
+            },
+            {
+              "em": 8.2,
+              "som": "tick"
+            },
+            {
+              "em": 11,
+              "som": "sino"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "planos": [
+        {
+          "fundo": "ponte",
+          "opcoes": {
+            "tabuleiro": 1050
+          },
+          "minimo": 16,
+          "camera": [
+            {
+              "em": 0,
+              "x": 540,
+              "y": 960,
+              "z": 1
+            }
+          ],
+          "letreiros": [
+            {
+              "em": 0,
+              "texto": "17 MINUTOS",
+              "y": 470,
+              "cor": "amarelo",
+              "tam": 140
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "travessia",
+              "em": 1.4,
+              "y": 1050,
+              "escala": 0.5,
+              "pausa": 0.5,
+              "segundos": [
+                1.9,
+                1.5,
+                3.4,
+                1.8,
+                1.9
+              ],
+              "passos": [
+                {
+                  "quem": [
+                    "bia",
+                    "leo"
+                  ],
+                  "para": "d",
+                  "min": 2
+                },
+                {
+                  "quem": [
+                    "bia"
+                  ],
+                  "para": "e",
+                  "min": 1
+                },
+                {
+                  "quem": [
+                    "cida",
+                    "ze"
+                  ],
+                  "para": "d",
+                  "min": 10
+                },
+                {
+                  "quem": [
+                    "leo"
+                  ],
+                  "para": "e",
+                  "min": 2
+                },
+                {
+                  "quem": [
+                    "bia",
+                    "leo"
+                  ],
+                  "para": "d",
+                  "min": 2
+                }
+              ]
+            },
+            {
+              "tipo": "travessia",
+              "camada": "tela",
+              "em": 1.4,
+              "lista": 1230,
+              "pausa": 0.5,
+              "segundos": [
+                1.9,
+                1.5,
+                3.4,
+                1.8,
+                1.9
+              ],
+              "passos": [
+                {
+                  "quem": [
+                    "bia",
+                    "leo"
+                  ],
+                  "para": "d",
+                  "min": 2
+                },
+                {
+                  "quem": [
+                    "bia"
+                  ],
+                  "para": "e",
+                  "min": 1
+                },
+                {
+                  "quem": [
+                    "cida",
+                    "ze"
+                  ],
+                  "para": "d",
+                  "min": 10
+                },
+                {
+                  "quem": [
+                    "leo"
+                  ],
+                  "para": "e",
+                  "min": 2
+                },
+                {
+                  "quem": [
+                    "bia",
+                    "leo"
+                  ],
+                  "para": "d",
+                  "min": 2
+                }
+              ]
+            }
+          ],
+          "sons": [
+            {
+              "em": 0.05,
+              "som": "impacto"
+            },
+            {
+              "em": 1.4,
+              "som": "pop"
+            },
+            {
+              "em": 3.8,
+              "som": "pop"
+            },
+            {
+              "em": 5.8,
+              "som": "pop"
+            },
+            {
+              "em": 9.7,
+              "som": "pop"
+            },
+            {
+              "em": 12,
+              "som": "pop"
+            },
+            {
+              "em": 13.9,
+              "som": "sino"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "planos": [
+        {
+          "fundo": "cor",
+          "opcoes": {
+            "cor": "azulEscuro"
+          },
+          "minimo": 15,
+          "camera": [
+            {
+              "em": 0,
+              "x": 540,
+              "y": 960,
+              "z": 1
+            }
+          ],
+          "letreiros": [
+            {
+              "em": 0,
+              "texto": "POR QUE NÃO 19?",
+              "y": 460,
+              "cor": "amarelo",
+              "tam": 120
+            }
+          ],
+          "elenco": [
+            {
+              "quem": "cida",
+              "x": 300,
+              "y": 1800,
+              "escala": 0.92,
+              "olha": 0.5,
+              "pose": "parado",
+              "humor": "neutro",
+              "acoes": [
+                {
+                  "em": 4.2,
+                  "humor": "esperto",
+                  "pose": "apontar"
+                },
+                {
+                  "em": 7.6,
+                  "pose": "cintura",
+                  "humor": "feliz"
+                }
+              ]
+            },
+            {
+              "quem": "ze",
+              "x": 790,
+              "y": 1830,
+              "escala": 0.92,
+              "olha": -0.5,
+              "pose": "barriga",
+              "humor": "neutro",
+              "acoes": [
+                {
+                  "em": 1.4,
+                  "humor": "cansado"
+                },
+                {
+                  "em": 4.2,
+                  "pose": "comemora",
+                  "humor": "rindo",
+                  "pulo": 40
+                },
+                {
+                  "em": 7.6,
+                  "pose": "apontar-cima",
+                  "humor": "feliz"
+                }
+              ]
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "somas",
+              "camada": "tela",
+              "y": 670,
+              "vao": 240,
+              "linhas": [
+                {
+                  "em": 0.8,
+                  "rotulo": "a Bia leva um por um",
+                  "total": "19 min",
+                  "partes": [
+                    {
+                      "v": 10,
+                      "cor": "vermelho",
+                      "texto": "Zé 10"
+                    },
+                    {
+                      "v": 1,
+                      "cor": "ceuClaro"
+                    },
+                    {
+                      "v": 5,
+                      "cor": "vermelho",
+                      "texto": "Cida 5"
+                    },
+                    {
+                      "v": 1,
+                      "cor": "ceuClaro"
+                    },
+                    {
+                      "v": 2,
+                      "cor": "azul"
+                    }
+                  ]
+                },
+                {
+                  "em": 3.6,
+                  "rotulo": "Cida e Zé juntos",
+                  "total": "17 min",
+                  "vence": true,
+                  "partes": [
+                    {
+                      "v": 2,
+                      "cor": "azul"
+                    },
+                    {
+                      "v": 1,
+                      "cor": "ceuClaro"
+                    },
+                    {
+                      "v": 10,
+                      "cor": "vermelho",
+                      "texto": "Zé e Cida 10"
+                    },
+                    {
+                      "v": 2,
+                      "cor": "ceuClaro"
+                    },
+                    {
+                      "v": 2,
+                      "cor": "azul"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 5.2,
+              "ate": 9.2,
+              "texto": "O mais lento manda no passo. Então junte *os dois mais lentos*: os 5 somem dentro dos 10.",
+              "y": 1570,
+              "tam": 44,
+              "larg": 860
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 9.4,
+              "texto": "Na Pesquisa Operacional, isso é *sequenciamento*: escolher a ordem muda o tempo total.",
+              "y": 1570,
+              "tam": 44,
+              "larg": 860
+            }
+          ],
+          "sons": [
+            {
+              "em": 0.05,
+              "som": "impacto"
+            },
+            {
+              "em": 1.7,
+              "som": "pop"
+            },
+            {
+              "em": 4.5,
+              "som": "sino"
+            },
+            {
+              "em": 5.2,
+              "som": "pop"
+            },
+            {
+              "em": 9.4,
+              "som": "pop"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

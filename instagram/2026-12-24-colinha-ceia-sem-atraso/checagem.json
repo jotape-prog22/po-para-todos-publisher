@@ -1,0 +1,33 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "cards 4 e 6",
+      "texto": "Peru: 30 + 180 + 20 = 230 min.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Tempos de exemplo da história (o forno de cada um muda). Soma refeita em Python: 230 min, ou 3h50."
+    },
+    {
+      "onde": "cards 5 e 6",
+      "texto": "Ceia às 21h: comece o peru às 17h10.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "21h = 1260 min; 1260 - 230 = 1030 min = 17h10. Conferência para a frente: 17h10 + 30 = 17h40, + 3 h = 20h40, + 20 = 21h."
+    },
+    {
+      "onde": "card 5",
+      "texto": "O resto se encaixa na folga.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Arroz 30 + farofa 25 + salada 20 = 75 min. Depois de temperar sobram 180 + 20 = 200 min enquanto o peru assa e descansa: 75 cabem em 200, mesmo com uma pessoa só. Supõe que arroz, farofa e salada não usam o forno."
+    },
+    {
+      "onde": "cards 4 e 6",
+      "texto": "A sequência mais longa manda na hora da ceia; na PO, é o caminho crítico.",
+      "tipo": "fonte",
+      "fonte": "https://www.ime.usp.br/~rvicente/PERT_CPM.pdf",
+      "resultado": "confirmada",
+      "como": "Li as notas de PERT/CPM do IME-USP: 'O Caminho com maior Comprimento é o Caminho Crítico', e a folga é 'o atraso que a atividade i pode sofrer sem comprometer a duração total'."
+    }
+  ]
+}

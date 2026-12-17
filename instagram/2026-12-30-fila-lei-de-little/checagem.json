@@ -1,0 +1,49 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "planos 2 a 4 e 6",
+      "texto": "20 pessoas na frente ÷ 2 atendidas por minuto = 10 minutos de espera.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história. Caminho 1, conta: 20 ÷ 2 = 10. Caminho 2, simulação em python de um balcão que atende 2 por minuto com 20 pessoas na frente: ritmo constante dá 10,0 min; com tempos de atendimento sorteados (exponencial, 200 mil repetições), a média é 10,0 min e 80% dos casos ficam entre 7,3 e 12,9 min. É estimativa e depende de o ritmo se manter; a legenda diz isso."
+    },
+    {
+      "onde": "plano 4",
+      "texto": "Dez duplas, uma por minuto: a última dupla termina no minuto 10.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "20 pessoas em duplas são 20 ÷ 2 = 10 duplas; uma dupla por minuto fecha em 10 minutos. Os dez cartões do desenho foram contados na folha."
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Essa conta vem da lei de Little: espera = gente na fila ÷ atendidos por minuto.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li o capítulo 'Little's Law', de J. D. C. Little e S. C. Graves: 'under steady state conditions, the average number of items in a queuing system equals the average rate at which items arrive multiplied by the average time that an item spends in the system', L = λW; isolando, W = L ÷ λ. Em regime estável o que entra é igual ao que é atendido, por isso se usa o ritmo do balcão. Aplicada só à fila (sem o atendimento), vira Lq = λWq; conferi numa simulação de 2 milhões de chegadas: Lq ÷ λ = 9,45 min e a espera média medida = 9,45 min. Ressalva: a lei fala de médias de longo prazo; para uma fila num instante, a divisão é estimativa.",
+      "fonte": "https://www.ic.unicamp.br/~nfonseca/MO648/doc/Little%27s%20Law-Published.pdf"
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Serve pra padaria, pro banco e pro pedágio.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "O mesmo capítulo traz o exemplo do pedágio (Ted Williams Tunnel: 20 veículos ÷ 3.600 por hora = 20 s) e o de uma loja de donuts (10 clientes, 3 min, 10/3 por minuto). Banco não aparece como exemplo; está coberto pela generalidade da lei, que segundo o texto não depende do número de atendentes, de haver fila única ou várias, nem da ordem de atendimento.",
+      "fonte": "https://www.ic.unicamp.br/~nfonseca/MO648/doc/Little%27s%20Law-Published.pdf"
+    },
+    {
+      "onde": "plano 7",
+      "texto": "Hoje é o quarto dia: acabou o sonho.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Continuação da história de 2026-12-19-padaria-do-jornaleiro: lá o Zé faz sonho suficiente em 3 de cada 4 dias, porque 3 ÷ (3 + 1) = 75%. O quarto dia é o que falta. Números de exemplo."
+    },
+    {
+      "onde": "legenda",
+      "texto": "A lei de Little liga três médias: gente na fila, gente por minuto e tempo de espera.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "São o L, o λ e o W da equação (1) do capítulo de Little e Graves.",
+      "fonte": "https://www.ic.unicamp.br/~nfonseca/MO648/doc/Little%27s%20Law-Published.pdf"
+    }
+  ]
+}

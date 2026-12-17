@@ -2,6 +2,7 @@
   "name": "Formatos do Instagram — PO para Todos",
   "version": 1,
   "meta": {
+    "elenco": "Tirinha e colinha são desenhadas com o elenco das Historinhas: os cards delas (quadros, conceito, capa, passo, resumo) e os limites de texto ficam em design-system/scripts/cards-elenco.mjs; guia em GUIA-ELENCO.md.",
     "uso": "Tamanhos de página e limites de texto por card. `imagem` (capa e ideia) é o nome de um recorte de tela .png/.jpg na pasta do post; com ela, valem os limites menores de `com_imagem`. Quem valida é design-system/scripts/gerar-cards.mjs; quem desenha é instagram.css + layouts/. Limites em caracteres, dimensionados para a grade de 1080px com margem de 72px (área útil 936px).",
     "story": "Os 250px do topo e do rodapé do story ficam livres: o app desenha a barra de progresso, o nome do perfil e a caixa de resposta ali."
   },
@@ -29,6 +30,8 @@
     "artigo": { "min": 3, "max": 10 },
     "aviso":  { "min": 1, "max": 1 },
     "curiosidade": { "min": 1, "max": 1 },
-    "citacao": { "min": 1, "max": 1 }
+    "citacao": { "min": 1, "max": 1 },
+    "tirinha": { "min": 4, "max": 6 },
+    "colinha": { "min": 4, "max": 7 }
   }
 }

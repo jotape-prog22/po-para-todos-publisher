@@ -18,6 +18,8 @@ Scripts (Node ≥ 22, `npm install` uma vez):
 - `node scripts/citacao.mjs --candidatos <videos/<slug> | instagram/<pasta>>` — trechos para um post `citacao`.
 - `node scripts/corte.mjs --candidatos videos/<slug>` — trechos de vídeo público para um reel.
 - `node design-system/scripts/gerar-reel.mjs instagram/<pasta>` — `reel.json` → `reel.mp4` (`--ver`: prévia no navegador, com som).
+- `node scripts/voz.mjs instagram/<pasta>` — voz de uma Historinha (Gemini TTS, narrador Charon, chave `GEMINI_API_KEY` no `.env` daqui, que só a pessoa preenche; `--motor qwen` é a reserva local; `--refazer N`; `--ancoras [quem]` redesenha as vozes locais). Vozes em `design-system/audio/vozes.json`.
+- `node design-system/scripts/gerar-reel.mjs instagram/<pasta> --folha` — folha de contato (1 quadro/s) de uma Historinha, mesmo antes da voz.
 - `npm run chamadas` — galeria das Chamadas (a Cena de abertura dos reels) no navegador, com som; `npm run chamadas -- <nome>` filtra.
 - `node scripts/audio.mjs [--medir <arquivo>]` — biblioteca de Trilhas e Efeitos sonoros (`design-system/audio/biblioteca.json`, só licença gratuita explícita, `docs/adr/0012`); `--medir` dá BPM e primeira batida de uma faixa nova.
 - `node scripts/agenda.mjs …` — a agenda de publicações (`--adicionar`, `--distribuir`, `--status`, `--mover`, `--reabrir`, `--remover`, `--enfileirar`, `--enviar`, `--atualizar`, `--configurar-nuvem`); `npm run revisar` abre a revisão em bloco.
@@ -28,13 +30,19 @@ Scripts (Node ≥ 22, `npm install` uma vez):
 Upload é sempre privado (`docs/adr/0003`). `canal.json` guarda links, playlists, rodapés e o repositório.
 
 ## Fluxo de um post do Instagram
-`/post instagram/<data>-<slug>` (skill `post`): `post.md` → `cards.json` + `checagem.json` + `legenda.json` → `gerar-cards.mjs`, `scripts/checagem.mjs` e `scripts/legenda.mjs` → parada para aprovar (cards, legenda, story de aviso e o resumo da Checagem) → `node scripts/instagram.mjs --publicar` e `--publicar-story … story-aviso.mp4`. Tipos: `artigo`, `aviso`, `curiosidade`, `citacao`. Guia em `design-system/instagram/GUIA-AGENTE.md`; tokens em `~/.po-para-todos/instagram.json` (`docs/adr/0006`); mídia passa pelo branch `midia` (`docs/adr/0005`). `artigo` e `curiosidade` não publicam sem `checagem.json` (`docs/adr/0009`).
+`/post instagram/<data>-<slug>` (skill `post`): `post.md` → `cards.json` + `checagem.json` + `legenda.json` → `gerar-cards.mjs`, `scripts/checagem.mjs` e `scripts/legenda.mjs` → parada para aprovar (cards, legenda, story de aviso e o resumo da Checagem) → `node scripts/instagram.mjs --publicar` e `--publicar-story … story-aviso.mp4`. Tipos: `artigo`, `aviso`, `curiosidade`, `citacao`, `tirinha`, `colinha`. Guia em `design-system/instagram/GUIA-AGENTE.md`; tokens em `~/.po-para-todos/instagram.json` (`docs/adr/0006`); mídia passa pelo branch `midia` (`docs/adr/0005`). `artigo`, `curiosidade`, `tirinha` e `colinha` não publicam sem `checagem.json` (`docs/adr/0009`).
 
 `/stories instagram/<data>-<slug>` (skill `stories`): quiz "respondido" ou sequência didática → `stories.json` + `checagem.json` → `gerar-story-video.mjs` → parada → `--publicar-stories` (sem sticker; com sticker é manual, `docs/adr/0007`).
 
 `/reel instagram/<data>-<slug>` (skill `reel`): corte de vídeo publicado (`scripts/corte.mjs --candidatos`, `yt-dlp`, `docs/adr/0008`) ou cenas do zero → `reel.json` → `gerar-reel.mjs` + `legenda.mjs --reel` → parada → `--publicar-reel`.
 
+`/historinha <tema>` (skill `historinha`): **Historinha**, o formato principal de vídeo curto — elenco fixo desenhado, narrador e voz sintética (`docs/adr/0013`), para YouTube Shorts e Reels. `reel.json` com `tipo: "historia"` → Checagem → `--folha` → `voz.mjs` → `gerar-reel.mjs` + `legenda.mjs --reel` → parada. Vocabulário de planos, poses e objetos em `design-system/motion/historia/GUIA.md`.
+
+**Reel livre** (`reel.json` com `tipo: "livre"`): narrador + visual próprio do vídeo, desenhado pelo `cena.mjs` da pasta (simulação, mapa, 3D do Blender, colagem, tipografia) — `design-system/motion/LIVRE.md`. `--rascunho` grava `rascunho.mp4` antes da voz.
+
 Reels, stories e story de aviso saem do motor de motion (`design-system/motion/`, Canvas2D no Chrome, `docs/adr/0011`): cada Cena tem um `tipo` (`texto`, `impacto`, `odometro`, `grafo`, `conta`, `grafico`, `tabela` e as Chamadas `pergunta`, `riscado`, `digitado`, `spoiler`, `mito-fato`, `desafio` — `design-system/motion/GUIA.md`) e a geometria vem do mesmo CSS da calibração. Reel de Cenas leva Trilha e Efeitos; story só Efeitos; Corte só o áudio original. Mídia na agenda ou no branch `fila` não se regera.
+
+**Tirinha** e **Colinha** (tipos de `cards.json`) e **Desafio da turma** (`stories.json` com stories `"tipo": "historia"`) usam o elenco das Historinhas parado ou sem voz: `design-system/instagram/GUIA-ELENCO.md`, `docs/adr/0014`. Mesmos comandos (`gerar-cards.mjs`, `gerar-story-video.mjs`), com Checagem obrigatória.
 
 `/pacote` (skill `pacote`): post + story de aviso + reel, nessa ordem, cada um com sua parada; só por pedido — `/video` nunca dispara nada do Instagram. Story de vídeo novo é sempre manual (sticker de link); story de aviso e sequências sem sticker saem pela API.
 

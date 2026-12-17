@@ -34,5 +34,6 @@
   },
   "efeitos": { "ganho_reel": 0.8, "ganho_story": 0.4, "intervalo_minimo": 0.08 },
   "trilha": { "ganho": 0.55, "fade_entrada": 0.4, "fade_saida": 1.2, "compasso": 4 },
+  "voz": { "ganho_trilha": 0.3, "ganho_efeitos": 0.4, "ducking": { "limiar": 0.03, "razao": 5, "ataque": 30, "soltura": 350 } },
   "loudness": { "I": -14, "TP": -1.5 }
 }

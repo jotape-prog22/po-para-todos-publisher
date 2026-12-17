@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Gera os vídeos de uma sequência de stories (1080×1920, MP4 H.264 com som) a partir de
 // instagram/<pasta>/stories.json: um vídeo por story, cada um uma Cena do motor de motion
-// (design-system/motion: os tipos de Cena e as Chamadas — ver motion/GUIA.md).
+// (design-system/motion: os tipos de Cena e as Chamadas — ver motion/GUIA.md) ou, com "tipo": "historia",
+// planos mudos com o elenco das Historinhas (Desafio da turma — instagram/GUIA-ELENCO.md).
 // Story leva só Efeitos sonoros discretos, nunca Trilha (ADR-0012). O sticker (quiz, enquete, link) não
 // sai daqui: a pessoa adiciona no app, no espaço livre acima do rodapé — o roteiro de qual sticker vai em
 // cada story fica em stories.md, na mesma pasta.
@@ -28,6 +29,7 @@ import { montarComposicao } from "../motion/composicao.mjs";
 import { renderizar as renderizarMotion, FPS } from "./motion/renderizar.mjs";
 import { mixar as mixarAudio } from "./motion/mixagem.mjs";
 import { verComposicoes } from "./motion/ver.mjs";
+import { validarHistoriaMuda, composicaoMuda } from "./historia.mjs";
 import { carregarBiblioteca } from "../../scripts/audio.mjs";
 export { acharNavegador } from "./navegador.mjs";
 
@@ -55,8 +57,14 @@ export const PUBLICACOES = ["api", "manual"];   // api: sem sticker, sai pela AP
 const existeIcone = (nome) => existsSync(join(DS, "miniaturas/icones", `${nome}.svg`));
 
 // Valida uma lista de Cenas (stories ou Cenas de reel) e lança o primeiro erro.
+// Num story, "tipo": "historia" é o Desafio da turma: planos mudos com o elenco (motion/historia/GUIA.md).
 export function validarCenas(lista, { formato = "story", rotulo = "story" } = {}) {
   return lista.map((s, i) => {
+    if (s?.tipo === "historia" && formato === "story") {
+      const erros = validarHistoriaMuda(s, `${rotulo} ${i + 1}`);
+      if (erros.length) throw new ErroStoryVideo(erros[0]);
+      return s;
+    }
     const { erros, cena } = validarCena(s, `${rotulo} ${i + 1}`, { formato, existeIcone });
     if (erros.length) throw new ErroStoryVideo(erros[0]);
     return cena.tipo === "texto" ? { ...cena, linhas: cena.linhas ?? [], itens: cena.itens ?? [], tempos: cena.linha.tempos } : cena;
@@ -73,7 +81,7 @@ export function validar(spec) {
 
 export function composicoesDeStories(spec) {
   const semSticker = spec.publicacao === "api";
-  return validar(spec).map((c) => montarComposicao([c], { formato: "story", semSticker, usuario: USUARIO }));
+  return validar(spec).map((c) => c.tipo === "historia" ? composicaoMuda(c.planos, { usuario: USUARIO }) : montarComposicao([c], { formato: "story", semSticker, usuario: USUARIO }));
 }
 
 // Grava uma composição em <pasta>/<base>.mp4 (+ .png) com o som mixado; a mixagem temporária some no fim.

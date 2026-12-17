@@ -1,0 +1,92 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "plano 1",
+      "texto": "Testar todos os caminhos deste mapa levaria seis bilhões de anos (a 1 bilhão de caminhos por segundo).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Voltas fechadas por 27 cidades, sem contar sentido nem ponto de partida: 26!/2 = 201.645.730.563.302.817.792.000.000. Dividido por 1 bilhão por segundo e por 31.557.600 s por ano: 6,39 bilhões de anos. Refiz 26!/2 pelo produto 3×4×…×26: mesmo número. O ritmo de 1 bilhão por segundo é hipótese, escrita na tela."
+    },
+    {
+      "onde": "plano 1",
+      "texto": "Mais que a idade da Terra (4,5 bilhões de anos).",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Página do USGS: 'The best age for the Earth (4.54 Ga)'. 6,39 > 4,54. As duas barras estão na mesma escala.",
+      "fonte": "https://pubs.usgs.gov/gip/geotime/age.html"
+    },
+    {
+      "onde": "plano 2",
+      "texto": "São vinte e sete capitais.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "A API do IBGE devolve 27 unidades da federação (26 estados e o Distrito Federal); dados/capitais.json tem uma capital para cada. As coordenadas são das sedes municipais (base derivada do IBGE) e batem com as do Natural Earth com diferença de até 7,4 km.",
+      "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/estados"
+    },
+    {
+      "onde": "planos 3 e 4",
+      "texto": "Saindo do Rio e indo sempre à mais próxima, você chega ao Acre e faltam 7 capitais, a começar pela Bahia.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Guloso calculado em resolver.py: RJ MG ES SP PR SC RS MS MT GO DF TO PI MA PA AP AM RR RO AC (11.132 km), depois BA SE AL PE PB RN CE e volta ao RJ. De Rio Branco, a mais próxima das que sobram é Salvador, a 3.211 km. A sequência e os quilômetros na tela saem da mesma conta, refeita no desenho."
+    },
+    {
+      "onde": "plano 4",
+      "texto": "Quatro mil quilômetros jogados fora: 17.909 km, 4.118 km a mais que a melhor.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "17.908,5 − 13.790,9 = 4.117,6 km (+29,9%), em linha reta (grande círculo, raio 6.371,0088 km). Rodei o guloso das 27 partidas: vai de +3,0% (Manaus e Porto Velho) a +29,9% (Rio, a pior). Isso está dito na legenda."
+    },
+    {
+      "onde": "plano 5",
+      "texto": "A pesquisa operacional chama isso de problema do caixeiro-viajante: passar por todos e voltar, no menor caminho.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Página de William Cook (Univ. de Waterloo): 'the traveling salesman problem … is to find the cheapest way of visiting all of the cities and returning to your starting point'.",
+      "fonte": "https://www.math.uwaterloo.ca/tsp/problem/index.html"
+    },
+    {
+      "onde": "plano 5",
+      "texto": "E resolve com limites.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Mesma fonte, página da eliminação de subrotas: o valor ótimo da relaxação linear 'is a lower bound for the TSP since no tour can give the objective a smaller value'. O descarte por limite (branch and bound) está em en.wikipedia.org/wiki/Branch_and_bound: o ramo 'is discarded if it cannot produce a better solution than the best one found so far'.",
+      "fonte": "https://www.math.uwaterloo.ca/tsp/methods/opt/subtour.htm"
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Quem liga o Acre à Bahia roda pelo menos dezesseis mil (16.031 km).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "limite.py: relaxação linear com eliminação de subrotas e o trecho Rio Branco–Salvador obrigatório dá piso de 16.031,3 km. Conferi com a melhor volta inteira que usa esse trecho: 16.266,5 km pelo HiGHS e 16.266,5 km pela programação dinâmica (Held-Karp com o trecho forçado). O piso fica abaixo dela, como tem de ser. O tracejado branco na tela é a solução dessa relaxação."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Já existe volta menor (14.200 km).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "O mesmo método da mais próxima, saindo de Manaus, dá uma volta de 14.199,8 km. Como 14.200 < 16.031, nenhuma volta com Acre–Bahia pode ser a melhor."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Fora: quinze trilhões de trilhões de caminhos, de uma vez (15.511.210.043.330.985.984.000.000).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Voltas que contêm um trecho fixo: 25! = 15.511.210.043.330.985.984.000.000, ou 15,5 × 10^24. Outro caminho: cada volta usa 27 dos 351 trechos, então a fração é 27/351 = 1/13, e 26!/2 ÷ 13 = 25!. Um trilhão de trilhões é 10^24."
+    },
+    {
+      "onde": "plano 7",
+      "texto": "A melhor volta tem quase catorze mil quilômetros: 13.791 km, em linha reta.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Dois métodos exatos deram 13.790,872425 km: programação inteira com eliminação de subrotas (HiGHS, diferença zero) e programação dinâmica de Held-Karp em C (872.415.206 estados). No elipsoide WGS84 a volta ótima é a mesma (13.772 km). A segunda melhor volta é 62,9 km mais longa, então o erro de poucos quilômetros nas coordenadas dificilmente mudaria a resposta."
+    },
+    {
+      "onde": "plano 7",
+      "texto": "Sai em menos de um segundo (0,1 segundo).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Medi três vezes o tempo de limite.py para achar e provar o ótimo com o HiGHS: 0,116 s, 0,121 s e 0,102 s, num computador Apple M5. É só a parte de resolver, sem contar a leitura dos dados."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "card 5",
+      "texto": "A fila anda no ritmo da etapa mais lenta.",
+      "tipo": "fonte",
+      "fonte": "https://www.leanproduction.com/theory-of-constraints/",
+      "resultado": "confirmada",
+      "como": "Li a página: 'total process throughput can only be improved when the constraint is improved'. A produção total só melhora quando a restrição (o gargalo) melhora."
+    },
+    {
+      "onde": "card 5",
+      "texto": "Melhorar qualquer outra não muda nada.",
+      "tipo": "fonte",
+      "fonte": "https://www.leanproduction.com/theory-of-constraints/",
+      "resultado": "confirmada",
+      "como": "Li: 'spending time optimizing non-constraints will not provide significant benefits'. A fonte diz 'benefício significativo'; 'não muda nada' vale para a história, em que o caixa está parado esperando o pão. Enquanto o gargalo for o forno, o ritmo não sobe."
+    },
+    {
+      "onde": "cards 2 a 4",
+      "texto": "Dois caixas, e a fila continua igual.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo, simulados à mão: forno solta 2 pedidos/min e cada caixa atende 3/min. Vazão com 1 caixa = mín(2, 3) = 2; com 2 caixas = mín(2, 6) = 2. Mesma vazão, caixas mais ociosos."
+    }
+  ]
+}

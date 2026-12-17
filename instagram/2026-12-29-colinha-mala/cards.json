@@ -1,0 +1,201 @@
+{
+  "tipo": "colinha",
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": [
+        "COMO ESCOLHER",
+        "O QUE VAI NA MALA"
+      ],
+      "tam": 84,
+      "fundo": "quarto",
+      "opcoes": {
+        "bagunca": true
+      },
+      "camera": {
+        "x": 540,
+        "y": 1080,
+        "z": 1
+      },
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 540,
+          "y": 1660,
+          "escala": 1.35,
+          "pose": "mao-na-cabeca",
+          "humor": "duvida",
+          "olha": 0.2
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "malona",
+          "camada": "frente",
+          "x": 500,
+          "y": 1760,
+          "escala": 1.05,
+          "violao": true
+        }
+      ],
+      "selo": {
+        "x": 900,
+        "y": 545
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Dê uma nota de 1 a 10",
+      "texto": "Quanto você quer levar cada coisa?",
+      "cor": "azulEscuro",
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 180,
+          "y": 1570,
+          "escala": 0.96,
+          "pose": "apontar-cima",
+          "humor": "feliz",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "mala-conta",
+          "modo": "notas",
+          "y": 255
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Meça quanto cada uma ocupa",
+      "texto": "Na minha mala cabem dez espaços.",
+      "cor": "roxo",
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 180,
+          "y": 1570,
+          "escala": 0.96,
+          "pose": "cintura",
+          "humor": "esperto",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "mala-conta",
+          "modo": "espacos",
+          "y": 255
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Divida a nota pelo espaço",
+      "texto": "Comece pelas maiores!",
+      "cor": "azulEscuro",
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 180,
+          "y": 1570,
+          "escala": 0.96,
+          "pose": "apontar-cima",
+          "humor": "surpreso",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "mala-conta",
+          "modo": "divide",
+          "y": 260
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Teste uma troca",
+      "texto": "Tire uma coisa e veja o que cabe no lugar. A soma melhora?",
+      "cor": "roxo",
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 180,
+          "y": 1570,
+          "escala": 0.96,
+          "pose": "comemora",
+          "humor": "rindo",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "mala-conta",
+          "modo": "troca",
+          "y": 270
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "O QUE VAI NA MALA",
+      "conceito": "problema da mochila",
+      "cor": "azulEscuro",
+      "itens": [
+        {
+          "titulo": "Dê uma nota de 1 a 10",
+          "texto": "para cada coisa que quer levar"
+        },
+        {
+          "titulo": "Meça o espaço",
+          "texto": "quanto cada uma ocupa na mala"
+        },
+        {
+          "titulo": "Divida nota por espaço",
+          "texto": "e comece pelas *maiores*"
+        },
+        {
+          "titulo": "Teste uma troca",
+          "texto": "tire uma e veja o que cabe no lugar"
+        }
+      ],
+      "pergunta": "Minha mala:",
+      "pergunta_larg": 560,
+      "larg": 820,
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 840,
+          "y": 1590,
+          "escala": 1.02,
+          "pose": "apontar",
+          "humor": "esperto",
+          "olha": -0.7
+        }
+      ],
+      "objetos": [],
+      "nota": "Bom atalho, mas não garante a *melhor* mala.",
+      "recuo": 46,
+      "vao": 26
+    }
+  ]
+}

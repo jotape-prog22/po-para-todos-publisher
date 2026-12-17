@@ -4,6 +4,10 @@ __pycache__/
 thumbnails/out/
 *client_secret*.json
 token.json
+# chaves deste projeto (o repositório é público): só o .env.example vai para o git
+.env
+.env.*
+!.env.example
 .DS_Store
 .superpowers/
 videos/**/*.mp4
@@ -33,6 +37,13 @@ instagram/**/reel-moldura.mp4
 instagram/_piloto-*
 instagram/**/corte-bruto.mp4
 instagram/**/lista-cenas.txt
+instagram/**/folha.png
+instagram/**/rascunho.mp4
+instagram/**/rascunho.png
+# quadros renderizados no Blender (refeitos pelo script .py da pasta)
+instagram/**/quadros/
+# voz das Historinhas: refeita por scripts/voz.mjs (as âncoras, em design-system/audio/vozes/, vão para o git)
+instagram/**/voz/
 # temporário do render (renderizar.mjs grava em .<nome>.parcial-<pid>.mp4 e só renomeia no sucesso)
 **/.*.parcial-*.mp4
 # áudio do Pixabay: a licença proíbe distribuir o arquivo isolado e o repositório é público.

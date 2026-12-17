@@ -1,0 +1,48 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "plano 3",
+      "texto": "100 g por dia, em 3 dias de entrega, são 300 g.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história. 3 × 100 = 300. No desenho, o pote sai de 300 e desce 100 por dia: 200, 100, 0."
+    },
+    {
+      "onde": "plano 4",
+      "texto": "Pedir com 300 g, mais 100 g de folga: risco em 400 g.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história. 3 × 100 + 100 = 400. Caminho 2, simulação em python de 30 dias pedindo ao chegar em 400: o pote nunca fica abaixo de 100 g antes da entrega, ou seja, sobra exatamente a folga."
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Ponto de pedido: chegou no risco, pediu.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li a monografia da UFMG sobre controle de estoque de peças (seção de políticas de estoque): 'Na política de Sistema de Ponto de Pedido, emite-se um pedido quando a quantidade disponível cai para um nível igual à demanda durante o lead time mais o estoque de segurança.'",
+      "fonte": "https://repositorio.ufmg.br/bitstream/1843/BUOS-9C3LBX/1/corre__o_final_da_monografia.pdf"
+    },
+    {
+      "onde": "planos 4 e 5",
+      "texto": "O ponto de pedido é o consumo durante a entrega mais a folga (estoque de segurança).",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li o verbete Reorder point: 'Reorder Point = Normal consumption during lead-time + Safety Stock', e a monografia da UFMG da afirmação anterior diz o mesmo. O estoque de segurança protege contra variação da demanda. A folga das visitas é isso.",
+      "fonte": "https://en.wikipedia.org/wiki/Reorder_point"
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Gráfico: estoque começa em 700 g, pede em 400, chega 3 dias depois com 600 g, dois ciclos.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história. 700 − 3 × 100 = 400 (dia 3, pede); 400 − 3 × 100 = 100 (dia 6, chega); 100 + 600 = 700. Repete nos dias 9 e 12. A simulação em python deu os mesmos dias e níveis; o pote ao lado usa a mesma escala."
+    },
+    {
+      "onde": "plano 2",
+      "texto": "O erro não foi pedir pouco. Foi pedir tarde.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Conta da própria história: com o pedido feito em zero e entrega em 3 dias, faltam 3 dias de café seja qual for a quantidade pedida; pedindo em 300 ou mais, não falta."
+    }
+  ]
+}

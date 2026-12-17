@@ -1,0 +1,22 @@
+Embarcar de trás pra frente parece lógico. No teste real, a fila sorteada ganhou dela.
+
+O gargalo do embarque é o corredor. De trás pra frente, todo mundo para no mesmo trecho: enquanto um guarda a mala, os outros esperam. Quando as pessoas se espalham pelo avião, várias malas sobem ao mesmo tempo.
+
+Em 2008, o físico Jason Steffen procurou a melhor ordem com otimização por Monte Carlo: o computador sorteia uma troca na fila, refaz o embarque e só aceita se o tempo não piorar.
+
+Depois veio o teste com 72 passageiros numa réplica de Boeing 757 (Steffen e Hotchkiss, 2011):
+• de trás pra frente: 6min11s
+• ordem sorteada: 4min44s
+• ordem de Steffen: 3min36s
+
+Cada método foi testado uma vez só, e os autores estimam uma incerteza de uns 10%. Os pontinhos do vídeo são uma simulação nossa, em passos, e não em minutos.
+
+📄 arXiv 0802.0733 e arXiv 1108.5211
+
+📲 Manda pra quem precisa ver isso · mais Pesquisa Operacional no canal, link na bio.
+
+🎙️ Narração com voz gerada por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #Aviao #Simulacao #MonteCarlo #Filas #Otimização #UNIRIO

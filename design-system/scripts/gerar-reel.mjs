@@ -3,12 +3,16 @@
 //   tipo "cenas": Cenas do motor de motion (design-system/motion/GUIA.md) num vídeo contínuo, com Trilha ("trilha": "<id>" de
 //   design-system/audio/biblioteca.json, opcional) e Efeitos sonoros; as trocas de Cena caem no compasso da Trilha.
 //   tipo "corte": trecho de um vídeo já publicado no YouTube, baixado com yt-dlp e posto numa moldura de marca animada (título, barra de progresso), com o áudio original.
+//   tipo "historia": Historinha — personagens e narrador com voz sintética (scripts/voz.mjs gera antes; design-system/motion/historia/GUIA.md). Sai daqui o vídeo do Shorts e do Reels.
+//   tipo "livre": narrador + visual próprio do vídeo, desenhado por cena.mjs da pasta (design-system/motion/LIVRE.md).
 // Corte exige yt-dlp instalado (README) e vídeo público (ADR-0008); reel.json: { "tipo": "corte", "video": "<slug>", "inicio": "mm:ss", "fim": "mm:ss", "titulo": "…", "faixa": "…", "legenda": { … } }
 // (titulo ≤ 40 caracteres e faixa ≤ 40: é o que cabe na moldura acima e abaixo do vídeo; o título encolhe em
 // três tamanhos conforme o comprimento — a conta está em instagram/reel.css)
 //
 //   node design-system/scripts/gerar-reel.mjs instagram/<pasta>            # reel.mp4 + reel.png (capa)
 //   node design-system/scripts/gerar-reel.mjs instagram/<pasta> --ver      # prévia no navegador, com som (tipo cenas)
+//   node design-system/scripts/gerar-reel.mjs instagram/<pasta> --folha    # folha.png: um quadro por segundo (tipo historia; sem voz gerada, usa tempos estimados)
+//   node design-system/scripts/gerar-reel.mjs instagram/<pasta> --rascunho # rascunho.mp4 antes da voz (tempos estimados; historia e livre)
 // Legenda: node scripts/legenda.mjs instagram/<pasta> --reel  → reel-legenda.txt. Publicar: node scripts/instagram.mjs --publicar-reel instagram/<pasta>.
 
 import { readFileSync, unlinkSync, existsSync } from "node:fs";
@@ -21,6 +25,7 @@ import { INTERNAS, validarChamadas } from "../motion/cenas/index.mjs";
 import { renderizar as renderizarMotion } from "./motion/renderizar.mjs";
 import { mixar as mixarAudio, rodar as rodarProcesso, MOVIMENTO } from "./motion/mixagem.mjs";
 import { verComposicoes } from "./motion/ver.mjs";
+import { validarHistoria, validarLivre, composicaoDaHistoria, composicaoLivre, folhaDeContato } from "./historia.mjs";
 import { carregarBiblioteca } from "../../scripts/audio.mjs";
 import { validarLegenda } from "../../scripts/legenda.mjs";
 import { preencher } from "./modelo-html.mjs";
@@ -31,14 +36,19 @@ const RAIZ = resolve(DS, "..");
 const canal = JSON.parse(readFileSync(join(RAIZ, "canal.json"), "utf8"));
 
 export class ErroReel extends Error {}
-export const TIPOS_DE_REEL = ["cenas", "corte"];
+export const TIPOS_DE_REEL = ["cenas", "corte", "historia", "livre"];
 export const DURACAO_REEL = { min: 15, max: 90 };   // segundos
 
-export function validarReel(dados, { biblioteca = null } = {}) {
+export function validarReel(dados, { biblioteca = null, pasta = null } = {}) {
   if (!TIPOS_DE_REEL.includes(dados?.tipo)) return [`tipo "${dados?.tipo}" não existe (${TIPOS_DE_REEL.join(", ")})`];
   const erros = [];
   if (!dados.legenda) erros.push('falta "legenda" (gancho, corpo, hashtags_tema)');
   else erros.push(...validarLegenda(dados.legenda, "reel").map((e) => `legenda: ${e}`));
+  if (dados.tipo === "historia" || dados.tipo === "livre") {
+    erros.push(...(dados.tipo === "livre" ? validarLivre(dados, pasta) : validarHistoria(dados)));
+    const b = biblioteca ?? carregarBiblioteca();
+    if (dados.trilha != null && !b.trilhas.some((t) => t.id === dados.trilha)) erros.push(`trilha "${dados.trilha}" não está em design-system/audio/biblioteca.json`);
+  }
   if (dados.tipo === "cenas") {
     if (!Array.isArray(dados.cenas) || !dados.cenas.length) erros.push('tipo cenas precisa de uma lista "cenas"');
     else {
@@ -137,6 +147,16 @@ async function gerarDeCenas(dados, pasta, { ver, renderizar, mixar, biblioteca }
   return gravarComposicao(comp, { pasta, base: "reel", trilhaId: dados.trilha ?? null, capaEm, renderizar, mixar, biblioteca });
 }
 
+async function gerarDeHistoria(dados, pasta, { ver, folha, rascunho, renderizar, mixar, biblioteca }) {
+  const opcoes = { usuario: USUARIO, estimar: folha || ver || rascunho };
+  const comp = dados.tipo === "livre" ? composicaoLivre(dados, pasta, RAIZ, opcoes) : composicaoDaHistoria(dados, pasta, opcoes);
+  if (rascunho) comp.voz = comp.voz.filter((v) => v.arquivo);
+  if (folha) return folhaDeContato(comp, join(pasta, "folha.png"));
+  if (comp.duracao < DURACAO_REEL.min || comp.duracao > DURACAO_REEL.max) throw new ErroReel(`a historinha ficou com ${comp.duracao} s; um reel tem de ${DURACAO_REEL.min} a ${DURACAO_REEL.max} s`);
+  if (ver) return verComposicoes([{ nome: dados.titulo ?? "historinha", comp, trilhaId: dados.trilha ?? null }], { biblioteca, mixar });
+  return gravarComposicao(comp, { pasta, base: rascunho ? "rascunho" : "reel", trilhaId: dados.trilha ?? null, capaEm: dados.capa_em ?? Math.min(1.2, comp.duracao / 2), renderizar, mixar, biblioteca });
+}
+
 export function composicaoDaMoldura(dados, duracao) {
   const cena = { tipo: "moldura", duracao, titulo: dados.titulo, faixa: dados.faixa, minimo: duracao, linha: INTERNAS.moldura.linhaDoTempo() };
   return montarComposicao([cena], { formato: "moldura", usuario: USUARIO });
@@ -161,13 +181,15 @@ async function gerarDeCorte(dados, pasta, { executar, raizVideos, ytDlp, renderi
   return reel;
 }
 
-export async function gerarReel(pasta, { ver = false, renderizar = renderizarMotion, mixar = mixarAudio, biblioteca = null, executar = rodar, raizVideos = join(RAIZ, "videos"), ytDlp = null } = {}) {
+export async function gerarReel(pasta, { ver = false, folha = false, rascunho = false, renderizar = renderizarMotion, mixar = mixarAudio, biblioteca = null, executar = rodar, raizVideos = join(RAIZ, "videos"), ytDlp = null } = {}) {
   const arquivo = join(pasta, "reel.json");
   if (!existsSync(arquivo)) throw new ErroReel(`não achei ${arquivo} — rode a skill reel`);
   const dados = JSON.parse(readFileSync(arquivo, "utf8"));
-  const bib = dados.tipo === "cenas" ? (biblioteca ?? carregarBiblioteca()) : null;   // o Corte nem usa a biblioteca
-  const erros = validarReel(dados, { biblioteca: bib });
+  const bib = dados.tipo !== "corte" ? (biblioteca ?? carregarBiblioteca()) : null;   // o Corte nem usa a biblioteca
+  const erros = validarReel(dados, { biblioteca: bib, pasta });
   if (erros.length) throw new ErroReel(`reel.json inválido:\n- ${erros.join("\n- ")}`);
+  if (dados.tipo === "historia" || dados.tipo === "livre") return gerarDeHistoria(dados, pasta, { ver, folha, rascunho, renderizar, mixar, biblioteca: bib });
+  if (folha || rascunho) throw new ErroReel('--folha e --rascunho só valem para os tipos "historia" e "livre"');
   if (dados.tipo === "cenas") return gerarDeCenas(dados, pasta, { ver, renderizar, mixar, biblioteca: bib });
   if (ver) throw new ErroReel('--ver só vale para tipo "cenas" — o corte é conferido no reel.mp4');
   return gerarDeCorte(dados, pasta, { executar, raizVideos, ytDlp, renderizar });
@@ -182,7 +204,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       const { url } = await gerarReel(resolve(pasta), { ver: true });
       console.log(`Abri a prévia no navegador: ${url}\nQuando terminar de olhar, feche aqui com Ctrl+C.`);
     } else {
-      for (const s of [].concat(await gerarReel(resolve(pasta)))) console.log(relative(RAIZ, s));
+      for (const s of [].concat(await gerarReel(resolve(pasta), { folha: args.includes("--folha"), rascunho: args.includes("--rascunho") }))) console.log(relative(RAIZ, s));
     }
   } catch (e) {
     if (ehErroDoPipeline(e)) { console.error(`erro: ${e.message}`); process.exit(1); }

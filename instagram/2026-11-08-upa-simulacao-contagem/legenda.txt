@@ -1,0 +1,15 @@
+Numa UPA de Contagem, o caso muito urgente deveria esperar 10 min e espera 22. Quem contratar primeiro, na simulação?
+
+Um artigo da revista Pesquisa Operacional, de pesquisadores da UFMG, reproduz no computador o funcionamento de uma UPA: chegada dos pacientes, filas, clínicos, enfermeiros, secretários. É uma simulação de eventos discretos, feita em Python, em código aberto, com dados de quatro meses de 2023.
+
+Nos cenários simulados, os recursos gargalo ficam de 80% a 97% ocupados, e a ordem de contratação que mais ajuda é: clínico geral, enfermeiro de triagem e secretário. Segundo os autores, isso elevaria a efetividade da UPA em 24%. Lembrando: é resultado de simulação de uma única unidade, não uma medição, e não vale como previsão para o SUS.
+
+O card 5 traz um EXEMPLO com números inventados, só para mostrar por que um atendente ocupado 83% do tempo já forma fila quando as chegadas são irregulares.
+
+✍️ Autores: Otávio Martins Vasconcelos, João Flávio de F. Almeida, Christian Soares Santos, Rogério Moraes Brito, Noel Torres Júnior
+
+💾 Salve este post para ler depois · mais conteúdo no link da bio.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #Simulacao #TeoriaDasFilas #GestaoEmSaude #UPA #Otimização #UNIRIO

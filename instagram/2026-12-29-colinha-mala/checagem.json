@@ -1,0 +1,41 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "card 4",
+      "texto": "Toalha 2,00; violão 1,67; tênis 1,67; casaco 1,60.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Refeito em Python: 4/2 = 2; 10/6 = 1,667; 5/3 = 1,667; 8/5 = 1,6. Violão e tênis empatam exatamente."
+    },
+    {
+      "onde": "card 5",
+      "texto": "Na 1ª tentativa, toalha + violão = nota 14 em 8 espaços.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Seguindo a ordem do card 4 (toalha, violão), sobram 2 espaços e não cabem nem o tênis (3) nem o casaco (5): nota 4+10 = 14. Se o desempate fosse pelo tênis, a regra já chegaria aos 17; a legenda avisa."
+    },
+    {
+      "onde": "card 5",
+      "texto": "Tirando o violão cabem casaco e tênis: nota 17 em 10 espaços.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "4+8+5 = 17 e 2+5+3 = 10. Enumerei em Python as 16 combinações das quatro coisas: 17 é a maior nota que cabe em 10 espaços."
+    },
+    {
+      "onde": "cards 4 e 6",
+      "texto": "Dividir valor por espaço é um bom atalho, mas não garante a melhor mala.",
+      "tipo": "fonte",
+      "fonte": "https://sites.icmc.usp.br/andretta/ensino/aulas/sme0216-5826-2-15/aula5-mochila.pdf",
+      "resultado": "confirmada",
+      "como": "Li as notas da professora Marina Andretta (ICMC-USP): o algoritmo 'tem caráter guloso e dá preferência aos objetos de maior valor específico (v/w)' e é tratado como aproximação, porque o problema é NP-difícil. O próprio exemplo do card 5 mostra a falha."
+    },
+    {
+      "onde": "card 6",
+      "texto": "Na Pesquisa Operacional é o problema da mochila.",
+      "tipo": "fonte",
+      "fonte": "https://sites.icmc.usp.br/andretta/ensino/aulas/sme0216-5826-2-15/aula5-mochila.pdf",
+      "resultado": "confirmada",
+      "como": "As mesmas notas: 'encontrar uma coleção de objetos mais valiosa possível que respeite a capacidade da mochila'."
+    }
+  ]
+}

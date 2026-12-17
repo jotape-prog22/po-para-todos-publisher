@@ -1,0 +1,175 @@
+{
+  "tipo": "historia",
+  "titulo": "Vinte pessoas? Vou embora!",
+  "trilha": "estudo-leve",
+  "planos": [
+    {
+      "fundo": "padaria",
+      "opcoes": { "balcao": false, "dia": 4 },
+      "camera": [
+        { "em": 0, "x": 700, "y": 960, "z": 1.16 },
+        { "em": "f1:vou", "x": 560, "y": 960, "z": 1.02 },
+        { "em": "f2", "x": 560, "y": 960, "z": 1.02 },
+        { "em": "f2:saber", "x": 690, "y": 985, "z": 1.2 }
+      ],
+      "objetos": [{ "tipo": "fila", "balcao": true, "opcoes": { "sonhos": 6 }, "frente": 5, "x": 560, "ze": { "x": 660, "pose": "cintura", "humor": "feliz" } }],
+      "elenco": [
+        { "quem": "leo", "x": 845, "y": 1850, "escala": 1.4, "pose": "duvida", "humor": "surpreso", "olha": -0.7, "acoes": [
+          { "em": "f1:vou-0.1", "pose": "mao-na-cabeca", "humor": "irritado", "olha": 0.6, "pulo": 40 },
+          { "em": "f2", "pose": "parado", "humor": "duvida", "olha": -0.2 },
+          { "em": "f2:saber", "pose": "cintura", "humor": "esperto", "olha": -0.6 }
+        ] }
+      ],
+      "letreiros": [
+        { "em": 0, "texto": "20 PESSOAS?!", "ate": "f2-0.05", "y": 420, "cor": "amarelo", "tam": 140 },
+        { "em": "f2:quanto", "texto": "QUANTO DEMORA?", "y": 420, "tam": 120 }
+      ],
+      "sons": [{ "em": 0, "som": "impacto" }],
+      "falas": [
+        { "quem": "leo", "texto": "Vinte pessoas na fila? Vou embora!" },
+        { "quem": "narrador", "texto": "Calma, Léo. Dá pra saber quanto vai demorar." }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": { "cor": "azulEscuro" },
+      "camera": [{ "em": 0, "z": 1 }, { "em": "f1.fim", "z": 1.025, "curva": "linear" }],
+      "objetos": [{ "tipo": "fila-contada", "marcos": [0, "f1:conte", "f1:vinte"] }],
+      "sons": [{ "em": "f1:vinte", "som": "pop" }],
+      "falas": [{ "quem": "narrador", "texto": "Primeiro, conte quantas pessoas estão na sua frente. Vinte." }]
+    },
+    {
+      "fundo": "padaria",
+      "opcoes": { "dia": 4, "sonhos": { "de": 5, "marcos": ["f1:atendidas", "f1:minuto"] } },
+      "camera": [{ "em": 0, "x": 620, "y": 960, "z": 1.1 }, { "em": "f1:quantas", "x": 540, "y": 960, "z": 1 }],
+      "elenco": [
+        { "quem": "ze", "x": 770, "y": 1535, "pose": "cintura", "humor": "feliz", "olha": -0.6, "acoes": [
+          { "em": "f1:atendidas-0.25", "pose": "apontar", "humor": "rindo" },
+          { "em": "f1:por", "pose": "parado", "humor": "feliz", "olha": 0.3 },
+          { "em": "f1:minuto-0.2", "pose": "apontar", "humor": "rindo", "olha": -0.6 },
+          { "em": "f1:duas", "pose": "cintura", "humor": "esperto", "olha": 0 }
+        ] }
+      ],
+      "objetos": [
+        { "tipo": "fila", "camada": "frente", "atras": 3, "marcos": ["f1:atendidas", "f1:minuto"], "escala": 1, "saida": 2.1 },
+        { "tipo": "cronometro", "camada": "tela", "x": 290, "y": 520, "raio": 178, "em": 0.35, "marcos": ["f1:quantas", "f1:duas"] }
+      ],
+      "letreiros": [{ "em": "f1:duas", "texto": ["2 POR", "MINUTO"], "x": 762, "y": 440, "tam": 112, "cor": "amarelo" }],
+      "sons": [{ "em": "f1:duas", "som": "sino" }],
+      "falas": [{ "quem": "narrador", "texto": "Agora olhe pro balcão. Quantas são atendidas por minuto? Duas." }]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": { "cor": "azulEscuro" },
+      "cauda": 0.7,
+      "objetos": [{ "tipo": "pares", "marcos": [0, "f1:dois", "f1:dez"], "dur": 0.9 }],
+      "sons": [{ "em": "f1:dois", "som": "pop" }, { "em": "f1:dez", "som": "impacto" }],
+      "falas": [{ "quem": "narrador", "texto": "Vinte dividido por dois: dez minutos." }]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": { "cor": "azul" },
+      "objetos": [{
+        "tipo": "cartoes-fila",
+        "marcos": [0.3, "f1:operacional+0.25", "f1:serve", "f1:padaria-0.15", "f1:banco-0.15", "f1:pedágio-0.15"],
+        "cartoes": [{ "nome": "PADARIA", "icone": "pao" }, { "nome": "BANCO", "icone": "banco" }, { "nome": "PEDÁGIO", "icone": "pedagio" }]
+      }],
+      "letreiros": [
+        { "em": 0, "texto": "ISSO TEM NOME", "tam": 112, "y": 410, "ate": "f1:lei-0.2" },
+        { "em": "f1:lei", "texto": "LEI DE LITTLE", "tam": 130, "y": 410, "cor": "amarelo" }
+      ],
+      "falas": [{ "quem": "narrador", "texto": "Na pesquisa operacional, essa conta vem da lei de Little. Serve pra padaria, pro banco e pro pedágio." }]
+    },
+    {
+      "fundo": "padaria",
+      "opcoes": { "balcao": false, "dia": 4 },
+      "minimo": 3.8,
+      "camera": [
+        { "em": 0, "x": 760, "y": 1000, "z": 1.3 },
+        { "em": "f1.fim-0.2", "x": 740, "y": 1000, "z": 1.26, "curva": "linear" },
+        { "em": "f1.fim+0.3", "x": 540, "y": 960, "z": 1 }
+      ],
+      "objetos": [
+        { "tipo": "fila", "balcao": true, "opcoes": { "sonhos": { "de": 4, "marcos": ["f1.fim+0.3", "f1.fim+0.7", "f1.fim+1.1", "f1.fim+1.5"] } }, "frente": 5, "x": 560, "passo": 0.3, "saida": 1.1, "marcos": ["f1.fim+0.2", "f1.fim+0.6", "f1.fim+1.0", "f1.fim+1.4"], "esvazia": { "em": "f1.fim", "passo": 0.2 }, "ze": { "x": 660, "pose": "apontar", "humor": "rindo" } },
+        { "tipo": "relogio", "camada": "tela", "x": 300, "y": 470, "raio": 170, "entra": { "em": "f1.fim-0.1" }, "em": "f1.fim+0.2", "dur": 1.5, "de": 10, "para": 10.16667, "previsto": { "em": "f1.fim+0.2", "rotulo": "espera", "texto": "10 min" } }
+      ],
+      "elenco": [
+        { "quem": "leo", "x": 845, "y": 1850, "escala": 1.4, "pose": "cintura", "humor": "esperto", "olha": -0.3, "acoes": [
+          { "em": "f1:eu", "pose": "comemora", "humor": "feliz", "pulo": 50 },
+          { "em": "f1.fim+0.2", "pose": "parado", "olha": -0.7 },
+          { "em": "f1.fim+1.1", "x": -320, "dur": 1.3 }
+        ] }
+      ],
+      "letreiros": [{ "em": "f1:eu", "texto": "EU ESPERO!", "y": 420, "ate": "f1.fim", "cor": "amarelo" }],
+      "sons": [{ "em": "f1.fim", "som": "tick" }, { "em": "f1.fim+0.6", "som": "tick" }],
+      "falas": [{ "quem": "leo", "texto": "Dez minutos eu espero!" }]
+    },
+    {
+      "fundo": "padaria",
+      "opcoes": { "sonhos": 0, "dia": 4, "acabou": { "em": "f2" } },
+      "cauda": 0.5,
+      "camera": [
+        { "em": 0, "x": 540, "y": 970, "z": 1.04 },
+        { "em": "f1:sonho", "x": 500, "y": 985, "z": 1.14 },
+        { "em": "f2", "x": 560, "y": 985, "z": 1.2 }
+      ],
+      "elenco": [
+        { "quem": "ze", "x": 770, "y": 1535, "pose": "cintura", "humor": "feliz", "olha": -0.6, "acoes": [
+          { "em": "f1:sonho+0.1", "pose": "parado", "humor": "surpreso", "olha": 0.1 },
+          { "em": "f1.fim+0.1", "pose": "mao-na-cabeca", "humor": "triste", "olha": -0.4 },
+          { "em": "f2:quarto", "pose": "duvida", "humor": "esperto", "giro": 0.08 }
+        ] },
+        { "quem": "leo", "x": -120, "pose": "acenar", "humor": "feliz", "olha": 0.7, "acoes": [
+          { "em": 0, "x": 250, "dur": 0.6 },
+          { "em": "f1:me", "pose": "apontar", "humor": "feliz" },
+          { "em": "f2", "pose": "parado", "humor": "surpreso" },
+          { "em": "f2:quarto", "pose": "mao-na-cabeca", "humor": "triste" }
+        ] }
+      ],
+      "letreiros": [{ "em": "f2:quarto", "texto": "QUARTO DIA!", "y": 385, "cor": "amarelo" }],
+      "sons": [{ "em": "f2", "som": "pop" }],
+      "falas": [
+        { "quem": "leo", "texto": "Dez minutos certinho! Me vê um sonho." },
+        { "quem": "ze", "texto": "Ih… hoje é o quarto dia.", "pausa": 0.5 }
+      ]
+    },
+    {
+      "fundo": "padaria",
+      "opcoes": { "sonhos": 0, "dia": 4, "acabou": { "em": -1 } },
+      "corte": "seco",
+      "camera": [{ "em": 0, "x": 400, "y": 1010, "z": 1.3 }, { "em": "f1:desiste-0.2", "x": 440, "y": 965, "z": 1.02 }],
+      "objetos": [{ "tipo": "fila", "atras": 3, "desde": 1, "semente": 4, "escala": 1, "desistem": { "em": "f1:desiste+0.1" } }],
+      "elenco": [
+        { "quem": "ze", "x": 770, "y": 1535, "pose": "duvida", "humor": "esperto", "olha": -0.5, "acoes": [{ "em": "f1:desiste", "humor": "rindo", "giro": -0.08 }] },
+        { "quem": "leo", "x": 250, "pose": "mao-na-cabeca", "humor": "triste", "olha": 0.4, "acoes": [
+          { "em": "f1:quem", "pose": "cintura", "humor": "cansado", "olha": 0 },
+          { "em": "f1:desiste", "pose": "bracos", "humor": "irritado", "olha": 0.5 }
+        ] }
+      ],
+      "falas": [{ "quem": "narrador", "texto": "Manda pra quem desiste da fila." }]
+    }
+  ],
+  "legenda": {
+    "gancho": "Vinte pessoas na sua frente. Dá pra saber quanto vai demorar?",
+    "corpo": "Dá, e a conta cabe na cabeça: conte quantas pessoas estão na sua frente e divida por quantas são atendidas em um minuto.\n\nOs números do vídeo são um exemplo: 20 pessoas na frente, 2 atendidas por minuto, 10 minutos de espera. É uma estimativa, e só vale enquanto o ritmo do atendimento se mantiver. Se um caixa fecha no meio, refaça a conta.\n\nEssa divisão vem da lei de Little, da teoria das filas. Ela liga três médias: quanta gente está na fila, quanta gente passa por minuto e quanto tempo cada pessoa espera. Serve para padaria, banco e pedágio.",
+    "hashtags_tema": [
+      "#LeiDeLittle",
+      "#TeoriaDasFilas",
+      "#Fila",
+      "#Matematica"
+    ]
+  },
+  "youtube": {
+    "titulo": "Descubra quanto a fila vai demorar ANTES de entrar #shorts",
+    "descricao": "Vinte pessoas na sua frente. Dá pra saber quanto vai demorar?\n\nDá, e a conta cabe na cabeça: conte quantas pessoas estão na sua frente e divida por quantas são atendidas em um minuto.\n\nOs números do vídeo são um exemplo: 20 pessoas na frente, 2 atendidas por minuto, 10 minutos de espera. É uma estimativa, e só vale enquanto o ritmo do atendimento se mantiver. Se um caixa fecha no meio, refaça a conta.\n\nEssa divisão vem da lei de Little, da teoria das filas. Ela liga três médias: quanta gente está na fila, quanta gente passa por minuto e quanto tempo cada pessoa espera. Serve para padaria, banco e pedágio.\n\n🎙️ Personagens desenhados e vozes geradas por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #LeiDeLittle #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "lei de Little",
+      "teoria das filas",
+      "fila",
+      "tempo de espera",
+      "matemática",
+      "UNIRIO"
+    ]
+  }
+}

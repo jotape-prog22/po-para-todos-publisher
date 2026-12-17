@@ -1,0 +1,83 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "card 2",
+      "texto": "Numa UPA de Contagem (MG), pacientes são classificados por risco pelo sistema de Manchester; para os muito urgentes (laranja) a meta é no máximo 10 minutos; a espera média real é de 22.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/9YWYVY4znBQrJF4PzTFkgMh/?lang=en&ilang=en",
+      "resultado": "confirmada",
+      "como": "Li o artigo no SciELO (WebFetch, por trechos) (DOI 10.1590/0101-7438.2026.046.00298705). Tabela 1, 'Very urgent (Orange)': meta (máx.) 10 min, média real 22 min, simulação 21,87 [19,74; 23,99]. Texto: 'classified according to five types of prioritization (1 to 5) according to Manchester Triage System'; 'the selected UPA' fica em Contagem, MG. Resultados: 'the target of maximum waiting time of very urgent patients is not reached'."
+    },
+    {
+      "onde": "card 2",
+      "texto": "O artigo avalia o que mudaria com mais profissionais.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/9YWYVY4znBQrJF4PzTFkgMh/?lang=en&ilang=en",
+      "resultado": "confirmada",
+      "como": "Cenários 'To Be' do artigo: acrescentar um terceiro profissional na triagem, outro clínico geral, dobrar equipamentos, reduzir secretários; conclusão sobre priorizar contratações."
+    },
+    {
+      "onde": "card 3",
+      "texto": "Simulação de eventos discretos que reproduz chegadas, filas e atendimentos; usa entrevistas com profissionais, registros e quatro meses de dados de 2023; em Python (SimPy), código aberto.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/9YWYVY4znBQrJF4PzTFkgMh/?lang=en&ilang=en",
+      "resultado": "confirmada",
+      "como": "Resumo: discrete-event simulation em SimPy; 'The conceptual model was conceived by interviewing professionals who work in the system'; 'expert knowledge ... was also considered'; 'The historical flow of patients sets probabilistic branches'; 'Data on intervals between arrivals were obtained indirectly' de quatro meses de operação da UPA em 2023; SimPy descrito como 'a Python discrete-event simulation framework'; 'The approach developed in open source can be applied and adjusted to other UPAs of SUS'."
+    },
+    {
+      "onde": "card 4",
+      "texto": "Na simulação, os recursos gargalo ficam de 80% a 97% ocupados; os mais usados (clínico geral, enfermeiro e secretário) formam o gargalo.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/9YWYVY4znBQrJF4PzTFkgMh/?lang=en&ilang=en",
+      "resultado": "confirmada",
+      "como": "Resumo: 'with 80% to 97% utilization of bottleneck resources'. Resultados: 'the most used resources, i.e., GP, nurse, and secretary, represent a bottleneck'. Observação: a seção de métodos também cita exames de sangue e aplicação de medicação como atividades gargalo (e técnicos de enfermagem como o recurso mais usado); o texto do artigo não é totalmente consistente nesse ponto, e o card só reproduz a frase dos resultados e o abstract."
+    },
+    {
+      "onde": "card 4",
+      "texto": "A simulação dos casos muito urgentes dá 21,87 minutos de espera, perto dos 22 reais.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/9YWYVY4znBQrJF4PzTFkgMh/?lang=en&ilang=en",
+      "resultado": "confirmada",
+      "como": "Tabela 1: média real 22 min; simulação 21,87 [19,74; 23,99]."
+    },
+    {
+      "onde": "card 5",
+      "texto": "EXEMPLO: atendente de 10 min por paciente, chegada média de um a cada 12 min: uso 10/12, cerca de 83%; com chegada a cada 10 min, uso 100% e a fila só cresce.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Conta direta 10/12 = 0,833 e 10/10 = 1. Refeita por simulação (node -e, atendimento fixo de 10 min, chegadas exponenciais): com chegada média de 12 min a espera média estabiliza perto de 25 min (25,7 com 10 mil pacientes, 26,1 com 100 mil; a teoria M/D/1 dá rho/(2(1-rho))*10 = 25 min); com chegada média de 10 min a espera média só cresce com o número de pacientes (58,5 com 1 mil, 584,7 com 10 mil, 862,4 com 100 mil). Os números do card são inventados e marcados EXEMPLO; a ideia geral (uso perto de 100% faz a fila crescer) é a teoria de filas, não um resultado do artigo."
+    },
+    {
+      "onde": "card 6",
+      "texto": "Nos cenários simulados, priorizar um clínico geral, um enfermeiro de triagem e um secretário, nessa ordem, elevaria a efetividade da UPA em 24%, segundo os autores.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/9YWYVY4znBQrJF4PzTFkgMh/?lang=en&ilang=en",
+      "resultado": "confirmada",
+      "como": "Resumo: 'the level of effectiveness of the UPA can be increased by 24% if future investment prioritizes hiring a general practitioner, a screening nurse, and a secretary in this sequence'. Conclusão: 'the overall system utilization can be further improved by 24%'. O artigo não define 'efetividade' com precisão (resumo diz effectiveness, conclusão diz utilization); o card usa 'efetividade' como o resumo e atribui aos autores e aos cenários simulados. O número 24% não aparece na seção de resultados, só no resumo e na conclusão."
+    },
+    {
+      "onde": "card 6",
+      "texto": "Tirar qualquer um dos três (clínico geral, enfermeiro de triagem, secretário) deixaria o sistema instável: chega mais gente do que o atendimento dá conta.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/9YWYVY4znBQrJF4PzTFkgMh/?lang=en&ilang=en",
+      "resultado": "confirmada",
+      "como": "Texto do artigo: remover um deles daria 'an unstable system with average arrival rates higher than server rates'; 'the reduction of any of these three functions has a significant negative impact on system efficiency'."
+    },
+    {
+      "onde": "card 7",
+      "texto": "É a simulação de uma só UPA, com chegadas estimadas de forma indireta, e quem desistiu de esperar não foi acompanhado.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/9YWYVY4znBQrJF4PzTFkgMh/?lang=en&ilang=en",
+      "resultado": "confirmada",
+      "como": "Limitações: 'Data on intervals between arrivals were obtained indirectly'; 'some patients give up staying in queue, leaving the system after long waiting times' (não rastreados); 'Data quality can be improved by digitizing data collections'. Estudo de uma UPA em Contagem (MG)."
+    },
+    {
+      "onde": "card 8",
+      "texto": "VASCONCELOS et al., Pesquisa Operacional, v. 46, 2026, DOI 10.1590/0101-7438.2026.046.00298705; cinco autores.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/9YWYVY4znBQrJF4PzTFkgMh/?lang=en&ilang=en",
+      "resultado": "confirmada",
+      "como": "Cabeçalho da página no SciELO: Pesquisa Operacional vol. 46 (2026), DOI acima, autores Otávio Martins Vasconcelos, João Flávio de F. Almeida, Christian Soares Santos, Rogério Moraes Brito, Noel Torres Júnior. O título no SciELO escreve 'SymPy' no lugar de 'SimPy' em um ponto; o texto e o código usam SimPy. A capa corta o título no limite de 110 caracteres; a referência completa vai no card 8."
+    }
+  ]
+}

@@ -3,15 +3,18 @@
 //
 //   node design-system/scripts/gerar-cards.mjs instagram/2026-09-20-kruskal-1956
 //   node design-system/scripts/gerar-cards.mjs instagram/<pasta> --so-html    (só o HTML, sem Chrome)
+//   node design-system/scripts/gerar-cards.mjs instagram/<pasta> --so 3       (tirinha e colinha: só o card 3)
 //
 // cards.json: { "tipo": "artigo" | "aviso" | "curiosidade" | "citacao", "cards": [ { "tipo": "capa" | "ideia" | "fim" | "aviso" | "curiosidade" | "citacao", ...campos } ] }
 // capa e ideia aceitam "imagem": um recorte de tela (.png/.jpg) na pasta do post, desenhado com moldura abaixo do texto.
+// "tirinha" e "colinha" são desenhadas com o elenco das Historinhas (cards-elenco.mjs, instagram/GUIA-ELENCO.md).
 // Campos, limites e sequência por tipo estão em instagram/formatos.json; tudo é validado antes de renderizar.
 
 import { readFileSync, writeFileSync, unlinkSync, existsSync } from "node:fs";
 import { dirname, join, resolve, relative } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { preencher, exportarPng, esc } from "./modelo-html.mjs";
+import { ehDoElenco, validarElenco, gerarCardsDoElenco } from "./cards-elenco.mjs";
 
 const DS = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const RAIZ = resolve(DS, "..");
@@ -28,6 +31,7 @@ export function validarCards(dados) {
   const erros = [];
   const tipo = formatos.tipos[dados.tipo];
   if (!tipo) return [`tipo "${dados.tipo}" não existe (${Object.keys(formatos.tipos).join(", ")})`];
+  if (ehDoElenco(dados.tipo)) return validarElenco(dados);
   const cards = Array.isArray(dados.cards) ? dados.cards : [];
   if (cards.length < tipo.min || cards.length > tipo.max) erros.push(`post do tipo ${dados.tipo} tem de ${tipo.min} a ${tipo.max} cards; há ${cards.length}`);
   cards.forEach((c, i) => {
@@ -85,12 +89,26 @@ export function variaveisDoCard(card, i, total, { ds, usuario }) {
   };
 }
 
-export function gerarCards(pasta, { soHtml = false } = {}) {
+// cards que sobraram de uma versão anterior com mais itens (ou de um --so-html anterior)
+function apagarSobras(pasta, total) {
+  const maxGlobal = Math.max(...Object.values(formatos.tipos).map((t) => t.max));
+  for (let n = total + 1; n <= maxGlobal; n++) {
+    const nn = String(n).padStart(2, "0");
+    for (const velho of [join(pasta, `card-${nn}.png`), join(pasta, `card-${nn}.html`)]) if (existsSync(velho)) unlinkSync(velho);
+  }
+}
+
+// Devolve os arquivos gerados; para tirinha e colinha, uma promessa deles (o desenho sai pelo motor de motion).
+export function gerarCards(pasta, { soHtml = false, so = null, fotografar } = {}) {
   const arquivo = join(pasta, "cards.json");
   if (!existsSync(arquivo)) throw new ErroCards(`não achei ${arquivo}`);
   const dados = JSON.parse(readFileSync(arquivo, "utf8"));
   const erros = validarCards(dados);
   if (erros.length) throw new ErroCards(`cards.json inválido:\n- ${erros.join("\n- ")}`);
+  if (ehDoElenco(dados.tipo)) {
+    if (soHtml) throw new ErroCards(`${dados.tipo} não tem versão em HTML: é desenhada em Canvas — rode sem --so-html`);
+    return gerarCardsDoElenco(dados, pasta, { usuario: canal.instagramUsuario, so, fotografar }).then((saidas) => { apagarSobras(pasta, dados.cards.length); return saidas; });
+  }
   const faltando = dados.cards.filter((c) => c.imagem && !existsSync(join(pasta, c.imagem))).map((c) => c.imagem);
   if (faltando.length) throw new ErroCards(`imagem não encontrada na pasta do post: ${faltando.join(", ")} (gere com design-system/scripts/recortar-tela.mjs)`);
   const ds = relative(pasta, DS).split("\\").join("/") || ".";
@@ -105,26 +123,20 @@ export function gerarCards(pasta, { soHtml = false } = {}) {
     try { exportarPng(html, png, { largura, altura }); } finally { unlinkSync(html); }
     saidas.push(png);
   });
-  // cards que sobraram de uma versão anterior com mais itens (ou de um --so-html anterior)
-  const maxGlobal = Math.max(...Object.values(formatos.tipos).map((t) => t.max));
-  for (let n = dados.cards.length + 1; n <= maxGlobal; n++) {
-    const nn = String(n).padStart(2, "0");
-    for (const velho of [join(pasta, `card-${nn}.png`), join(pasta, `card-${nn}.html`)]) {
-      if (existsSync(velho)) unlinkSync(velho);
-    }
-  }
+  apagarSobras(pasta, dados.cards.length);
   return saidas;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const args = process.argv.slice(2);
-  const pasta = args.find((a) => !a.startsWith("--"));
-  if (!pasta) { console.error("uso: node design-system/scripts/gerar-cards.mjs instagram/<pasta> [--so-html]"); process.exit(1); }
+  const pasta = args.find((a) => !a.startsWith("--") && !/^\d+$/.test(a));
+  const so = args.includes("--so") ? Number(args[args.indexOf("--so") + 1]) : null;
+  if (!pasta) { console.error("uso: node design-system/scripts/gerar-cards.mjs instagram/<pasta> [--so-html] [--so N]"); process.exit(1); }
   try {
-    const saidas = gerarCards(resolve(pasta), { soHtml: args.includes("--so-html") });
+    const saidas = await gerarCards(resolve(pasta), { soHtml: args.includes("--so-html"), so });
     for (const s of saidas) console.log(relative(RAIZ, s));
   } catch (e) {
-    if (e instanceof ErroCards) { console.error(`erro: ${e.message}`); process.exit(1); }
+    if (/^Erro[A-Z]/.test(e?.constructor?.name ?? "")) { console.error(`erro: ${e.message}`); process.exit(1); }
     throw e;
   }
 }

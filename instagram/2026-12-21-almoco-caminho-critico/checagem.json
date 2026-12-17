@@ -1,0 +1,58 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "plano 2-3",
+      "texto": "Salada de 20 para 10 min, e o almoço sai na mesma hora (60 min).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história. Caminho 1, conta: fim = máx(feijão 50+10, arroz 25, salada 20) = 60; com salada 10 continua máx(60, 25, 10) = 60. Caminho 2, script python que calcula o máximo dos três caminhos nos dois cenários: 60 e 60. Caminho crítico = feijão em ambos."
+    },
+    {
+      "onde": "plano 4",
+      "texto": "Barras: feijão 50 (cozinhar) + 10 (temperar) = 60; arroz 25; salada 20.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história. Soma conferida (50+10 = 60). Plausibilidade culinária: Tudogostoso diz que na panela comum o feijão leva de 1 hora a 1h30 após a fervura, e outro texto do mesmo site, 50 a 60 min; 50 min é o limite baixo, mas aceitável para exemplo (não precisa mudar).",
+      "fonte": "https://www.tudogostoso.com.br/noticias/da-para-fazer-feijao-sem-panela-de-pressao-esse-e-o-passo-a-passo-para-ter-um-bom-resultado-usando-uma-panela-comum-a26975.htm"
+    },
+    {
+      "onde": "planos 5 e 6",
+      "texto": "Caminho crítico é a sequência mais demorada.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li as notas de PERT/CPM do IME-USP: 'O Caminho com maior Comprimento é o Caminho Crítico, uma vez que todos os demais Caminhos deverão alcançar o nó FIM antes do Caminho Crítico'; atividades fora dele têm folga, o atraso que podem sofrer sem comprometer a duração total. Wikipedia (CPM) diz o mesmo: caminho mais longo; fora dele há folga.",
+      "fonte": "https://www.ime.usp.br/~rvicente/PERT_CPM.pdf"
+    },
+    {
+      "onde": "planos 5 e 6",
+      "texto": "Pra adiantar o almoço, é na sequência mais demorada que se mexe.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Frase já reescrita: encurtar atividade com folga não antecipa o fim (notas de PERT/CPM do IME-USP). O ganho tem limite: abaixo de 25 min de feijão, o arroz passaria a mandar; no vídeo o feijão vai a 35, ainda o maior.",
+      "fonte": "https://www.ime.usp.br/~rvicente/PERT_CPM.pdf"
+    },
+    {
+      "onde": "planos 7 e 8",
+      "texto": "Panela de pressão: feijão 25 + 10 = 35 min, e continua sendo o caminho crítico.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história. Caminho 1: máx(25+10, 25, 20 ou 10) = 35; feijão segue crítico (35 > arroz 25 > salada). Caminho 2, python: 35 com salada 20 e com salada 10. Culinária: Receiteria dá feijão em panela de pressão, com molho, 20 a 25 min (carioca) e 25 a 30 min (preto), mais 10 a 15 min sem molho, contados depois que a pressão pega. 25 min está dentro da faixa; não precisa mudar. Obs.: se o feijão caísse abaixo de 15 min, o arroz (25) viraria o caminho crítico.",
+      "fonte": "https://www.receiteria.com.br/tempo-de-cozimento-panela-de-pressao/"
+    },
+    {
+      "onde": "plano 9",
+      "texto": "Vale pra obra, pra mudança, pro TCC: descubra o caminho crítico antes de correr.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Caminho crítico é método de gestão de projetos em geral (CPM): IME-USP e Wikipedia o descrevem para redes de atividades de qualquer projeto, com exemplo de obra com prazo e bônus.",
+      "fonte": "https://www.ime.usp.br/~rvicente/PERT_CPM.pdf"
+    },
+    {
+      "onde": "plano 8",
+      "texto": "Vinte e cinco minutos mais cedo.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história: antes máx(50+10, 25, 10) = 60 min; com pressão máx(25+10, 25, 10) = 35 min; 60 − 35 = 25 min."
+    }
+  ]
+}

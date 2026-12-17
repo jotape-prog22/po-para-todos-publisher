@@ -1,0 +1,123 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "card 2",
+      "texto": "Nos EUA, mais de 55 mil pessoas esperavam um rim e cerca de 3.400 morreram na fila em 2002.",
+      "tipo": "fonte",
+      "fonte": "https://stanford.edu/~alroth/papers/kidney.qje.pdf",
+      "resultado": "confirmada",
+      "como": "Li o artigo completo (cópia do site do autor). Introdução: 'There are over 55,000 patients on the waiting list for cadaver kidneys in the United States'; 'In the same year [2002], about 3,400 patients died while on the waiting list'."
+    },
+    {
+      "onde": "card 2",
+      "texto": "Às vezes havia alguém disposto a doar em vida, mas com sangue ou tecidos incompatíveis; o doador voltava para casa.",
+      "tipo": "fonte",
+      "fonte": "https://stanford.edu/~alroth/papers/kidney.qje.pdf",
+      "resultado": "confirmada",
+      "como": "Introdução: 'If the transplant from the willing donor is not feasible, the patient typically enters (or remains on) the queue for a cadaver kidney, while the donor returns home'. Seção II.A: tipo sanguíneo ABO e 'positive crossmatch' (tecidos). O artigo não dá a contagem real dessas pessoas, por isso o card diz só 'às vezes'."
+    },
+    {
+      "onde": "card 3",
+      "texto": "Os dois pares trocam de doador; vender órgãos é crime; as trocas eram raras e quase sempre entre dois pares.",
+      "tipo": "fonte",
+      "fonte": "https://stanford.edu/~alroth/papers/kidney.qje.pdf",
+      "resultado": "confirmada",
+      "como": "Introdução: 'this is a felony under the National Organ Transplant Act'; 'A small number of these two-couple operations have been done'; seção II.B: 'with the recent Johns Hopkins three-pair exchange being a notable exception, mostly among just two pairs'. O crime é citado para os EUA. AER 2005: 'So far these have been rare: as of December 2004, only five exchanges had been performed in the 14 transplant centers in New England'."
+    },
+    {
+      "onde": "card 4",
+      "texto": "Cada paciente aponta para o rim compatível que prefere, cada rim aponta para o paciente que veio com ele, e um rim só vai para uma pessoa.",
+      "tipo": "fonte",
+      "fonte": "https://stanford.edu/~alroth/papers/kidney.qje.pdf",
+      "resultado": "confirmada",
+      "como": "Seção III: 'no kidney can be assigned to more than one patient'; III.B: 'each remaining active patient ti points to his most preferred remaining unassigned kidney or to the wait-list option w … each remaining kidney ki points to its paired recipient ti'. Simplificação: o paciente também pode apontar para a fila, o que o card 5 explica."
+    },
+    {
+      "onde": "card 5",
+      "texto": "Ciclo: cada paciente recebe o rim que apontou e os demais apontam de novo. Sem ciclo, usa-se uma corrente: numa ponta um doador doa para a fila; na outra, um paciente ganha prioridade nela.",
+      "tipo": "fonte",
+      "fonte": "https://stanford.edu/~alroth/papers/kidney.qje.pdf",
+      "resultado": "confirmada",
+      "como": "Seção III.B, passos 2 a 4, e III.A: 'the pair whose patient receives a cadaver kidney in a w-chain as the head and the pair whose donor donates to someone on the cadaver queue as the tail'. Pela regra adotada, o rim da ponta pode antes ser oferecido a outro par; o card descreve o desfecho final."
+    },
+    {
+      "onde": "card 6",
+      "texto": "Com uma das regras, o resultado é eficiente e ninguém ganha ao informar preferências falsas.",
+      "tipo": "fonte",
+      "fonte": "https://stanford.edu/~alroth/papers/kidney.qje.pdf",
+      "resultado": "confirmada",
+      "como": "Teoremas 1 e 2: 'Rule e yields an efficient and strategy-proof mechanism'. Eficiência no sentido de Pareto, entre os pares que participam."
+    },
+    {
+      "onde": "card 6",
+      "texto": "Os dados médicos ficam espalhados entre hospitais.",
+      "tipo": "fonte",
+      "fonte": "https://stanford.edu/~alroth/papers/KidneyAEAPP.pdf",
+      "resultado": "confirmada",
+      "como": "Li o artigo de 2005 (AER 95(2), p. 376-379). Seção II: 'Because medical information is decentralized, some of the procedures for allocating cadaver organs have experienced incentive problems'."
+    },
+    {
+      "onde": "card 7",
+      "texto": "Com 100 pares: cerca de 55% sem troca, 73,6% com trocas entre dois pares, cerca de 89% com ciclos e correntes.",
+      "tipo": "fonte",
+      "fonte": "https://stanford.edu/~alroth/papers/kidney.qje.pdf",
+      "resultado": "confirmada",
+      "como": "Tabela III, n = 100: None 54,79; Paired 73,59; TTCC e 89,44 (preferências 'rational') e 88,97 ('cautious'), ambos com 40% dos pacientes incompatíveis aceitando a opção da fila. Média de 100 simulações por cenário. O texto do artigo arredonda para 'approximately 55 percent', '73.5 percent' e '88–89.5 percent'. São porcentagens de pacientes do grupo transplantados com doador vivo; não incluem os que ganham prioridade na fila."
+    },
+    {
+      "onde": "card 7",
+      "texto": "54,79 ≈ 55%; 73,59 ≈ 73,6%; 89,44 e 88,97 ≈ 89%.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Somei as parcelas da Tabela III por outro caminho (doador próprio + trocas): 54,79 + 0 = 54,79; 54,79 + 18,80 = 73,59; 10,29 + 79,15 = 89,44; 22,81 + 66,16 = 88,97. Batem com o total."
+    },
+    {
+      "onde": "card 8",
+      "texto": "Em setembro de 2004, a Nova Inglaterra aprovou uma central de trocas proposta pelos autores com Francis Delmonico e Susan Saidman.",
+      "tipo": "fonte",
+      "fonte": "https://stanford.edu/~alroth/papers/KidneyAEAPP.pdf",
+      "resultado": "confirmada",
+      "como": "AER 2005, abertura: 'In September, 2004, the Renal Transplant Oversight Committee of New England approved the establishment of a clearinghouse for kidney exchange, proposed by Francis Delmonico, Susan Saidman, and the three authors of this paper'."
+    },
+    {
+      "onde": "card 8",
+      "texto": "A equipe médica preferiu começar só com dois pares por vez, o que já exige quatro cirurgias simultâneas.",
+      "tipo": "fonte",
+      "fonte": "https://stanford.edu/~alroth/papers/KidneyAEAPP.pdf",
+      "resultado": "confirmada",
+      "como": "Seção III: 'Our medical colleagues worried that, at least initially, they could not manage exchanges of larger than two-way'; seção II: 'a two-way exchange … involves four simultaneous surgeries'."
+    },
+    {
+      "onde": "card 9",
+      "texto": "Referência: QJE, v. 119, n. 2, p. 457-488, 2004.",
+      "tipo": "fonte",
+      "fonte": "https://doi.org/10.1162/0033553041382157",
+      "resultado": "confirmada",
+      "como": "OpenAlex pelo DOI: 'Kidney Exchange', 2004-05-01, v. 119, n. 2, p. 457-488, mesmos autores. O PDF traz 'The Quarterly Journal of Economics, May 2004' e começa na página 457."
+    },
+    {
+      "onde": "legenda",
+      "texto": "O método parte do algoritmo de ciclos de troca, que Shapley e Scarf atribuem a David Gale, para um mercado de casas sem dinheiro.",
+      "tipo": "fonte",
+      "fonte": "https://stanford.edu/~alroth/papers/kidney.qje.pdf",
+      "resultado": "confirmada",
+      "como": "Seção II.B: 'Shapley and Scarf [1974] modeled a “housing market” … there is no money in the market … They attribute to David Gale the “top trading cycle” algorithm'."
+    },
+    {
+      "onde": "legenda",
+      "texto": "Em 2005, os autores relataram simulações com o algoritmo de Edmonds para trocas entre dois pares.",
+      "tipo": "fonte",
+      "fonte": "https://stanford.edu/~alroth/papers/KidneyAEAPP.pdf",
+      "resultado": "confirmada",
+      "como": "Seção IV: 'We use versions of Jack Edmond’s (1965) algorithm to find a maximal exchange when the largest feasible cycle/w-chain is 2'."
+    },
+    {
+      "onde": "legenda",
+      "texto": "Primeiro transplante renal pareado do Brasil: HC da USP e Santa Casa de Juiz de Fora; cerca de 200 pares; o médico diz que a lei dificulta a expansão.",
+      "tipo": "fonte",
+      "fonte": "https://medicinasa.com.br/transplante-renal-pareado/",
+      "resultado": "confirmada",
+      "como": "Notícia da Medicina S/A de 29/06/2026, com informações do Jornal da USP, lida inteira: 'realizaram o primeiro transplante renal pareado do Brasil'; 'o projeto reúne cerca de 200 pares'; Elias David Neto diz que a legislação 'acaba dificultando a expansão'. Fonte única e secundária; não achei a matéria original nem a data da cirurgia. A legenda atribui a informação à notícia."
+    }
+  ]
+}

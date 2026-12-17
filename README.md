@@ -199,6 +199,24 @@ Só entra música de graça e com licença clara (Pixabay, Biblioteca de áudio 
 
 Reel ou story que já está na agenda não é regerado quando a biblioteca muda.
 
+### Voz das Historinhas
+
+As Historinhas (vídeos com personagens) usam as vozes do Google Gemini: o narrador é o Charon. Só em Mac com chip Apple (M1 ou mais novo). Uma vez só:
+
+1. Abra o Terminal e instale o `uv`: `brew install uv`
+2. Crie o ambiente da voz: `uv venv --python 3.12 ~/.po-para-todos/voz/mlx`
+3. Instale os programas: `uv pip install --python ~/.po-para-todos/voz/mlx/bin/python "mlx-audio==0.6.11" mlx-whisper librosa soundfile scipy num2words`
+4. Abra https://aistudio.google.com/api-keys, entre com a sua conta Google e clique em **Create API key**.
+5. Copie o modelo: `cp -n .env.example .env`. Abra o `.env`, cole a chave depois de `GEMINI_API_KEY=` e salve. O `.env` não vai para o GitHub.
+
+Para cada vídeo: `node scripts/voz.mjs instagram/<pasta>`. Na tela, cada fala aparece com ✔ e o que o computador entendeu ao "ouvir" a voz; ⚠ quer dizer que vale refazer: `node scripts/voz.mjs instagram/<pasta> --refazer 3`. Ouça sempre o vídeo antes de aprovar: o computador confere as palavras, não se a voz ficou boa.
+
+O nível gratuito dá 10 gravações por dia, e cada vídeo gasta uma por personagem (3 a 5). Dá para fazer dois ou três vídeos por dia. Quando acaba, o programa avisa e guarda o que já gravou: rode o mesmo comando no dia seguinte, depois das 5h.
+
+Se o Google responder que o nível gratuito não está disponível para o projeto, a chave só funciona com faturamento ligado (custa centavos por vídeo). Sem chave, dá para usar a voz que roda no próprio computador, mais robótica: `--motor qwen` (baixa uns 6 GB na primeira vez e pede 16 GB de memória).
+
+Nunca cole a chave em conversa nem ponha no GitHub.
+
 ### O áudio não está no GitHub
 
 As músicas (`design-system/audio/trilhas/*.mp3`) e três efeitos (`whoosh-1.wav`, `caneta-1.wav`, `caneta-2.wav`) vêm do Pixabay. A licença do Pixabay deixa usar o som nos vídeos, mas proíbe distribuir o arquivo sozinho — e este repositório é público. Por isso esses arquivos ficam só no seu computador; o `.gitignore` não deixa o git levá-los. A lista (`biblioteca.json`) e os links continuam no GitHub, e os outros efeitos (Kenney, domínio público) também.

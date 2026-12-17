@@ -287,7 +287,7 @@ export async function publicarReel(pasta, { tokens, canal = lerCanal(), fetchImp
   if (!existsSync(arquivoLegenda)) throw new ErroInstagram(`falta reel-legenda.txt — rode: node scripts/legenda.mjs ${pasta} --reel`);
   if (existsSync(join(pasta, "publicacao-reel.json"))) throw new ErroInstagram("este reel já foi publicado (publicacao-reel.json existe) — apague o arquivo se quiser publicar de novo");
   const arquivoReelJson = join(pasta, "reel.json");
-  if (existsSync(arquivoReelJson) && JSON.parse(readFileSync(arquivoReelJson, "utf8")).tipo === "cenas") {
+  if (existsSync(arquivoReelJson) && JSON.parse(readFileSync(arquivoReelJson, "utf8")).tipo !== "corte") {
     try { carregarChecagem(pasta); } catch (e) { if (e instanceof ErroChecagem) throw new ErroInstagram(e.message); throw e; }
   }
   const legenda = readFileSync(arquivoLegenda, "utf8").trim();

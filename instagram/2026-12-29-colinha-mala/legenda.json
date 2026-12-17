@@ -1,0 +1,10 @@
+{
+  "gancho": "Não cabe tudo na mala. Esta conta de dividir mostra por onde começar, e um teste mostra quando ela erra.",
+  "corpo": "1. Dê uma nota de 1 a 10 para cada coisa.\n2. Meça quanto espaço cada uma ocupa.\n3. Divida a nota pelo espaço e comece pelas maiores.\n4. No fim, teste uma troca: tire uma coisa e veja o que cabe no lugar.\n\nA Bia começou por toalha e violão, nota 14, e sobrou um buraco. Tirou o violão, couberam o casaco e o tênis, e a nota foi a 17. (Violão e tênis empatavam: quem desempatasse pelo tênis chegaria lá direto.)\n\nÉ um bom atalho, não uma garantia. Na Pesquisa Operacional, isso é o problema da mochila.",
+  "autores": null,
+  "hashtags_tema": [
+    "#ProblemaDaMochila",
+    "#Viagem",
+    "#Ferias"
+  ]
+}

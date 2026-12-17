@@ -1,0 +1,15 @@
+Por que a padaria deixa sobrar sonho de propósito?
+
+Sonho que sobra dá prejuízo. Sonho que falta dá mais: o freguês vai embora e a venda vai junto.
+
+Os números do vídeo são um exemplo. O Zé gasta R$ 1 em cada sonho e vende por R$ 4. Se sobra um, perde R$ 1. Se falta um, deixa de ganhar R$ 3. A conta 3 ÷ (3 + 1) dá 75%: ele faz uma quantidade que atende todo mundo em 3 de cada 4 dias.
+
+É o problema do jornaleiro, que precisa decidir quantos jornais comprar antes de saber quantos vai vender. Vale para pão, marmita e qualquer coisa que estraga.
+
+📲 Manda pra quem precisa ver isso · mais Pesquisa Operacional no canal, link na bio.
+
+🎙️ Personagens desenhados e vozes geradas por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #ProblemaDoJornaleiro #Estoque #Padaria #Matematica #Otimização #UNIRIO

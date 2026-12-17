@@ -1,0 +1,42 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "cards 2 e 3",
+      "texto": "O Mercadão tem 4 dos 6 itens; faltam feijão e fruta, e a compra vira três mercados.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Refeito em Python com os conjuntos: Mercadão cobre 4 de 6. O feijão só existe no Azul e a fruta só no Verde, então quem começa pelo Mercadão precisa dos três."
+    },
+    {
+      "onde": "card 4",
+      "texto": "Azul + Verde = 6 de 6, em dois mercados.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Enumerei todas as combinações de 1, 2 e 3 mercados em Python: nenhuma loja sozinha cobre a lista, e o único par que cobre os seis itens é Azul + Verde. O mínimo é dois."
+    },
+    {
+      "onde": "card 5",
+      "texto": "Começar pelo que resolve mais nem sempre dá o menor número de paradas.",
+      "tipo": "fonte",
+      "fonte": "https://cs.umd.edu/class/spring2025/cmsc451-0101/Lects/lect07-set-cover.pdf",
+      "resultado": "confirmada",
+      "como": "Li a aula 7 do CMSC 451 (Univ. de Maryland, Dave Mount): a regra gulosa pega o conjunto com mais elementos descobertos e, no exemplo da figura 2, 'would return a set cover of size 4, whereas the optimal set cover has size 3'."
+    },
+    {
+      "onde": "card 5",
+      "texto": "O nome do problema é cobertura de conjuntos.",
+      "tipo": "fonte",
+      "fonte": "https://cs.umd.edu/class/spring2025/cmsc451-0101/Lects/lect07-set-cover.pdf",
+      "resultado": "confirmada",
+      "como": "A aula define o set cover problem: achar o menor número de conjuntos cuja união contém todos os elementos. 'Cobertura de conjuntos' é a tradução usual."
+    },
+    {
+      "onde": "legenda",
+      "texto": "Em 1971, pesquisadores usaram a mesma ideia para instalar serviços de emergência.",
+      "tipo": "fonte",
+      "fonte": "https://ideas.repec.org/a/inm/oropre/v19y1971i6p1363-1373.html",
+      "resultado": "confirmada",
+      "como": "Li o resumo (não o artigo inteiro) de Toregas, Swain, ReVelle e Bergman, 'The Location of Emergency Service Facilities', Operations Research 19(6), 1971: a localização é vista como um problema de cobertura de conjuntos com custos iguais."
+    }
+  ]
+}

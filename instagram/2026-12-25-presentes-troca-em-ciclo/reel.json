@@ -1,0 +1,1039 @@
+{
+  "tipo": "historia",
+  "titulo": "Ninguém quis trocar comigo!",
+  "trilha": "tutorial-animado",
+  "planos": [
+    {
+      "fundo": "sala",
+      "camera": [
+        {
+          "em": 0,
+          "x": 420,
+          "y": 985,
+          "z": 1.3
+        },
+        {
+          "em": "f1.fim-0.1",
+          "x": 430,
+          "y": 940,
+          "z": 1.22,
+          "curva": "linear"
+        },
+        {
+          "em": "f2+0.2",
+          "x": 540,
+          "y": 960,
+          "z": 1
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 270,
+          "pose": "apontar",
+          "humor": "irritado",
+          "olha": 0.5,
+          "acoes": [
+            {
+              "em": "f1:queria-0.1",
+              "humor": "triste",
+              "olha": 0.2
+            },
+            {
+              "em": "f2+0.1",
+              "humor": "duvida",
+              "olha": 0.7
+            }
+          ]
+        },
+        {
+          "quem": "bia",
+          "x": 830,
+          "pose": "segurar",
+          "humor": "duvida",
+          "olha": -0.6,
+          "acoes": [
+            {
+              "em": "f2",
+              "humor": "triste",
+              "olha": -0.2
+            },
+            {
+              "em": "f2:livro",
+              "humor": "cansado",
+              "olha": -0.5
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "na-pessoa",
+          "camada": "frente",
+          "item": "gravata",
+          "ponto": "mao",
+          "pessoa": {
+            "quem": "leo",
+            "x": 270,
+            "pose": "apontar",
+            "humor": "irritado",
+            "olha": 0.5,
+            "acoes": [
+              {
+                "em": "f1:queria-0.1",
+                "humor": "triste",
+                "olha": 0.2
+              },
+              {
+                "em": "f2+0.1",
+                "humor": "duvida",
+                "olha": 0.7
+              }
+            ]
+          },
+          "escala": 1.05
+        },
+        {
+          "tipo": "na-pessoa",
+          "camada": "frente",
+          "item": "skate",
+          "ponto": "maos",
+          "pessoa": {
+            "quem": "bia",
+            "x": 830,
+            "pose": "segurar",
+            "humor": "duvida",
+            "olha": -0.6,
+            "acoes": [
+              {
+                "em": "f2",
+                "humor": "triste",
+                "olha": -0.2
+              },
+              {
+                "em": "f2:livro",
+                "humor": "cansado",
+                "olha": -0.5
+              }
+            ]
+          },
+          "giro": -0.5,
+          "escala": 0.95,
+          "dy": -6
+        },
+        {
+          "tipo": "balao",
+          "camada": "frente",
+          "x": 270,
+          "y": 640,
+          "item": "skate",
+          "lado": 1,
+          "em": "f1:skate-0.1",
+          "escala": 0.86
+        },
+        {
+          "tipo": "balao",
+          "camada": "frente",
+          "x": 790,
+          "y": 590,
+          "item": "livro",
+          "lado": -1,
+          "em": "f2:livro-0.1",
+          "escala": 0.9
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "texto": "GRAVATA?!",
+          "y": 420,
+          "cor": "amarelo",
+          "ate": "f1:queria",
+          "tam": 150
+        }
+      ],
+      "sons": [
+        {
+          "em": 0,
+          "som": "impacto"
+        },
+        {
+          "em": "f1:skate",
+          "som": "pop"
+        },
+        {
+          "em": "f2:livro",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "leo",
+          "texto": "Uma gravata? Eu queria o skate!"
+        },
+        {
+          "quem": "bia",
+          "texto": "E eu queria o livro."
+        }
+      ]
+    },
+    {
+      "fundo": "sala",
+      "camera": [
+        {
+          "em": 0,
+          "x": 500,
+          "y": 960,
+          "z": 1.02
+        },
+        {
+          "em": "f1:não-0.1",
+          "x": 530,
+          "y": 970,
+          "z": 1.06,
+          "curva": "linear"
+        },
+        {
+          "em": "f2+0.1",
+          "x": 690,
+          "y": 960,
+          "z": 1.2
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 120,
+          "pose": "apontar",
+          "humor": "feliz",
+          "olha": 0.8,
+          "acoes": [
+            {
+              "em": 0.1,
+              "x": 290,
+              "dur": 0.9
+            },
+            {
+              "em": "f1:não",
+              "humor": "surpreso"
+            },
+            {
+              "em": "f2",
+              "humor": "triste",
+              "olha": 0.3,
+              "pose": "parado",
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "quem": "bia",
+          "x": 820,
+          "pose": "segurar",
+          "humor": "neutro",
+          "olha": -0.6,
+          "acoes": [
+            {
+              "em": "f1:ela",
+              "humor": "duvida",
+              "olha": -0.3
+            },
+            {
+              "em": "f1:não",
+              "humor": "irritado",
+              "olha": 0.4,
+              "giro": 0.06
+            },
+            {
+              "em": "f2",
+              "humor": "irritado",
+              "olha": -0.7,
+              "giro": -0.05,
+              "pulo": 40
+            },
+            {
+              "em": "f2:graça",
+              "olha": 0.8,
+              "giro": 0.08,
+              "humor": "esperto"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "na-pessoa",
+          "camada": "frente",
+          "item": "gravata",
+          "ponto": "mao",
+          "pessoa": {
+            "quem": "leo",
+            "x": 120,
+            "pose": "apontar",
+            "humor": "feliz",
+            "olha": 0.8,
+            "acoes": [
+              {
+                "em": 0.1,
+                "x": 290,
+                "dur": 0.9
+              },
+              {
+                "em": "f1:não",
+                "humor": "surpreso"
+              },
+              {
+                "em": "f2",
+                "humor": "triste",
+                "olha": 0.3,
+                "pose": "parado",
+                "dur": 0.5
+              }
+            ]
+          },
+          "escala": 1.05
+        },
+        {
+          "tipo": "na-pessoa",
+          "camada": "frente",
+          "item": "skate",
+          "ponto": "maos",
+          "pessoa": {
+            "quem": "bia",
+            "x": 820,
+            "pose": "segurar",
+            "humor": "neutro",
+            "olha": -0.6,
+            "acoes": [
+              {
+                "em": "f1:ela",
+                "humor": "duvida",
+                "olha": -0.3
+              },
+              {
+                "em": "f1:não",
+                "humor": "irritado",
+                "olha": 0.4,
+                "giro": 0.06
+              },
+              {
+                "em": "f2",
+                "humor": "irritado",
+                "olha": -0.7,
+                "giro": -0.05,
+                "pulo": 40
+              },
+              {
+                "em": "f2:graça",
+                "olha": 0.8,
+                "giro": 0.08,
+                "humor": "esperto"
+              }
+            ]
+          },
+          "giro": -0.5,
+          "escala": 0.95,
+          "dy": -6
+        },
+        {
+          "tipo": "balao",
+          "camada": "frente",
+          "x": 790,
+          "y": 600,
+          "item": "gravata",
+          "lado": -1,
+          "em": "f1:ela-0.1",
+          "nega": {
+            "em": "f1:gravata"
+          },
+          "escala": 0.92
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:gravata",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "O Léo tenta trocar com a Bia. Só que ela não quer gravata."
+        },
+        {
+          "quem": "bia",
+          "texto": "Nem de graça."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "marinho"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.03,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "trocas-pares",
+          "y": 640,
+          "ate": "f1:agora-0.1",
+          "marcos": [
+            "f1:dois",
+            "f1:nenhuma+0.2",
+            "f1:troca+0.25"
+          ]
+        },
+        {
+          "tipo": "trocas-roda",
+          "marcos": [
+            "f1:agora",
+            "f1:três-0.2",
+            99,
+            99,
+            99
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "texto": "DE DOIS EM DOIS",
+          "y": 400,
+          "tam": 110,
+          "ate": "f1:agora-0.15"
+        },
+        {
+          "em": "f1:três-0.1",
+          "texto": "E OS TRÊS?",
+          "y": 370,
+          "tam": 120,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:dois+0.1",
+          "som": "tick"
+        },
+        {
+          "em": "f1:nenhuma+0.3",
+          "som": "tick"
+        },
+        {
+          "em": "f1:troca+0.35",
+          "som": "tick"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "De dois em dois, nenhuma troca dá certo. Agora olhe os três juntos."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "corte": "seco",
+      "opcoes": {
+        "cor": "marinho"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1.03
+        },
+        {
+          "em": "f1.fim",
+          "z": 1,
+          "curva": "linear"
+        }
+      ],
+      "cauda": 0.55,
+      "objetos": [
+        {
+          "tipo": "trocas-roda",
+          "marcos": [
+            -3,
+            -3,
+            "f1:skate-0.15",
+            "f1:livro-0.15",
+            "f1:gravata-0.15"
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": -1,
+          "texto": "E OS TRÊS?",
+          "y": 370,
+          "tam": 120,
+          "cor": "amarelo",
+          "ate": "f1:gravata"
+        },
+        {
+          "em": "f1:gravata+0.5",
+          "texto": "TODO MUNDO FELIZ",
+          "y": 370,
+          "tam": 110,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:skate+0.3",
+          "som": "pop"
+        },
+        {
+          "em": "f1:livro+0.3",
+          "som": "pop"
+        },
+        {
+          "em": "f1:gravata+0.4",
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "O skate vai pro Léo, o livro vai pra Bia, e a gravata vai pro Seu Zé."
+        }
+      ]
+    },
+    {
+      "fundo": "sala",
+      "cauda": 0.6,
+      "camera": [
+        {
+          "em": 0,
+          "x": 540,
+          "y": 940,
+          "z": 1.25
+        },
+        {
+          "em": "f1:gravata",
+          "x": 540,
+          "y": 960,
+          "z": 1.02
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 195,
+          "y": 1500,
+          "escala": 1.05,
+          "pose": "segurar",
+          "humor": "feliz",
+          "olha": 0.5,
+          "acoes": [
+            {
+              "em": "f1:adoro",
+              "humor": "rindo",
+              "pulo": 50
+            }
+          ]
+        },
+        {
+          "quem": "bia",
+          "x": 895,
+          "y": 1500,
+          "escala": 1.05,
+          "pose": "segurar",
+          "humor": "feliz",
+          "olha": -0.5,
+          "acoes": [
+            {
+              "em": "f1:gravata",
+              "humor": "rindo",
+              "pulo": 50
+            }
+          ]
+        },
+        {
+          "quem": "ze",
+          "x": 540,
+          "y": 1580,
+          "escala": 1.25,
+          "pose": "cintura",
+          "humor": "feliz",
+          "olha": 0.15,
+          "acoes": [
+            {
+              "em": "f1:adoro",
+              "pose": "comemora",
+              "humor": "rindo",
+              "olha": -0.1,
+              "pulo": 60
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "na-pessoa",
+          "camada": "frente",
+          "item": "skate",
+          "ponto": "maos",
+          "pessoa": {
+            "quem": "leo",
+            "x": 195,
+            "y": 1500,
+            "escala": 1.05,
+            "pose": "segurar",
+            "humor": "feliz",
+            "olha": 0.5,
+            "acoes": [
+              {
+                "em": "f1:adoro",
+                "humor": "rindo",
+                "pulo": 50
+              }
+            ]
+          },
+          "giro": -0.5,
+          "escala": 0.95
+        },
+        {
+          "tipo": "na-pessoa",
+          "camada": "frente",
+          "item": "livro",
+          "ponto": "maos",
+          "pessoa": {
+            "quem": "bia",
+            "x": 895,
+            "y": 1500,
+            "escala": 1.05,
+            "pose": "segurar",
+            "humor": "feliz",
+            "olha": -0.5,
+            "acoes": [
+              {
+                "em": "f1:gravata",
+                "humor": "rindo",
+                "pulo": 50
+              }
+            ]
+          },
+          "escala": 0.8
+        },
+        {
+          "tipo": "na-pessoa",
+          "camada": "frente",
+          "item": "gravata",
+          "ponto": "pescoco",
+          "pessoa": {
+            "quem": "ze",
+            "x": 540,
+            "y": 1580,
+            "escala": 1.25,
+            "pose": "cintura",
+            "humor": "feliz",
+            "olha": 0.15,
+            "acoes": [
+              {
+                "em": "f1:adoro",
+                "pose": "comemora",
+                "humor": "rindo",
+                "olha": -0.1,
+                "pulo": 60
+              }
+            ]
+          },
+          "escala": 1.15
+        }
+      ],
+      "falas": [
+        {
+          "quem": "ze",
+          "texto": "Eu adoro gravata!"
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.03,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "trocas-roda",
+          "marcos": [
+            -5,
+            -5,
+            -5,
+            -5,
+            -5
+          ],
+          "ate": "f1:vários-0.35"
+        },
+        {
+          "tipo": "troca-rim",
+          "marcos": [
+            "f1:vários-0.2",
+            "f1:assim"
+          ],
+          "paises": [
+            {
+              "em": "f1:organizam",
+              "nome": "Reino Unido"
+            },
+            {
+              "em": "f1:trocas",
+              "nome": "Holanda"
+            },
+            {
+              "em": "f1:doadores",
+              "nome": "Espanha"
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0.1,
+          "texto": "ISSO TEM NOME",
+          "y": 370,
+          "tam": 110,
+          "ate": "f1:troca-0.15"
+        },
+        {
+          "em": "f1:troca",
+          "texto": "TROCA EM CICLO",
+          "y": 370,
+          "tam": 110,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:troca",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na pesquisa operacional, isso é uma troca em ciclo. Em vários países, é assim que se organizam trocas de doadores de rim."
+        }
+      ]
+    },
+    {
+      "fundo": "sala",
+      "cauda": 0.75,
+      "opcoes": {
+        "arvoreX": 660
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 660,
+          "y": 950,
+          "z": 1.28
+        },
+        {
+          "em": "f1:te",
+          "x": 660,
+          "y": 950,
+          "z": 1.24,
+          "curva": "linear"
+        },
+        {
+          "em": "f1:dei+0.4",
+          "x": 520,
+          "y": 960,
+          "z": 1
+        },
+        {
+          "em": "f2.fim",
+          "x": 520,
+          "y": 960,
+          "z": 1.02,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "ze",
+          "x": -230,
+          "y": 1530,
+          "escala": 1.15,
+          "pose": "cintura",
+          "humor": "rindo",
+          "olha": 0.5,
+          "acoes": [
+            {
+              "em": "f1:que",
+              "x": 165,
+              "dur": 1.1
+            },
+            {
+              "em": "f2",
+              "humor": "rindo",
+              "olha": 0.2,
+              "pulo": 46
+            }
+          ]
+        },
+        {
+          "quem": "cida",
+          "x": 850,
+          "pose": "bracos",
+          "humor": "feliz",
+          "olha": -0.6,
+          "acoes": [
+            {
+              "em": "f1:gravata",
+              "pose": "cintura",
+              "humor": "esperto"
+            },
+            {
+              "em": "f2.fim+0.05",
+              "humor": "surpreso",
+              "olha": -0.8,
+              "pose": "mao-na-cabeca"
+            }
+          ]
+        },
+        {
+          "quem": "leo",
+          "x": 520,
+          "y": 1570,
+          "pose": "segurar",
+          "humor": "feliz",
+          "olha": 0.6,
+          "acoes": [
+            {
+              "em": "f1:gravata",
+              "humor": "surpreso"
+            },
+            {
+              "em": "f1:dei",
+              "olha": -0.9
+            },
+            {
+              "em": "f2-0.12",
+              "olha": 0.6,
+              "humor": "feliz"
+            },
+            {
+              "em": "f2:vó",
+              "humor": "cansado",
+              "olha": 0.1
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "na-pessoa",
+          "camada": "frente",
+          "item": "gravata",
+          "ponto": "pescoco",
+          "pessoa": {
+            "quem": "ze",
+            "x": -230,
+            "y": 1530,
+            "escala": 1.15,
+            "pose": "cintura",
+            "humor": "rindo",
+            "olha": 0.5,
+            "acoes": [
+              {
+                "em": "f1:que",
+                "x": 165,
+                "dur": 1.1
+              },
+              {
+                "em": "f2",
+                "humor": "rindo",
+                "olha": 0.2,
+                "pulo": 46
+              }
+            ]
+          },
+          "escala": 1.15
+        },
+        {
+          "tipo": "na-pessoa",
+          "camada": "frente",
+          "item": "skate",
+          "ponto": "maos",
+          "pessoa": {
+            "quem": "leo",
+            "x": 520,
+            "y": 1570,
+            "pose": "segurar",
+            "humor": "feliz",
+            "olha": 0.6,
+            "acoes": [
+              {
+                "em": "f1:gravata",
+                "humor": "surpreso"
+              },
+              {
+                "em": "f1:dei",
+                "olha": -0.9
+              },
+              {
+                "em": "f2-0.12",
+                "olha": 0.6,
+                "humor": "feliz"
+              },
+              {
+                "em": "f2:vó",
+                "humor": "cansado",
+                "olha": 0.1
+              }
+            ]
+          },
+          "giro": -0.5,
+          "escala": 0.95
+        }
+      ],
+      "falas": [
+        {
+          "quem": "cida",
+          "texto": "Léo, gostou da gravata que eu te dei?"
+        },
+        {
+          "quem": "leo",
+          "texto": "Amei, vó…",
+          "pausa": 0.5
+        }
+      ]
+    },
+    {
+      "fundo": "sala",
+      "camera": [
+        {
+          "em": 0,
+          "x": 520,
+          "y": 960,
+          "z": 1.02
+        },
+        {
+          "em": "f1:ganhou",
+          "x": 480,
+          "y": 980,
+          "z": 1.1
+        },
+        {
+          "em": "f1.fim+0.8",
+          "x": 450,
+          "y": 980,
+          "z": 1.2,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 850,
+          "y": 1540,
+          "pose": "bracos",
+          "humor": "feliz",
+          "olha": -0.6,
+          "acoes": [
+            {
+              "em": "f1:meia",
+              "pose": "comemora",
+              "humor": "rindo",
+              "pulo": 40
+            }
+          ]
+        },
+        {
+          "quem": "leo",
+          "x": 420,
+          "pose": "segurar",
+          "humor": "feliz",
+          "olha": 0.3,
+          "acoes": [
+            {
+              "em": "f1:meia+0.15",
+              "humor": "cansado",
+              "olha": 0
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "caixa-presente",
+          "camada": "frente",
+          "x": 420,
+          "y": 1300,
+          "escala": 0.95,
+          "item": "meias",
+          "marcos": [
+            -1,
+            "f1:ganhou+0.15"
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:meia+0.1",
+          "texto": "MEIA!",
+          "y": 440,
+          "cor": "amarelo",
+          "tam": 170
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:meia",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Manda pra quem ganhou meia."
+        }
+      ]
+    }
+  ],
+  "legenda": {
+    "gancho": "O Léo queria o skate da Bia, mas ela não quis a gravata dele. E agora?",
+    "corpo": "De dois em dois, nenhuma troca funciona: quem tem o que você quer não quer o que você tem. Com os três em roda, cada um entrega o seu presente ao seguinte, e todo mundo fica com o que queria.\n\nOs presentes do vídeo são um exemplo inventado, mas a ideia é usada a sério. Em países como Reino Unido, Holanda e Espanha, há programas para quem quer doar um rim a um familiar, mas não é compatível com ele: a pessoa doa para o paciente de outro par, e o familiar dela recebe o rim de outro doador da roda.\n\nNa pesquisa operacional, isso é uma troca em ciclo. O computador procura, entre muitos pares, a combinação de trocas que faz mais transplantes.",
+    "hashtags_tema": [
+      "#Natal",
+      "#TrocaDePresentes",
+      "#DoacaoDeOrgaos"
+    ]
+  },
+  "youtube": {
+    "titulo": "Ninguém quis TROCAR de presente comigo #shorts",
+    "descricao": "O Léo queria o skate da Bia, mas ela não quis a gravata dele. E agora?\n\nDe dois em dois, nenhuma troca funciona: quem tem o que você quer não quer o que você tem. Com os três em roda, cada um entrega o seu presente ao seguinte, e todo mundo fica com o que queria.\n\nOs presentes do vídeo são um exemplo inventado, mas a ideia é usada a sério. Em países como Reino Unido, Holanda e Espanha, há programas para quem quer doar um rim a um familiar, mas não é compatível com ele: a pessoa doa para o paciente de outro par, e o familiar dela recebe o rim de outro doador da roda.\n\nNa pesquisa operacional, isso é uma troca em ciclo. O computador procura, entre muitos pares, a combinação de trocas que faz mais transplantes.\n\n🎙️ Personagens desenhados e vozes geradas por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #Natal #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "troca em ciclo",
+      "troca de presentes",
+      "doação renal pareada",
+      "Natal",
+      "UNIRIO"
+    ]
+  }
+}

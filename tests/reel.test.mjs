@@ -11,7 +11,7 @@ const cena = (extra = {}) => ({ duracao: 10, kicker: "UM DESAFIO", titulo: "PADA
 const legenda = { gancho: "G", corpo: "C", hashtags_tema: ["#A", "#B", "#C"] };
 
 test("validarReel: cenas somam de 15 a 90 s; legenda obrigatória; tipo conhecido", () => {
-  assert.deepEqual(TIPOS_DE_REEL, ["cenas", "corte"]);
+  assert.deepEqual(TIPOS_DE_REEL, ["cenas", "corte", "historia", "livre"]);
   assert.deepEqual(DURACAO_REEL, { min: 15, max: 90 });
   assert.deepEqual(validarReel({ tipo: "cenas", cenas: [cena(), cena()], legenda }), []);
   assert.ok(validarReel({ tipo: "cenas", cenas: [cena()], legenda }).some((e) => e.includes("de 15 a 90 s")));

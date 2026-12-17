@@ -1,0 +1,657 @@
+{
+  "tipo": "livre",
+  "titulo": "A fila bagunçada ganha",
+  "trilha": "detetives-tensos",
+  "capa_em": 3.3,
+  "planos": [
+    {
+      "corte": "seco",
+      "tela": "abertura",
+      "cauda": 0.35,
+      "marcos": [
+        "f1:bagunça-0.1",
+        "f1:trás-0.1",
+        "f1:frente"
+      ],
+      "relogio": [
+        {
+          "em": 0,
+          "s": 420
+        },
+        {
+          "em": "f1:frente",
+          "s": 3024,
+          "curva": "linear"
+        },
+        {
+          "em": "f1.fim+0.3",
+          "s": 3070,
+          "curva": "linear"
+        }
+      ],
+      "camera": [
+        {
+          "em": 0,
+          "x": 0,
+          "y": 400,
+          "z": 3.5,
+          "p": 58,
+          "g": 7,
+          "cy": 930
+        },
+        {
+          "em": 0.25,
+          "x": 0,
+          "y": 385,
+          "z": 3.3,
+          "p": 57,
+          "g": 6,
+          "curva": "linear",
+          "cy": 930
+        },
+        {
+          "em": "f1:rápido+0.1",
+          "x": -150,
+          "y": 262,
+          "z": 1.28,
+          "p": 0,
+          "g": 0,
+          "cy": 985
+        },
+        {
+          "em": "f1.fim+0.3",
+          "x": -150,
+          "y": 262,
+          "z": 1.31,
+          "p": 0,
+          "g": 0,
+          "curva": "linear",
+          "cy": 985
+        }
+      ],
+      "sons": [
+        {
+          "em": 0,
+          "som": "whoosh"
+        },
+        {
+          "em": "f1:frente",
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Embarcar na bagunça é mais rápido que de trás pra frente."
+        }
+      ]
+    },
+    {
+      "corte": "seco",
+      "tela": "tras",
+      "marcos": [
+        "f1:todos-0.1"
+      ],
+      "relogio": [
+        {
+          "em": "f1:param",
+          "s": 555
+        },
+        {
+          "em": "f2.fim+0.2",
+          "s": 598,
+          "curva": "linear"
+        }
+      ],
+      "camera": [
+        {
+          "em": "f1:param+0.1",
+          "x": -300,
+          "y": 400,
+          "z": 2.6,
+          "p": 56,
+          "g": -9,
+          "cy": 930
+        },
+        {
+          "em": "f1.fim",
+          "x": -300,
+          "y": 390,
+          "z": 2.7,
+          "p": 57,
+          "g": -4,
+          "cy": 930,
+          "curva": "linear"
+        },
+        {
+          "em": "f2:mala+0.1",
+          "x": -300,
+          "y": 440,
+          "z": 3.9,
+          "p": 59,
+          "g": 6,
+          "cy": 900
+        },
+        {
+          "em": "f2.fim+0.2",
+          "x": -300,
+          "y": 320,
+          "z": 2.45,
+          "p": 53,
+          "g": 3,
+          "cy": 950
+        }
+      ],
+      "sons": [
+        {
+          "em": 0,
+          "som": "whoosh"
+        },
+        {
+          "em": "f2:guarda",
+          "som": "pop"
+        },
+        {
+          "em": "f2:espera",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Assim, todos param no mesmo trecho."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Um guarda a mala, a fila espera."
+        }
+      ]
+    },
+    {
+      "corte": "seco",
+      "tela": "bagunca",
+      "cauda": 0.4,
+      "marcos": [
+        "f1:bagunça+0.1"
+      ],
+      "relogio": [
+        {
+          "em": "f1:várias-0.1",
+          "s": 560
+        },
+        {
+          "em": "f1.fim+0.3",
+          "s": 589,
+          "curva": "linear"
+        }
+      ],
+      "camera": [
+        {
+          "em": "f1:várias-0.1",
+          "x": 0,
+          "y": 300,
+          "z": 2.6,
+          "p": 50,
+          "g": 8,
+          "cy": 930
+        },
+        {
+          "em": "f1.fim+0.35",
+          "x": 0,
+          "y": 290,
+          "z": 2.5,
+          "p": 46,
+          "g": -2,
+          "cy": 930,
+          "curva": "linear"
+        }
+      ],
+      "sons": [
+        {
+          "em": 0,
+          "som": "whoosh"
+        },
+        {
+          "em": "f1:malas",
+          "som": "pop"
+        },
+        {
+          "em": "f1:sobem",
+          "som": "pop"
+        },
+        {
+          "em": "f1:juntas",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na bagunça, várias malas sobem juntas."
+        }
+      ]
+    },
+    {
+      "corte": "seco",
+      "tela": "busca",
+      "cauda": 0.85,
+      "marcos": [
+        0.05,
+        "f1:trocar-0.1",
+        "f1:fila+0.1",
+        "f1:não-0.1",
+        "f2",
+        "f2:Monte-0.1",
+        "f2.fim"
+      ],
+      "relogio": [
+        {
+          "em": 1.4,
+          "s": 600
+        },
+        {
+          "em": "f2.fim",
+          "s": 20
+        }
+      ],
+      "camera": [
+        {
+          "em": 1.2,
+          "x": 0,
+          "y": 300,
+          "z": 1.3,
+          "p": 0,
+          "g": 0
+        },
+        {
+          "em": "f2.fim+0.6",
+          "x": 300,
+          "y": 300,
+          "z": 1.5,
+          "p": 0,
+          "g": 0
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:trocar-0.1",
+          "som": "tick"
+        },
+        {
+          "em": "f1:fila+0.1",
+          "som": "tick"
+        },
+        {
+          "em": "f1:não-0.1",
+          "som": "tick"
+        },
+        {
+          "em": "f2",
+          "som": "digitar"
+        },
+        {
+          "em": "f2:Monte",
+          "som": "impacto"
+        },
+        {
+          "em": "f2.fim+0.15",
+          "som": "whoosh"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Um físico pôs o computador pra trocar gente na fila, e só aceitar se não piorar."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Otimização por Monte Carlo."
+        }
+      ]
+    },
+    {
+      "corte": "seco",
+      "tela": "steffen",
+      "cauda": 2.1,
+      "marcos": [
+        "f1:duas-0.1",
+        "f2:Janelas-0.05",
+        "f2.fim+0.1",
+        "f2.fim+1.75"
+      ],
+      "relogio": [
+        {
+          "em": 0.5,
+          "s": 62,
+          "curva": "linear"
+        },
+        {
+          "em": "f1:fileiras",
+          "s": 128,
+          "curva": "linear"
+        },
+        {
+          "em": "f1.fim",
+          "s": 150,
+          "curva": "linear"
+        },
+        {
+          "em": "f2.fim+0.1",
+          "s": 735,
+          "curva": "linear"
+        },
+        {
+          "em": "f2.fim+1.75",
+          "s": 2013,
+          "curva": "linear"
+        },
+        {
+          "em": "f2.fim+2.2",
+          "s": 2045,
+          "curva": "linear"
+        }
+      ],
+      "camera": [
+        {
+          "em": 0.75,
+          "x": 332,
+          "y": 400,
+          "z": 2.5,
+          "p": 50,
+          "g": -8,
+          "cy": 930
+        },
+        {
+          "em": "f1.fim",
+          "x": 330,
+          "y": 385,
+          "z": 2.4,
+          "p": 47,
+          "g": 4,
+          "curva": "linear",
+          "cy": 930
+        },
+        {
+          "em": "f2:primeiro",
+          "x": 300,
+          "y": 290,
+          "z": 1.36,
+          "p": 0,
+          "g": 0,
+          "cy": 960
+        },
+        {
+          "em": "f2.fim+0.1",
+          "x": 300,
+          "y": 290,
+          "z": 1.38,
+          "p": 0,
+          "g": 0,
+          "curva": "linear",
+          "cy": 960
+        },
+        {
+          "em": "f2.fim+0.8",
+          "x": 0,
+          "y": 285,
+          "z": 1.07,
+          "p": 0,
+          "g": 0,
+          "cy": 930
+        },
+        {
+          "em": "f2.fim+2.2",
+          "x": 0,
+          "y": 285,
+          "z": 1.07,
+          "p": 0,
+          "g": 0,
+          "cy": 930
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:duas",
+          "som": "tick"
+        },
+        {
+          "em": "f1:fileiras",
+          "som": "pop"
+        },
+        {
+          "em": "f2:Janelas",
+          "som": "pop"
+        },
+        {
+          "em": "f2.fim+0.15",
+          "som": "whoosh"
+        },
+        {
+          "em": "f2.fim+1.75",
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Cada um senta duas fileiras à frente do anterior."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Janelas primeiro."
+        }
+      ]
+    },
+    {
+      "corte": "seco",
+      "tela": "teste",
+      "cauda": 0.6,
+      "marcos": [
+        0.1,
+        "f1:trás",
+        "f2:Bagunça",
+        "f3:fila"
+      ],
+      "relogio": [
+        {
+          "em": 0.1,
+          "s": 2045
+        }
+      ],
+      "camera": [
+        {
+          "em": 0.1,
+          "x": 0,
+          "y": 285,
+          "z": 1.07,
+          "p": 0,
+          "g": 0,
+          "cy": 930
+        },
+        {
+          "em": "f3.fim+0.6",
+          "x": 0,
+          "y": 285,
+          "z": 1.07,
+          "p": 0,
+          "g": 0,
+          "cy": 930
+        }
+      ],
+      "sons": [
+        {
+          "em": 0.1,
+          "som": "impacto"
+        },
+        {
+          "em": "f1:trás",
+          "som": "whoosh"
+        },
+        {
+          "em": "f2:Bagunça",
+          "som": "whoosh"
+        },
+        {
+          "em": "f3:fila",
+          "som": "whoosh"
+        },
+        {
+          "em": "f3.fim",
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Num teste real, de trás pra frente: seis minutos."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Bagunça: menos de cinco."
+        },
+        {
+          "quem": "narrador",
+          "texto": "A fila do físico: três e meio."
+        }
+      ]
+    },
+    {
+      "corte": "seco",
+      "tela": "fim",
+      "cauda": 1.0,
+      "marcos": [
+        "f2:trava-0.1",
+        "f2:corredor",
+        "f3:levanta-0.1",
+        "f3:antes-0.05",
+        "f1:arrumada-0.1"
+      ],
+      "relogio": [
+        {
+          "em": "f1",
+          "s": 2045
+        },
+        {
+          "em": "f2.fim",
+          "s": 2270,
+          "curva": "linear"
+        },
+        {
+          "em": "f3:quem",
+          "s": 4060,
+          "curva": "linear"
+        }
+      ],
+      "camera": [
+        {
+          "em": "f1:boa",
+          "x": -300,
+          "y": 330,
+          "z": 2.3,
+          "p": 46,
+          "g": -6,
+          "cy": 950
+        },
+        {
+          "em": "f1.fim",
+          "x": -300,
+          "y": 320,
+          "z": 2.4,
+          "p": 46,
+          "g": 2,
+          "curva": "linear",
+          "cy": 950
+        },
+        {
+          "em": "f2:trava+0.1",
+          "x": 300,
+          "y": 300,
+          "z": 1.35,
+          "p": 0,
+          "g": 0,
+          "cy": 950
+        },
+        {
+          "em": "f2.fim+0.1",
+          "x": 300,
+          "y": 210,
+          "z": 1.3,
+          "p": 0,
+          "g": 0,
+          "cy": 950
+        },
+        {
+          "em": "f3:levanta",
+          "x": -300,
+          "y": 300,
+          "z": 2.5,
+          "p": 44,
+          "g": 6,
+          "cy": 950
+        },
+        {
+          "em": "f3.fim+1.2",
+          "x": -300,
+          "y": 292,
+          "z": 2.75,
+          "p": 47,
+          "g": -3,
+          "curva": "linear",
+          "cy": 950
+        }
+      ],
+      "sons": [
+        {
+          "em": "f2:trava-0.1",
+          "som": "pop"
+        },
+        {
+          "em": "f2:corredor",
+          "som": "whoosh"
+        },
+        {
+          "em": "f3:levanta",
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Fila boa não é a mais arrumada."
+        },
+        {
+          "quem": "narrador",
+          "texto": "É a que não trava o corredor."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Manda pra quem levanta antes da hora."
+        }
+      ]
+    }
+  ],
+  "legenda": {
+    "gancho": "Embarcar de trás pra frente parece lógico. No teste real, a fila sorteada ganhou dela.",
+    "corpo": "O gargalo do embarque é o corredor. De trás pra frente, todo mundo para no mesmo trecho: enquanto um guarda a mala, os outros esperam. Quando as pessoas se espalham pelo avião, várias malas sobem ao mesmo tempo.\n\nEm 2008, o físico Jason Steffen procurou a melhor ordem com otimização por Monte Carlo: o computador sorteia uma troca na fila, refaz o embarque e só aceita se o tempo não piorar.\n\nDepois veio o teste com 72 passageiros numa réplica de Boeing 757 (Steffen e Hotchkiss, 2011):\n• de trás pra frente: 6min11s\n• ordem sorteada: 4min44s\n• ordem de Steffen: 3min36s\n\nCada método foi testado uma vez só, e os autores estimam uma incerteza de uns 10%. Os pontinhos do vídeo são uma simulação nossa, em passos, e não em minutos.\n\n📄 arXiv 0802.0733 e arXiv 1108.5211",
+    "hashtags_tema": [
+      "#Aviao",
+      "#Simulacao",
+      "#MonteCarlo",
+      "#Filas"
+    ]
+  },
+  "youtube": {
+    "titulo": "A fila BAGUNÇADA enche o avião mais rápido #shorts",
+    "descricao": "Embarcar de trás pra frente parece lógico. No teste real, a fila sorteada ganhou dela.\n\nO gargalo do embarque é o corredor: de trás pra frente, todo mundo para no mesmo trecho e espera um guardar a mala. Em 2008, o físico Jason Steffen procurou a melhor ordem com otimização por Monte Carlo.\n\nTempos medidos com 72 passageiros numa réplica de Boeing 757, um teste por método: de trás pra frente, 6min11s; ordem sorteada, 4min44s; ordem de Steffen, 3min36s. Os pontinhos do vídeo são uma simulação nossa, em passos, e não em minutos.\n\n📄 Steffen (2008), Optimal boarding method for airline passengers: https://arxiv.org/abs/0802.0733\n📄 Steffen e Hotchkiss (2011), Experimental test of airplane boarding methods: https://arxiv.org/abs/1108.5211\n\n🎙️ Narração com voz gerada por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #Aviao #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "embarque de avião",
+      "método de Steffen",
+      "Monte Carlo",
+      "simulação",
+      "filas",
+      "otimização",
+      "UNIRIO"
+    ]
+  }
+}

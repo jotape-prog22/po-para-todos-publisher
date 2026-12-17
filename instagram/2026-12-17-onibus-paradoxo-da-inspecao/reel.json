@@ -1,0 +1,590 @@
+{
+  "tipo": "historia",
+  "titulo": "O ônibus me odeia?",
+  "trilha": "faiscas-espertas",
+  "planos": [
+    {
+      "fundo": "ponto",
+      "camera": [
+        {
+          "em": 0,
+          "x": 520,
+          "y": 980,
+          "z": 1.12
+        },
+        {
+          "em": "f1.fim",
+          "x": 420,
+          "y": 950,
+          "z": 1.28
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 400,
+          "pose": "celular",
+          "humor": "irritado",
+          "olha": 0.4,
+          "acoes": [
+            {
+              "em": "f1:esse-0.1",
+              "pose": "duvida",
+              "olha": 0.1
+            },
+            {
+              "em": "f2",
+              "pose": "cintura",
+              "humor": "duvida",
+              "olha": 0.7
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "texto": "DE NOVO?",
+          "ate": "f2",
+          "y": 440
+        },
+        {
+          "em": "f2:matemática",
+          "texto": "É MATEMÁTICA",
+          "y": 440,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": 0,
+          "som": "impacto"
+        },
+        {
+          "em": "f2:matemática",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "bia",
+          "texto": "De novo? Esse ônibus me odeia!"
+        },
+        {
+          "quem": "narrador",
+          "texto": "Calma, Bia. Não é azar. É matemática."
+        }
+      ]
+    },
+    {
+      "fundo": "ponto",
+      "camera": [
+        {
+          "em": 0,
+          "z": 1.0
+        },
+        {
+          "em": 4.5,
+          "z": 1.08,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 850,
+          "escala": 0.95,
+          "y": 1580,
+          "pose": "bracos",
+          "humor": "duvida",
+          "olha": -0.7,
+          "acoes": [
+            {
+              "em": "f1:minutos",
+              "pose": "duvida",
+              "humor": "irritado"
+            },
+            {
+              "em": "f1:verdade",
+              "pose": "cintura",
+              "humor": "esperto"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "placa",
+          "x": 440,
+          "y": 800,
+          "marcos": [
+            0.05,
+            0.55
+          ]
+        }
+      ],
+      "sons": [
+        {
+          "em": 0.55,
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A placa promete um ônibus a cada dez minutos. E, na média, é verdade."
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:média",
+          "texto": "NA MÉDIA…",
+          "y": 1170,
+          "x": 400,
+          "tam": 100,
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "objetos": [
+        {
+          "tipo": "intervalos",
+          "y": 1120,
+          "marcos": [
+            0,
+            0.2,
+            99,
+            99,
+            "f1:trânsito"
+          ],
+          "de": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "intervalos": [
+            15,
+            5,
+            15,
+            5
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:só",
+          "texto": "SÓ QUE…",
+          "y": 470,
+          "ate": "f1:outro-0.15"
+        },
+        {
+          "em": "f1:outro",
+          "texto": "OUTRO DEMORA",
+          "y": 470,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:coladinho",
+          "som": "pop"
+        },
+        {
+          "em": "f1:demora",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Eles saem certinho. Só que o trânsito embola: um vem coladinho, e o outro demora."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "corte": "seco",
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1:buraco",
+          "z": 1
+        },
+        {
+          "em": "f1:buraco+0.8",
+          "x": 480,
+          "y": 980,
+          "z": 1.22
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "intervalos",
+          "y": 1180,
+          "pessoas": 24,
+          "marcos": [
+            -2,
+            -2,
+            0.5,
+            "f1:buraco"
+          ],
+          "intervalos": [
+            15,
+            5,
+            15,
+            5
+          ]
+        }
+      ],
+      "sons": [
+        {
+          "em": 0.95,
+          "som": "tick"
+        },
+        {
+          "em": 1.3,
+          "som": "tick"
+        },
+        {
+          "em": 1.65,
+          "som": "tick"
+        },
+        {
+          "em": 2.0,
+          "som": "tick"
+        },
+        {
+          "em": 2.35,
+          "som": "tick"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Agora, chegue no ponto numa hora qualquer. É bem mais fácil cair no buraco grande do que no pequeno."
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:buraco",
+          "texto": "BURACO GRANDE",
+          "y": 440,
+          "tam": 120,
+          "cor": "amarelo"
+        }
+      ]
+    },
+    {
+      "fundo": "ponto",
+      "camera": [
+        {
+          "em": 0,
+          "x": 540,
+          "y": 960,
+          "z": 1.1
+        },
+        {
+          "em": "f2",
+          "x": 540,
+          "y": 940,
+          "z": 1.18
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 540,
+          "pose": "mao-na-cabeca",
+          "humor": "surpreso",
+          "olha": 0.2,
+          "acoes": [
+            {
+              "em": "f2:quatro",
+              "pose": "duvida",
+              "humor": "triste"
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f2",
+          "texto": "3 EM CADA 4",
+          "cor": "amarelo",
+          "y": 440
+        }
+      ],
+      "sons": [
+        {
+          "em": "f2",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "bia",
+          "texto": "Então eu sempre pego o pior?"
+        },
+        {
+          "quem": "narrador",
+          "texto": "Três em cada quatro vezes!"
+        }
+      ]
+    },
+    {
+      "fundo": "ponto",
+      "camera": [
+        {
+          "em": 0,
+          "x": 540,
+          "y": 930,
+          "z": 1.25
+        },
+        {
+          "em": "f1.fim",
+          "x": 540,
+          "y": 950,
+          "z": 1.12
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 540,
+          "pose": "bracos",
+          "humor": "duvida",
+          "olha": -0.3,
+          "acoes": [
+            {
+              "em": "f1:inspeção",
+              "pose": "mao-na-cabeca",
+              "humor": "surpreso"
+            },
+            {
+              "em": "f1:tem",
+              "pose": "comemora",
+              "humor": "feliz",
+              "pulo": 70
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:paradoxo-0.1",
+          "texto": [
+            "PARADOXO",
+            "DA INSPEÇÃO"
+          ],
+          "tam": 118,
+          "y": 450,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:paradoxo",
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "É o paradoxo da inspeção. E tem conserto:"
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "marinho"
+      },
+      "objetos": [
+        {
+          "tipo": "intervalos",
+          "y": 590,
+          "altura": 190,
+          "intervalos": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "marcos": [
+            -2,
+            -2,
+            99,
+            99,
+            "f1:colou"
+          ],
+          "de": [
+            15,
+            5,
+            15,
+            5
+          ]
+        },
+        {
+          "tipo": "espera",
+          "y": 905,
+          "titulo": "Espera média no ponto",
+          "marcos": [
+            "f1:normal",
+            "f1:espera"
+          ],
+          "barras": [
+            {
+              "rotulo": "ônibus embolado",
+              "valor": 6.25,
+              "texto": "6 min 15 s",
+              "cor": "laranja"
+            },
+            {
+              "rotulo": "ônibus regular",
+              "valor": 5,
+              "texto": "5 min",
+              "cor": "verde"
+            }
+          ]
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:colou",
+          "som": "pop"
+        },
+        {
+          "em": "f1:cai",
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "segurar um pouco o ônibus que colou no da frente. O intervalo volta ao normal, e a espera no ponto cai."
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:segurar",
+          "texto": "SEGURA AÍ!",
+          "y": 295,
+          "tam": 92,
+          "cor": "amarelo",
+          "ate": "f1:normal"
+        }
+      ]
+    },
+    {
+      "fundo": "ponto",
+      "opcoes": {
+        "tarde": true
+      },
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 330,
+          "pose": "acenar",
+          "humor": "feliz",
+          "olha": 0.8,
+          "acoes": [
+            {
+              "em": "f1",
+              "pose": "mao-na-cabeca",
+              "humor": "irritado",
+              "olha": 0.6
+            },
+            {
+              "em": "f2",
+              "pose": "cintura",
+              "humor": "cansado",
+              "olha": 0
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "onibus",
+          "camada": "frente",
+          "x": 1700,
+          "y": 1880,
+          "escala": 0.95,
+          "cor": "azul",
+          "percurso": [
+            {
+              "em": 0,
+              "x": 860,
+              "dur": 0.9
+            }
+          ]
+        },
+        {
+          "tipo": "onibus",
+          "camada": "frente",
+          "x": 1900,
+          "y": 1960,
+          "escala": 0.95,
+          "cor": "vermelho",
+          "percurso": [
+            {
+              "em": "f1:vieram-0.3",
+              "x": 480,
+              "dur": 0.8
+            }
+          ]
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:dois",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "bia",
+          "texto": "Ah, não… agora vieram dois!",
+          "pausa": 0.6
+        },
+        {
+          "quem": "narrador",
+          "texto": "Manda pra quem vive no ponto."
+        }
+      ]
+    }
+  ],
+  "legenda": {
+    "gancho": "Por que o seu ônibus sempre demora mais do que a placa promete?",
+    "corpo": "A placa diz 10 minutos, e a média está certa. Mas quem chega numa hora qualquer tem mais chance de cair no intervalo comprido do que no curto.\n\nNo exemplo do vídeo, os ônibus saem de 10 em 10 minutos, mas o trânsito embola e eles passam no ponto com 5 e 15 de intervalo. A média continua 10, só que 3 em cada 4 chegadas caem no buraco de 15. A espera média sobe de 5 para 6 minutos e 15 segundos.\n\nO conserto é segurar um pouco o ônibus que colou no da frente, para o intervalo voltar a ser regular no ponto.\n\nO nome disso é paradoxo da inspeção, e aparece em filas, trens e até elevadores.",
+    "hashtags_tema": [
+      "#TeoriaDasFilas",
+      "#TransportePublico",
+      "#Matematica"
+    ]
+  },
+  "youtube": {
+    "titulo": "Por que o ônibus SEMPRE demora mais com você? #shorts",
+    "descricao": "Por que o seu ônibus sempre demora mais do que a placa promete?\n\nA placa diz 10 minutos, e a média está certa. Mas quem chega numa hora qualquer tem mais chance de cair no intervalo comprido do que no curto.\n\nNo exemplo do vídeo, os ônibus saem de 10 em 10 minutos, mas o trânsito embola e eles passam no ponto com 5 e 15 de intervalo. A média continua 10, só que 3 em cada 4 chegadas caem no buraco de 15. A espera média sobe de 5 para 6 minutos e 15 segundos.\n\nO conserto é segurar um pouco o ônibus que colou no da frente, para o intervalo voltar a ser regular no ponto.\n\nO nome disso é paradoxo da inspeção, e aparece em filas, trens e até elevadores.\n\n🎙️ Personagens desenhados e vozes geradas por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #TeoriaDasFilas #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "teoria das filas",
+      "paradoxo da inspeção",
+      "ônibus",
+      "matemática",
+      "UNIRIO"
+    ]
+  }
+}

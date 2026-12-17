@@ -1,0 +1,51 @@
+{
+  "tipo": "artigo",
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "KIDNEY EXCHANGE",
+      "autores": "Alvin E. Roth, Tayfun Sönmez, M. Utku Ünver",
+      "onde": "Quarterly Journal of Economics, 2004"
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "O problema",
+      "texto": "Nos Estados Unidos, mais de 55 mil pessoas esperavam um rim, e cerca de 3.400 morreram na fila em 2002. Às vezes havia alguém disposto a doar em vida, mas com sangue ou tecidos incompatíveis. Nesse caso, o doador voltava para casa."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "A troca entre pares",
+      "texto": "Se o doador do par A serve para o paciente do par B, e o do par B para o paciente do par A, os dois pares trocam de doador. Não há pagamento: vender órgãos é crime. Em 2004 essas trocas eram raras e quase sempre entre dois pares."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "O modelo",
+      "texto": "A decisão é qual rim vai para qual paciente. O problema vira um grafo: pontos ligados por setas. Cada paciente aponta para o rim compatível que prefere, e cada rim aponta para o paciente que veio com ele. A restrição: um rim só pode ir para uma pessoa."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Ciclos e correntes",
+      "texto": "Se as setas fecham um ciclo, cada paciente dele recebe o rim que apontou, e os demais apontam de novo. Sem ciclo, usa-se uma corrente: numa ponta, um doador doa para a fila de espera; na outra, um paciente ganha prioridade nessa fila."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "O que o método garante",
+      "texto": "Com uma das regras para escolher a corrente, o resultado é eficiente: nenhum par melhora sem que outro piore. E ninguém ganha ao informar preferências falsas. Isso conta porque os dados médicos ficam espalhados entre hospitais."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "O resultado simulado",
+      "texto": "Os autores simularam grupos de 100 pares com dados dos Estados Unidos. Sem troca, cerca de 55% dos pacientes recebiam o rim de um doador vivo. Com trocas entre dois pares, 73,6%. Com ciclos e correntes, cerca de 89%."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Na prática",
+      "texto": "Em setembro de 2004, a região da Nova Inglaterra aprovou uma central de trocas proposta pelos autores com Francis Delmonico e Susan Saidman. A equipe médica preferiu começar só com dois pares por vez, o que já exige quatro cirurgias simultâneas."
+    },
+    {
+      "tipo": "fim",
+      "texto": "ROTH, A. E.; SÖNMEZ, T.; ÜNVER, M. U. Kidney exchange. The Quarterly Journal of Economics, v. 119, n. 2, p. 457-488, 2004.",
+      "link": "doi.org/10.1162/0033553041382157"
+    }
+  ]
+}

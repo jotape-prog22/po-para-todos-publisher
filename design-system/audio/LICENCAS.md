@@ -26,6 +26,8 @@ Todo som usado nos vídeos do Instagram vem de fonte gratuita com licença expl�
 | efeitos/caneta-1.wav | Efeito (caneta) | freesound_community — Pencil Writing on Paper — https://pixabay.com/sound-effects/film-special-effects-pencil-writing-on-paper-84424/ | Pixabay Content License |
 | efeitos/caneta-2.wav | Efeito (caneta) | spinopel — Hand lettering with marker pen — https://pixabay.com/sound-effects/film-special-effects-hand-lettering-with-marker-pen-345733/ | Pixabay Content License |
 
+| vozes/*.wav | Âncoras de voz das Historinhas | Sintéticas, desenhadas por descrição com Qwen3-TTS — https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign | modelo Apache-2.0 |
+
 - **Pixabay Content License**: uso comercial gratuito, sem atribuição obrigatória; não vender o arquivo isolado. https://pixabay.com/service/license-summary/
 - **CC0**: domínio público. https://creativecommons.org/publicdomain/zero/1.0/
 - **YouTube Audio Library — sem atribuição**: uso livre em vídeos, sem crédito. https://studio.youtube.com (Biblioteca de áudio)

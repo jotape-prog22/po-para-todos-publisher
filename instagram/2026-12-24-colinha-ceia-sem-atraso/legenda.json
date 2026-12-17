@@ -1,0 +1,10 @@
+{
+  "gancho": "Ceia às 21h. A que horas o peru precisa começar? Dá para descobrir com uma soma.",
+  "corpo": "A Dona Cida não corre na véspera: ela soma a sequência mais longa e conta para trás.\n\n1. Liste tudo, com o tempo de cada coisa.\n2. Marque o que depende do quê.\n3. Some cada sequência.\n4. Comece pela mais longa; o resto se encaixa na folga.\n\nNo exemplo, o peru leva 230 minutos entre temperar, assar e descansar: 17h10. Troque pelos tempos da sua receita, porque cada forno é um forno.\n\nNa Pesquisa Operacional, essa sequência mais longa é o caminho crítico. Feliz Natal!",
+  "autores": null,
+  "hashtags_tema": [
+    "#CaminhoCritico",
+    "#CeiaDeNatal",
+    "#Planejamento"
+  ]
+}

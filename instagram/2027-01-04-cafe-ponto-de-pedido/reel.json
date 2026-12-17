@@ -1,0 +1,172 @@
+{
+  "tipo": "historia",
+  "titulo": "Acabou o café!",
+  "trilha": "tutorial-animado",
+  "planos": [
+    {
+      "fundo": "cozinha",
+      "opcoes": { "panelas": false, "hora": 7 },
+      "camera": [
+        { "em": 0, "x": 760, "y": 960, "z": 1.25 },
+        { "em": "f1.fim", "x": 740, "y": 960, "z": 1.2, "curva": "linear" },
+        { "em": "f2+0.1", "x": 540, "y": 960, "z": 1 },
+        { "em": "f2.fim", "x": 540, "y": 960, "z": 1.02, "curva": "linear" },
+        { "em": "f3+0.1", "x": 730, "y": 940, "z": 1.24 }
+      ],
+      "elenco": [
+        { "quem": "cida", "x": 800, "y": 1440, "pose": "segurar", "humor": "surpreso", "olha": -0.3, "acoes": [
+          { "em": "f1:acabou", "humor": "irritado", "olha": -0.6 },
+          { "em": "f2", "humor": "duvida" },
+          { "em": "f3", "pose": "mao-na-cabeca", "humor": "surpreso", "olha": -0.5 }
+        ] },
+        { "quem": "leo", "x": 270, "y": 1500, "pose": "parado", "humor": "surpreso", "olha": 0.7, "acoes": [
+          { "em": "f2-0.15", "pose": "celular", "humor": "esperto", "olha": 0.5 },
+          { "em": "f3", "humor": "duvida", "olha": 0.7 }
+        ] }
+      ],
+      "objetos": [
+        { "tipo": "pote", "camada": "frente", "x": 800, "y": 1098, "nivel": 0, "virado": {}, "maos": "cida", "some_maos": { "em": "f3-0.1" }, "treme": { "em": 0.1, "dur": 1.3 }, "grao": { "em": "f1:café" }, "percurso": [{ "em": "f3-0.1", "x": 640, "y": 1152, "dur": 0.28, "virado": false }] }
+      ],
+      "letreiros": [
+        { "em": 0, "texto": "ACABOU O CAFÉ!", "ate": "f2", "y": 420, "cor": "amarelo", "tam": 130 },
+        { "em": "f3", "texto": "3 DIAS?!", "y": 420, "tam": 170 }
+      ],
+      "sons": [{ "em": 0, "som": "impacto" }, { "em": "f3+0.15", "som": "pop" }],
+      "falas": [
+        { "quem": "cida", "texto": "Léo! Acabou o café!" },
+        { "quem": "leo", "texto": "Já pedi, vó. Chega em três dias." },
+        { "quem": "cida", "texto": "Três dias?!" }
+      ]
+    },
+    {
+      "fundo": "cozinha",
+      "opcoes": { "panelas": false, "hora": 7, "relogio": false },
+      "camera": [{ "em": 0, "x": 540, "y": 960, "z": 1.02 }, { "em": "f1.fim", "x": 550, "y": 970, "z": 1.08, "curva": "linear" }],
+      "elenco": [
+        { "quem": "leo", "x": 230, "y": 1500, "pose": "celular", "humor": "duvida", "olha": 0.6, "acoes": [
+          { "em": "f1:pouco", "pose": "cintura", "humor": "esperto" },
+          { "em": "f1:tarde", "pose": "mao-na-cabeca", "humor": "surpreso" }
+        ] }
+      ],
+      "objetos": [{ "tipo": "pedido", "camada": "frente", "x": 735, "y": 880, "marcos": [0, "f1:pouco", "f1:tarde"] }],
+      "letreiros": [{ "em": "f1:tarde", "texto": "TARDE!", "x": 240, "y": 470, "tam": 96, "cor": "amarelo" }],
+      "sons": [{ "em": "f1:tarde", "som": "impacto" }],
+      "falas": [{ "quem": "narrador", "texto": "O erro não foi pedir pouco. Foi pedir tarde." }]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": { "cor": "azulEscuro" },
+      "cauda": 0.6,
+      "objetos": [{ "tipo": "consumo", "modo": "gasto", "marcos": ["f1:cem", "f1:três", "f1:entrega", "f1:embora", "f1:trezentos"] }],
+      "sons": [{ "em": "f1:trezentos", "som": "pop" }],
+      "falas": [{ "quem": "narrador", "texto": "A casa gasta cem gramas por dia. Em três dias de entrega, vão embora trezentos." }]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": { "cor": "azulEscuro" },
+      "corte": "seco",
+      "cauda": 0.5,
+      "objetos": [
+        { "tipo": "consumo", "modo": "risco", "marcos": ["f1:trezentos", "f1:folga"] },
+        { "tipo": "xicara", "camada": "frente", "x": 704, "y": 1194, "escala": 0.8, "em": "f1:visita+0.1", "cor": "vermelho" },
+        { "tipo": "xicara", "camada": "frente", "x": 944, "y": 1194, "escala": 0.8, "em": "f1:visita+0.2", "cor": "azul" }
+      ],
+      "elenco": [
+        { "quem": "ze", "x": 1400, "y": 1374, "escala": 0.6, "pose": "acenar", "humor": "feliz", "olha": -0.6, "acoes": [{ "em": "f1:aparece-0.1", "x": 950, "dur": 0.5 }, { "em": "f1:visita", "pose": "segurar", "humor": "rindo" }] },
+        { "quem": "bia", "x": 1300, "y": 1378, "escala": 0.62, "pose": "acenar", "humor": "feliz", "olha": -0.5, "acoes": [{ "em": "f1:porque", "x": 710, "dur": 0.6 }, { "em": "f1:visita", "pose": "segurar", "humor": "rindo" }] }
+      ],
+      "letreiros": [
+        { "em": "f1:peça", "texto": "PEÇA ANTES!", "ate": "f1:folga-0.2", "y": 420, "tam": 130 },
+        { "em": "f1:folga", "texto": "MAIS UMA FOLGA", "y": 420, "cor": "amarelo", "tam": 130 }
+      ],
+      "sons": [{ "em": "f1:trezentos", "som": "caneta" }, { "em": "f1:folga", "som": "pop" }],
+      "falas": [{ "quem": "narrador", "texto": "Então peça quando ainda tem trezentos no pote. E mais uma folga, porque sempre aparece visita." }]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": { "cor": "azul" },
+      "cauda": 0.9,
+      "objetos": [{ "tipo": "dente-de-serra", "marcos": ["f1:ponto", "f1:risco", "f1:pediu", "f1.fim+0.4"] }],
+      "letreiros": [
+        { "em": 0, "texto": "ISSO TEM NOME", "tam": 112, "y": 410, "ate": "f1:ponto-0.2" },
+        { "em": "f1:ponto", "texto": "PONTO DE PEDIDO", "y": 410, "cor": "amarelo", "tam": 120 }
+      ],
+      "sons": [{ "em": "f1:pediu", "som": "sino" }],
+      "falas": [{ "quem": "narrador", "texto": "Na pesquisa operacional, é o ponto de pedido. Faça um risco no pote: chegou no risco, pediu." }]
+    },
+    {
+      "fundo": "cozinha",
+      "opcoes": { "panelas": false, "hora": 7.5 },
+      "cauda": 0.6,
+      "camera": [
+        { "em": 0, "x": 300, "y": 960, "z": 1.2 },
+        { "em": "f1.fim", "x": 310, "y": 960, "z": 1.24, "curva": "linear" },
+        { "em": "f2", "x": 540, "y": 960, "z": 1 },
+        { "em": "f3-0.15", "x": 540, "y": 960, "z": 1 },
+        { "em": "f3+0.2", "x": 300, "y": 960, "z": 1.45 }
+      ],
+      "elenco": [
+        { "quem": "cida", "x": 870, "y": 1440, "pose": "cintura", "humor": "feliz", "olha": -0.6, "acoes": [
+          { "em": "f1.fim-0.1", "pose": "segurar", "humor": "esperto" },
+          { "em": "f2:açúcar", "humor": "duvida", "olha": -0.7 }
+        ] },
+        { "quem": "leo", "x": 240, "y": 1490, "pose": "apontar", "humor": "feliz", "olha": 0.5, "acoes": [
+          { "em": "f1:nunca", "pose": "comemora", "humor": "rindo", "pulo": 60 },
+          { "em": "f2:açúcar", "pose": "parado", "humor": "surpreso", "olha": 0.7 },
+          { "em": "f3-0.3", "olha": 0, "humor": "neutro" },
+          { "em": "f3", "pose": "mao-na-cabeca", "humor": "triste", "olha": -0.3 }
+        ] }
+      ],
+      "objetos": [
+        { "tipo": "pote", "camada": "frente", "x": 525, "y": 1262, "w": 210, "h": 270, "nivel": 0.95, "risco": { "em": "f1:pronto", "nivel": 0.62 } },
+        { "tipo": "pote", "camada": "frente", "x": 870, "y": 1098, "em": "f1.fim", "nivel": 0, "conteudo": "acucar", "rotulo": "AÇÚCAR", "virado": { "em": "f2:o" }, "maos": "cida", "treme": { "em": "f2:açúcar", "dur": 1.1 } }
+      ],
+      "letreiros": [{ "em": "f2:açúcar", "texto": "E O AÇÚCAR?", "ate": "f3-0.1", "y": 420, "cor": "amarelo", "tam": 140 }],
+      "sons": [{ "em": "f2:açúcar", "som": "pop" }],
+      "falas": [
+        { "quem": "leo", "texto": "Pronto, vó! Nunca mais falta café." },
+        { "quem": "cida", "texto": "E o açúcar?", "pausa": 0.2 },
+        { "quem": "leo", "texto": "Ih…", "pausa": 0.6 }
+      ]
+    },
+    {
+      "fundo": "cozinha",
+      "opcoes": { "panelas": false, "hora": 7.5 },
+      "corte": "seco",
+      "camera": [{ "em": 0, "x": 540, "y": 960, "z": 1.12 }, { "em": "f1:acaba", "x": 540, "y": 960, "z": 1 }],
+      "elenco": [
+        { "quem": "cida", "x": 840, "y": 1440, "pose": "cintura", "humor": "irritado", "olha": -0.6, "acoes": [{ "em": "f1:lembra", "pose": "apontar", "humor": "esperto" }] },
+        { "quem": "leo", "x": 240, "y": 1490, "pose": "mao-na-cabeca", "humor": "triste", "olha": 0.4, "acoes": [{ "em": "f1:lembra", "pose": "celular", "humor": "surpreso", "olha": 0.5 }, { "em": "f1:acaba", "humor": "cansado", "olha": 0 }] }
+      ],
+      "objetos": [
+        { "tipo": "pote", "camada": "frente", "x": 390, "y": 1290, "w": 190, "h": 236, "nivel": 0, "conteudo": "acucar", "rotulo": "AÇÚCAR", "tampa": false, "em": -1 },
+        { "tipo": "pote", "camada": "frente", "x": 600, "y": 1290, "w": 190, "h": 236, "nivel": 0, "conteudo": "sal", "rotulo": "SAL", "tampa": false, "em": "f1:quem" },
+        { "tipo": "pote", "camada": "frente", "x": 810, "y": 1290, "w": 190, "h": 236, "nivel": 0, "conteudo": "arroz", "rotulo": "ARROZ", "tampa": false, "em": "f1:lembra" }
+      ],
+      "falas": [{ "quem": "narrador", "texto": "Manda pra quem só lembra quando acaba." }]
+    }
+  ],
+  "legenda": {
+    "gancho": "O café acabou e o novo só chega em três dias. O erro foi pedir pouco?",
+    "corpo": "Não, foi pedir tarde. Quem espera o pote esvaziar para comprar passa o prazo da entrega inteiro sem café.\n\nOs números do vídeo são um exemplo: a casa gasta 100 gramas por dia e a entrega leva 3 dias. Nesse prazo vão embora 300 gramas. Com mais 100 de folga para as visitas, o risco no pote fica em 400. Chegou nele, é hora de pedir.\n\nEsse risco se chama ponto de pedido: o que você gasta enquanto espera, mais uma folga. Serve para café, ração, remédio e papel de impressora.",
+    "hashtags_tema": [
+      "#PontoDePedido",
+      "#Estoque",
+      "#Cafe",
+      "#Organizacao"
+    ]
+  },
+  "youtube": {
+    "titulo": "Por que o café SEMPRE acaba antes da entrega #shorts",
+    "descricao": "O café acabou e o novo só chega em três dias. O erro foi pedir pouco?\n\nNão, foi pedir tarde. Quem espera o pote esvaziar para comprar passa o prazo da entrega inteiro sem café.\n\nOs números do vídeo são um exemplo: a casa gasta 100 gramas por dia e a entrega leva 3 dias. Nesse prazo vão embora 300 gramas. Com mais 100 de folga para as visitas, o risco no pote fica em 400. Chegou nele, é hora de pedir.\n\nEsse risco se chama ponto de pedido: o que você gasta enquanto espera, mais uma folga. Serve para café, ração, remédio e papel de impressora.\n\n🎙️ Personagens desenhados e vozes geradas por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #PontoDePedido #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "ponto de pedido",
+      "estoque de segurança",
+      "gestão de estoques",
+      "café",
+      "organização",
+      "UNIRIO"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+A melhor rota para cada escola pode não ser a melhor para a cidade. Boston descobriu isso ao redesenhar o transporte escolar.
+
+Dimitris Bertsimas, Arthur Delarue e Sébastien Martin, do MIT, dividiram o problema em partes. Primeiro, o modelo escolhe o ponto de cada aluno, com limite de caminhada. Depois, gera várias opções de rotas para cada escola. Por fim, a programação inteira (decisões de sim ou não) escolhe a combinação que mais reaproveita os ônibus de uma escola para outra.
+
+A solução calculada usava 530 ônibus, contra 650 da feita à mão. Para uma transição suave, a rede decidiu tirar só 50 no primeiro ano.
+
+Os autores também propuseram novos horários de entrada para as 125 escolas públicas. Essa parte não tinha sido implantada quando o artigo saiu: os pais se preocuparam com o tamanho da mudança.
+
+💾 Salve este post para lembrar depois · mais curiosidades de PO no link da bio.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #RoteamentoDeVeiculos #ProgramacaoInteira #TransporteEscolar #Logistica #Otimização #UNIRIO

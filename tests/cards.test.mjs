@@ -14,7 +14,7 @@ test("formatos do Instagram: feed 4:5, story 9:16, um layout por card", () => {
     for (const campo of c.obrigatorios) assert.ok(campo in c.campos, `${id}.${campo} obrigatório sem limite`);
   }
   assert.ok(existsSync(new URL("instagram/layouts/story-video.html", DS)));
-  assert.deepEqual(formatos.tipos, { artigo: { min: 3, max: 10 }, aviso: { min: 1, max: 1 }, curiosidade: { min: 1, max: 1 }, citacao: { min: 1, max: 1 } });
+  assert.deepEqual(formatos.tipos, { artigo: { min: 3, max: 10 }, aviso: { min: 1, max: 1 }, curiosidade: { min: 1, max: 1 }, citacao: { min: 1, max: 1 }, tirinha: { min: 4, max: 6 }, colinha: { min: 4, max: 7 } });
 });
 
 import { mkdtempSync, copyFileSync, writeFileSync } from "node:fs";

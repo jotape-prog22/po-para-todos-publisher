@@ -1,0 +1,191 @@
+[
+ {
+  "nome": "Rio Branco",
+  "uf": "AC",
+  "lat": -9.97499,
+  "lon": -67.8243,
+  "ibge": "1200401"
+ },
+ {
+  "nome": "Maceió",
+  "uf": "AL",
+  "lat": -9.66599,
+  "lon": -35.735,
+  "ibge": "2704302"
+ },
+ {
+  "nome": "Manaus",
+  "uf": "AM",
+  "lat": -3.11866,
+  "lon": -60.0212,
+  "ibge": "1302603"
+ },
+ {
+  "nome": "Macapá",
+  "uf": "AP",
+  "lat": 0.034934,
+  "lon": -51.0694,
+  "ibge": "1600303"
+ },
+ {
+  "nome": "Salvador",
+  "uf": "BA",
+  "lat": -12.9718,
+  "lon": -38.5011,
+  "ibge": "2927408"
+ },
+ {
+  "nome": "Fortaleza",
+  "uf": "CE",
+  "lat": -3.71664,
+  "lon": -38.5423,
+  "ibge": "2304400"
+ },
+ {
+  "nome": "Brasília",
+  "uf": "DF",
+  "lat": -15.7795,
+  "lon": -47.9297,
+  "ibge": "5300108"
+ },
+ {
+  "nome": "Vitória",
+  "uf": "ES",
+  "lat": -20.3155,
+  "lon": -40.3128,
+  "ibge": "3205309"
+ },
+ {
+  "nome": "Goiânia",
+  "uf": "GO",
+  "lat": -16.6864,
+  "lon": -49.2643,
+  "ibge": "5208707"
+ },
+ {
+  "nome": "São Luís",
+  "uf": "MA",
+  "lat": -2.53874,
+  "lon": -44.2825,
+  "ibge": "2111300"
+ },
+ {
+  "nome": "Belo Horizonte",
+  "uf": "MG",
+  "lat": -19.9102,
+  "lon": -43.9266,
+  "ibge": "3106200"
+ },
+ {
+  "nome": "Campo Grande",
+  "uf": "MS",
+  "lat": -20.4486,
+  "lon": -54.6295,
+  "ibge": "5002704"
+ },
+ {
+  "nome": "Cuiabá",
+  "uf": "MT",
+  "lat": -15.601,
+  "lon": -56.0974,
+  "ibge": "5103403"
+ },
+ {
+  "nome": "Belém",
+  "uf": "PA",
+  "lat": -1.4554,
+  "lon": -48.4898,
+  "ibge": "1501402"
+ },
+ {
+  "nome": "João Pessoa",
+  "uf": "PB",
+  "lat": -7.11509,
+  "lon": -34.8641,
+  "ibge": "2507507"
+ },
+ {
+  "nome": "Recife",
+  "uf": "PE",
+  "lat": -8.04666,
+  "lon": -34.8771,
+  "ibge": "2611606"
+ },
+ {
+  "nome": "Teresina",
+  "uf": "PI",
+  "lat": -5.09194,
+  "lon": -42.8034,
+  "ibge": "2211001"
+ },
+ {
+  "nome": "Curitiba",
+  "uf": "PR",
+  "lat": -25.4195,
+  "lon": -49.2646,
+  "ibge": "4106902"
+ },
+ {
+  "nome": "Rio de Janeiro",
+  "uf": "RJ",
+  "lat": -22.9129,
+  "lon": -43.2003,
+  "ibge": "3304557"
+ },
+ {
+  "nome": "Natal",
+  "uf": "RN",
+  "lat": -5.79357,
+  "lon": -35.1986,
+  "ibge": "2408102"
+ },
+ {
+  "nome": "Porto Velho",
+  "uf": "RO",
+  "lat": -8.76077,
+  "lon": -63.8999,
+  "ibge": "1100205"
+ },
+ {
+  "nome": "Boa Vista",
+  "uf": "RR",
+  "lat": 2.82384,
+  "lon": -60.6753,
+  "ibge": "1400100"
+ },
+ {
+  "nome": "Porto Alegre",
+  "uf": "RS",
+  "lat": -30.0318,
+  "lon": -51.2065,
+  "ibge": "4314902"
+ },
+ {
+  "nome": "Florianópolis",
+  "uf": "SC",
+  "lat": -27.5945,
+  "lon": -48.5477,
+  "ibge": "4205407"
+ },
+ {
+  "nome": "Aracaju",
+  "uf": "SE",
+  "lat": -10.9091,
+  "lon": -37.0677,
+  "ibge": "2800308"
+ },
+ {
+  "nome": "São Paulo",
+  "uf": "SP",
+  "lat": -23.5329,
+  "lon": -46.6395,
+  "ibge": "3550308"
+ },
+ {
+  "nome": "Palmas",
+  "uf": "TO",
+  "lat": -10.24,
+  "lon": -48.3558,
+  "ibge": "1721000"
+ }
+]

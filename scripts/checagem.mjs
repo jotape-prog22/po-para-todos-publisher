@@ -16,7 +16,7 @@ import { pathToFileURL } from "node:url";
 export class ErroChecagem extends Error {}
 export const RESULTADOS = ["confirmada", "nao-confirmada", "sem-acesso"];
 export const TIPOS = ["fonte", "conta"];
-export const TIPOS_DE_POST_COM_CHECAGEM = ["artigo", "curiosidade"];
+export const TIPOS_DE_POST_COM_CHECAGEM = ["artigo", "curiosidade", "tirinha", "colinha"];
 export const COMO_MIN = 20;
 
 export const precisaChecagem = (tipoPost) => TIPOS_DE_POST_COM_CHECAGEM.includes(tipoPost);

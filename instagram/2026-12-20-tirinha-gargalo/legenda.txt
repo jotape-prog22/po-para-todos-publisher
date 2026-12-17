@@ -1,0 +1,15 @@
+A padaria abriu mais um caixa, e a fila não andou. Você consegue achar o culpado antes do último card?
+
+Seu Zé gastou com o caixa novo e nada mudou: os dois atendentes ficaram parados, esperando o pão sair do forno.
+
+Na Pesquisa Operacional, a etapa que segura todas as outras se chama gargalo. Enquanto ela não melhora, investir no resto quase não muda o resultado. Por isso a primeira pergunta é sempre: onde as coisas estão esperando?
+
+E no seu trabalho, qual é o forno?
+
+📲 Manda pra quem vive isso · mais Pesquisa Operacional no link da bio.
+
+✏️ Personagens desenhados por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #Gargalo #TeoriaDasRestricoes #Processos #Otimização #UNIRIO

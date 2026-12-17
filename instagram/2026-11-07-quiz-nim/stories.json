@@ -1,0 +1,54 @@
+{
+  "tipo": "stories",
+  "publicacao": "api",
+  "stories": [
+    {
+      "duracao": 14,
+      "kicker": "UM DESAFIO",
+      "titulo": "NIM: PILHAS DE 3, 4 E 5 PEÇAS",
+      "linhas": [
+        "Dois jogadores se revezam: a cada vez, tira-se quantas peças quiser de UMA só pilha",
+        "Quem tira a última peça da mesa vence",
+        "Agora é a sua vez, com as pilhas de 3, 4 e 5 peças"
+      ],
+      "pergunta": "Qual jogada garante a vitória?",
+      "dica": "Sabe a resposta?"
+    },
+    {
+      "duracao": 14,
+      "kicker": "A RESPOSTA",
+      "titulo": "TIRE 2 PEÇAS DA PILHA DE 3",
+      "linhas": [
+        "Ficam 1, 4 e 5 peças: em binário, 001, 100 e 101",
+        "Cada coluna do binário soma 0 ou 2, sempre par: é a posição segura",
+        "Qualquer jogada do adversário quebra isso, e você consegue refazer",
+        "É a única jogada vencedora: tirar de outra pilha deixa o rival vencer"
+      ],
+      "dica": "Acertou?"
+    },
+    {
+      "duracao": 16,
+      "kicker": "COMO A PO FUNCIONA",
+      "titulo": "A REGRA DO BINÁRIO",
+      "itens": [
+        {
+          "titulo": "Binário",
+          "texto": "Escreva cada pilha em binário: 3 = 011, 4 = 100, 5 = 101"
+        },
+        {
+          "titulo": "Colunas",
+          "texto": "Some cada coluna: dá 2, 1 e 2. A do meio é ímpar, então a posição é insegura"
+        },
+        {
+          "titulo": "A jogada",
+          "texto": "Procure a pilha em que mexer deixa todas as colunas pares: a de 3, tirando 2"
+        },
+        {
+          "titulo": "Quem sabe, vence",
+          "texto": "Quem deixa só colunas pares e joga certo nunca perde (Bouton, 1901-02)"
+        }
+      ],
+      "faixa": "PO PARA TODOS NO YOUTUBE"
+    }
+  ]
+}

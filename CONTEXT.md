@@ -86,8 +86,32 @@ Passo que confere se as afirmações de um post (fatos, números, a resposta de 
 _Avoid_: fact-check, validação
 
 **Reel**:
-Vídeo curto vertical (9:16) do Instagram, publicado pela API. Nasce de um Corte de vídeo já publicado ou é escrito do zero, em Cenas, como uma Curiosidade mais longa. O de Cenas leva Trilha e Efeitos sonoros; nenhum Reel leva narração sintética.
+Vídeo curto vertical (9:16) do Instagram, publicado pela API. Nasce de um Corte de vídeo já publicado ou é escrito do zero, em Cenas, como uma Curiosidade mais longa. O de Cenas leva Trilha e Efeitos sonoros, sem narração; a Historinha tem voz sintética (ADR-0013).
 _Avoid_: vídeo curto, short
+
+**Historinha**:
+Vídeo vertical de 25 a 50 s em que o elenco fixo (Bia, Seu Zé, Dona Cida, Léo) vive um problema do dia a dia e o narrador mostra o conceito de PO por trás. Feito de Planos, com voz sintética. Sai no YouTube Shorts e como Reel.
+_Avoid_: esquete, animação, storytelling
+
+**Plano**:
+Trecho contínuo de uma Historinha: um cenário, quem está nele e as falas que mandam na sua duração.
+_Avoid_: cena (a Cena é dos reels de texto e dos stories)
+
+**Tirinha**:
+Carrossel de humor (4 a 6 cards) em que o elenco das Historinhas vive uma cena em quadrinhos, com balões; o último card dá nome ao conceito. Feita para a pessoa mandar a alguém.
+_Avoid_: quadrinho, meme, HQ
+
+**Colinha**:
+Carrossel de passo a passo (4 a 7 cards) que aplica um conceito de PO a uma tarefa do dia a dia; o último card resume tudo numa página. Feita para a pessoa salvar.
+_Avoid_: tutorial, infográfico, dica
+
+**Desafio da turma**:
+Quiz respondido nos stories em que o problema é vivido pelo elenco das Historinhas, sem voz.
+_Avoid_: enquete (essa é o sticker do app)
+
+**Âncora de voz**:
+Trecho sintético curto que fixa o timbre de uma pessoa do elenco; toda fala nova parte dele.
+_Avoid_: clone, sample
 
 **Cena**:
 Trecho animado de um Reel do zero ou um story de uma Sequência de stories, com um tipo: `texto`, `grafo`, `conta`, `odometro`, `impacto`, `grafico`, `tabela` ou um dos tipos de Chamada.

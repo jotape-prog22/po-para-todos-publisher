@@ -15,13 +15,17 @@ const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
 export { FPS };
 export { ErroMotion };
 
-export function argsVideo(mp4, { fps = FPS, audio = null } = {}) {
+// Bitrate máximo do reel livre: a mídia sobe pela API do GitHub, que recusa arquivo de uns 40 MB
+// (33 MB passou, 44 MB não). O teto deixa o vídeo inteiro, com o som, abaixo de 32 MB.
+export const tetoLivre = (segundos) => `${Math.min(12000, Math.floor((32e6 * 8 / 1000 - 192 * segundos) / (segundos + 1)))}k`;
+
+export function argsVideo(mp4, { fps = FPS, audio = null, teto = null } = {}) {
   return [
     "-y", "-loglevel", "error",
     "-f", "image2pipe", "-framerate", String(fps), "-i", "-",
     ...(audio ? ["-i", audio] : ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]),
     "-map", "0:v", "-map", "1:a", "-shortest",
-    "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+    "-c:v", "libx264", "-preset", "medium", "-crf", "18", ...(teto ? ["-maxrate", teto, "-bufsize", teto] : []), "-pix_fmt", "yuv420p",
     "-c:a", "aac", "-b:a", audio ? "192k" : "96k", "-movflags", "+faststart",
     mp4,
   ];
@@ -72,7 +76,7 @@ export async function renderizar(comp, { mp4, png = null, audio = null, capaEm =
   const { page, fechar } = await abrirPlayer(comp);
   const parcial = join(dirname(mp4), `.${basename(mp4, extname(mp4))}.parcial-${process.pid}.mp4`);
   try {
-    const ff = spawn(ffmpeg, argsVideo(parcial, { audio }), { stdio: ["pipe", "inherit", "inherit"] });
+    const ff = spawn(ffmpeg, argsVideo(parcial, { audio, teto: comp.formato === "livre" ? tetoLivre(comp.duracao) : null }), { stdio: ["pipe", "inherit", "inherit"] });
     ff.stdin.on("error", () => {});   // EPIPE se o ffmpeg morrer: quem conta o erro é "terminou"
     const terminou = new Promise((ok, falha) => { ff.on("error", falha); ff.on("close", (c) => (c === 0 ? ok() : falha(new ErroMotion(`ffmpeg terminou com código ${c}`)))); });
     terminou.catch(() => {});         // tratada abaixo; evita rejeição solta se a página quebrar antes

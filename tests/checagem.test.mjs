@@ -14,7 +14,8 @@ test("o exemplo do Kruskal é uma Checagem válida com fonte por DOI", () => {
   assert.ok(kruskal.afirmacoes.every((a) => a.tipo === "fonte" && a.fonte.startsWith("https://doi.org/")));
 });
 
-test("artigo e curiosidade exigem Checagem; aviso e citacao, não", () => {
+test("artigo, curiosidade, tirinha e colinha exigem Checagem; aviso e citacao, não", () => {
+  assert.ok(precisaChecagem("tirinha") && precisaChecagem("colinha"));
   assert.ok(precisaChecagem("artigo") && precisaChecagem("curiosidade"));
   assert.ok(!precisaChecagem("aviso") && !precisaChecagem("citacao"));
 });

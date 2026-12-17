@@ -1,0 +1,46 @@
+{
+  "tipo": "artigo",
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "A GENERIC SIMULATION FRAMEWORK FOR EMERGENCY CARE UNITS: MODELING PATIENT FLOW AND RESOURCE…",
+      "autores": "Otávio Martins Vasconcelos, João Flávio de F. Almeida, Christian Soares Santos, Rogério Moraes Brito, Noel Torres Júnior",
+      "onde": "Pesquisa Operacional, 2026"
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "O problema",
+      "texto": "Numa UPA de Contagem (MG), os pacientes são classificados por risco, pelo sistema de Manchester. Para os casos muito urgentes (laranja), a meta é esperar no máximo 10 minutos. A espera média real é de 22. O artigo avalia o que mudaria com mais profissionais."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Testar sem mexer na UPA",
+      "texto": "Os autores construíram uma simulação de eventos discretos: o computador reproduz chegadas, filas e atendimentos. O modelo usa entrevistas com profissionais, registros e quatro meses de dados de 2023. Está em Python (SimPy), em código aberto."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Gargalo: 80% a 97% de uso",
+      "texto": "Na simulação, os recursos gargalo ficam ocupados de 80% a 97% do tempo. Os mais usados, clínico geral, enfermeiro e secretário, formam o gargalo. A simulação dos casos muito urgentes dá 21,87 minutos de espera, perto dos 22 reais."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Por que 80% já preocupa",
+      "texto": "EXEMPLO, números inventados: um atendente leva 10 min por paciente e chega um a cada 12 min, em média. Uso de 10/12, cerca de 83%. Como as chegadas são irregulares, a fila aparece. Se chegasse um a cada 10 min, o uso seria 100% e a fila só cresceria."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Quem contratar primeiro",
+      "texto": "Nos cenários simulados, priorizar um clínico geral, um enfermeiro de triagem e um secretário, nessa ordem, elevaria a efetividade da UPA em 24%, segundo os autores. Já tirar qualquer um dos três deixaria o sistema instável: chega mais gente do que o atendimento dá conta."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "O que o estudo não mostra",
+      "texto": "É a simulação de uma só UPA, com chegadas estimadas de forma indireta, e quem desistiu de esperar não foi acompanhado. Os 24% valem para os cenários simulados: não são uma medição nem uma previsão para o SUS."
+    },
+    {
+      "tipo": "fim",
+      "texto": "VASCONCELOS, O. M.; ALMEIDA, J. F. F.; SANTOS, C. S.; BRITO, R. M.; TORRES JÚNIOR, N. A generic simulation framework for emergency care units: modeling patient flow and resource utilization using SimPy. Pesquisa Operacional, v. 46, 2026.",
+      "link": "doi.org/10.1590/0101-7438.2026.046.00298705"
+    }
+  ]
+}

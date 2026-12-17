@@ -1,0 +1,10 @@
+{
+  "gancho": "Chegam três pessoas por minuto e saem duas. Em uma hora, quantas a mais estão na fila?",
+  "corpo": "Três contas que cabem no celular:\n\n1. Quanto vou esperar? Pessoas na frente ÷ atendidas por minuto. Com 20 na frente e 2 por minuto, 10 minutos.\n2. A fila vai crescer? Quem chega menos quem sai. Chegam 3, saem 2: 60 pessoas a mais em uma hora.\n3. Quantos caixas preciso? Chegadas por minuto × minutos de cada atendimento. 3 × 2 = 6, então abra pelo menos 7. Com 6 justos, qualquer atraso vira fila.\n\nSão médias, para quando o ritmo é estável. Na Pesquisa Operacional, é a teoria das filas.",
+  "autores": null,
+  "hashtags_tema": [
+    "#TeoriaDasFilas",
+    "#Atendimento",
+    "#Matematica"
+  ]
+}

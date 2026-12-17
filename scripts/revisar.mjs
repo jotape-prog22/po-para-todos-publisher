@@ -50,12 +50,12 @@ const lerTexto = (arquivo) => (existsSync(arquivo) ? readFileSync(arquivo, "utf8
 // Lê um JSON da pasta; sem o arquivo, devolve {}. JSON quebrado é erro de verdade e sobe.
 const lerJson = (arquivo) => (existsSync(arquivo) ? JSON.parse(readFileSync(arquivo, "utf8")) : {});
 
-// Este conteúdo exige checagem.json? Mesmas regras da agenda (ADR 0009): post artigo/curiosidade,
-// stories sempre, reel de cenas.
+// Este conteúdo exige checagem.json? Mesmas regras da agenda (ADR 0009): os tipos de post de
+// checagem.mjs, stories sempre, reel que não seja corte (cenas e Historinha).
 function exigeChecagem(item, pasta) {
   if (item.formato === "stories") return true;
   if (item.formato === "post") return precisaChecagem(lerJson(join(pasta, "cards.json")).tipo);
-  return lerJson(join(pasta, "reel.json")).tipo === "cenas";
+  return lerJson(join(pasta, "reel.json")).tipo !== "corte";
 }
 
 // Três casos: Checagem válida (resumo), checagem.json existente mas inválido, ou ausente (exigida ou não).

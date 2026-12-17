@@ -1,0 +1,79 @@
+{
+  "_": "Vozes das Historinhas. motor: qual usar por padrão. Cada pessoa tem uma voz por motor; 'descricao' e 'estilo' dão o ânimo. Tudo voz sintética criada por descrição: nunca clonar gente de verdade (docs/adr/0013).",
+  "motor": "gemini",
+  "takes": 3,
+  "pronuncia": {},
+  "vozes": {
+    "narrador": {
+      "qwen": {
+        "descricao": "Narrador brasileiro, homem de uns 35 anos, voz grave e quente, muito animado e curioso, ritmo ligeiro, sorriso na voz, como quem conta uma história boa a um amigo.",
+        "semente": 7,
+        "tom": 118,
+        "ritmo": 16,
+        "ancora_texto": "Presta atenção, porque essa história é boa demais! Todo mundo achava que era azar. Só que não era, não. Era matemática!"
+      },
+      "gemini": {
+        "nome": "Charon",
+        "estilo": "narrador animado e curioso, sorriso na voz, ritmo ligeiro, como quem conta uma história boa a um amigo",
+        "ritmo": 16
+      }
+    },
+    "bia": {
+      "qwen": {
+        "descricao": "Jovem brasileira de 20 anos, estudante carioca, voz aguda e clara, expressiva e dramática, indignada com humor, ritmo rápido.",
+        "semente": 7,
+        "tom": 235,
+        "ritmo": 16.5,
+        "ancora_texto": "Ah, não! Eu não acredito nisso! De novo? Isso só pode ser brincadeira comigo, não é possível!"
+      },
+      "gemini": {
+        "nome": "Leda",
+        "estilo": "jovem indignada com humor, dramática, ritmo rápido",
+        "ritmo": 16.5
+      }
+    },
+    "cida": {
+      "qwen": {
+        "descricao": "Senhora brasileira de 68 anos, avó carinhosa e mandona, voz feminina madura, rouca e calorosa, bem-humorada, sotaque do Rio de Janeiro.",
+        "semente": 7,
+        "tom": 185,
+        "ritmo": 14.5,
+        "ancora_texto": "Ô meu filho, vem cá que a vó vai te explicar uma coisa! Isso aqui é mais fácil do que parece, viu?"
+      },
+      "gemini": {
+        "nome": "Gacrux",
+        "estilo": "avó carinhosa e mandona, bem-humorada",
+        "ritmo": 14.5
+      }
+    },
+    "ze": {
+      "qwen": {
+        "descricao": "Homem brasileiro de 50 anos, barítono, voz encorpada e calorosa, divertido e expressivo, entonação cantada, contador de causos, bem-humorado.",
+        "semente": 21,
+        "tom": 112,
+        "ritmo": 14,
+        "ancora_texto": "Calma, minha gente, calma! Aqui na padaria tudo tem um motivo. Pode confiar que eu sei o que eu tô fazendo."
+      },
+      "gemini": {
+        "nome": "Algieba",
+        "estilo": "padeiro bonachão de 55 anos, tranquilo, ar de quem sabe das coisas",
+        "ritmo": 14
+      }
+    },
+    "leo": {
+      "qwen": {
+        "descricao": "Rapaz brasileiro de 16 anos, voz masculina jovem, leve e clara, recém-mudada, muito animado e simpático, ritmo rápido, sorriso na voz.",
+        "semente": 21,
+        "tom": 175,
+        "ritmo": 16.5,
+        "ancora_texto": "Vó, deixa comigo! Eu faço rapidinho, quer ver só? Essa aqui é a parte mais legal de todas!"
+      },
+      "gemini": {
+        "nome": "Puck",
+        "estilo": "garoto de 13 anos, cheio de energia, ritmo rápido",
+        "ritmo": 16.5
+      }
+    }
+  },
+  "candidatos": 6
+}

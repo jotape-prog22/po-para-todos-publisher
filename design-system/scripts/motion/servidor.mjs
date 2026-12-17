@@ -9,7 +9,7 @@ import { join, normalize, extname, sep } from "node:path";
 
 const TIPOS = {
   ".html": "text/html; charset=utf-8", ".mjs": "text/javascript", ".js": "text/javascript", ".css": "text/css",
-  ".json": "application/json", ".woff2": "font/woff2", ".png": "image/png", ".svg": "image/svg+xml",
+  ".json": "application/json", ".woff2": "font/woff2", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".svg": "image/svg+xml",
   ".wav": "audio/wav", ".mp3": "audio/mpeg", ".ogg": "audio/ogg",
 };
 

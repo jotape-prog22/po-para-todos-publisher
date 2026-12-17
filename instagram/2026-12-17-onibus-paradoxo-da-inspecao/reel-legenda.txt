@@ -1,0 +1,17 @@
+Por que o seu ônibus sempre demora mais do que a placa promete?
+
+A placa diz 10 minutos, e a média está certa. Mas quem chega numa hora qualquer tem mais chance de cair no intervalo comprido do que no curto.
+
+No exemplo do vídeo, os ônibus saem de 10 em 10 minutos, mas o trânsito embola e eles passam no ponto com 5 e 15 de intervalo. A média continua 10, só que 3 em cada 4 chegadas caem no buraco de 15. A espera média sobe de 5 para 6 minutos e 15 segundos.
+
+O conserto é segurar um pouco o ônibus que colou no da frente, para o intervalo voltar a ser regular no ponto.
+
+O nome disso é paradoxo da inspeção, e aparece em filas, trens e até elevadores.
+
+📲 Manda pra quem precisa ver isso · mais Pesquisa Operacional no canal, link na bio.
+
+🎙️ Personagens desenhados e vozes geradas por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #TeoriaDasFilas #TransportePublico #Matematica #Otimização #UNIRIO

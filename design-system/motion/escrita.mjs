@@ -67,7 +67,8 @@ export function subir(ctx, linhas, f, x, y, t, t0, cor, kit, { atraso = 0.08, al
     if (p <= 0) return;
     const topo = y + k * f.line;
     ctx.save();
-    ctx.beginPath(); ctx.rect(x - 40, topo, (largura || 4000) + 80, f.line); ctx.clip();
+    // folga em cima para o acento das maiúsculas (Ã, Ô), que passa da altura da linha; parada, a linha não precisa de máscara
+    if (p < 1) { ctx.beginPath(); ctx.rect(x - 40, topo - f.line * 0.3, (largura || 4000) + 80, f.line * 1.3); ctx.clip(); }
     ctx.fillText(l, xx, topo + linhaBase(f) + (1 - p) * f.line);
     ctx.restore();
   });

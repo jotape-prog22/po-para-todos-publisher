@@ -13,7 +13,7 @@
 //   node scripts/agenda.mjs --enviar                         git commit + push da agenda
 //   node scripts/agenda.mjs --configurar-nuvem               grava os tokens nos Secrets do GitHub (uma vez)
 
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, statSync } from "node:fs";
 import { join, resolve, dirname, basename, relative } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { execFileSync } from "node:child_process";
@@ -26,6 +26,7 @@ export const ARQUIVO_AGENDA = join(RAIZ, "instagram", "agenda.json");
 export const ARQUIVO_MODELO = join(RAIZ, "instagram", "agenda-modelo.json");
 export const FORMATOS = ["post", "stories", "reel"];
 export const JANELA_HORAS = 6;
+export const LIMITE_MB = 35; // a API do GitHub recusou 44 MB e aceitou 33 MB, na fila e na hora de publicar
 
 export class ErroAgenda extends Error {}
 
@@ -83,8 +84,10 @@ export function verificarPasta(pasta, formato) {
     exige("reel.json", "rode a skill reel");
     exige("reel.mp4", `rode: node design-system/scripts/gerar-reel.mjs ${pasta}`);
     exige("reel-legenda.txt", `rode: node scripts/legenda.mjs ${pasta} --reel`);
+    const mb = statSync(join(pasta, "reel.mp4")).size / 1e6;
+    if (mb > LIMITE_MB) throw new ErroAgenda(`${pasta}: reel.mp4 tem ${Math.round(mb)} MB e o GitHub só aceita até ${LIMITE_MB} MB — peça ao Claude "diminui o arquivo desse reel"`);
     if (existsSync(join(pasta, "publicacao-reel.json"))) throw new ErroAgenda(`${pasta}: este reel já foi publicado (publicacao-reel.json existe)`);
-    if (JSON.parse(readFileSync(join(pasta, "reel.json"), "utf8")).tipo === "cenas") comoErroAgenda(() => carregarChecagem(pasta));
+    if (JSON.parse(readFileSync(join(pasta, "reel.json"), "utf8")).tipo !== "corte") comoErroAgenda(() => carregarChecagem(pasta));
   } else {
     throw new ErroAgenda(`formato desconhecido: ${formato}`);
   }

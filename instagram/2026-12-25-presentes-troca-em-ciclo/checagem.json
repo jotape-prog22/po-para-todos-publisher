@@ -1,0 +1,50 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "planos 2 e 3",
+      "texto": "De dois em dois, nenhuma troca dá certo.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Exemplo inventado: Léo tem gravata e quer skate; Bia tem skate e quer livro; Zé tem livro e quer gravata. Os 3 pares, um a um: Léo–Bia (Léo ganharia, Bia receberia gravata e não quer); Léo–Zé (Zé ganharia, Léo receberia livro e não quer); Bia–Zé (Bia ganharia, Zé receberia skate e não quer). Conferido também por script: em nenhum par os dois lados são satisfeitos."
+    },
+    {
+      "onde": "planos 4 e 5",
+      "texto": "O skate vai pro Léo, o livro vai pra Bia, e a gravata vai pro Seu Zé: todos ficam com o que queriam.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Script com as 6 distribuições possíveis dos 3 presentes entre as 3 pessoas: só uma satisfaz os três, e é exatamente esta (skate–Léo, livro–Bia, gravata–Zé). É um ciclo: Bia entrega ao Léo, Léo entrega ao Zé, Zé entrega à Bia."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Na pesquisa operacional, isso é uma troca em ciclo.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li a introdução e o resumo da revisão de Barkel, Colley, Delorme, Manlove e Pettersson (2025): a troca se faz por um ciclo ('cycle') em que o doador de cada paciente doa ao paciente seguinte, 'in a cyclic fashion'; o problema é estudado pela pesquisa operacional desde 2004 ('It has been extensively studied from an Operational Research (OR) perspective since 2004'). 'Troca em ciclo' é tradução nossa; nos presentes a lógica é a mesma.",
+      "fonte": "https://arxiv.org/abs/2504.04091"
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Em vários países, é assim que se organizam trocas de doadores de rim (na tela: Reino Unido, Holanda, Espanha).",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li Biró et al. (Transplantation, 2019), levantamento dos programas europeus: 10 em operação, entre eles Holanda, Reino Unido e Espanha, para pacientes incompatíveis com o doador que tinham; a troca pode ser direta (2 pares) ou em ciclos maiores (a Holanda aceita até 4 pares). Ressalva: os programas também usam cadeias iniciadas por doador altruísta; o vídeo mostra só o ciclo.",
+      "fonte": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6613834"
+    },
+    {
+      "onde": "plano 6 (desenho)",
+      "texto": "Três pares: o doador de cada par doa ao paciente do par seguinte.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li o artigo de Roth, Sönmez e Ünver (American Economic Review, 2007): 'In a three-way exchange, the donor from one pair gives a kidney to the patient of a second pair, whose donor gives to the patient in a third pair, whose donor gives to the patient in the first pair.' As setas do desenho seguem essa ordem.",
+      "fonte": "https://stanford.edu/~alroth/papers/Kidney3way.pdf"
+    },
+    {
+      "onde": "legenda",
+      "texto": "O computador procura, entre muitos pares, a combinação de trocas que faz mais transplantes.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Biró et al. (2019): 'The algorithms which match recipients with donors mostly aim to maximize the number of transplants'. A página do sistema de saúde britânico (NHS) também diz que um programa de computador calcula o melhor número e combinação de transplantes. Há outros critérios (compatibilidade, prioridade), por isso a legenda não diz que é o único.",
+      "fonte": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6613834"
+    }
+  ]
+}

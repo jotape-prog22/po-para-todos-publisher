@@ -57,8 +57,9 @@ export function gerarLegenda(pasta, { reel = false } = {}) {
   if (reel) {
     const arquivo = join(pasta, "reel.json");
     if (!existsSync(arquivo)) throw new ErroLegenda(`não achei reel.json em ${pasta}`);
-    legenda = JSON.parse(readFileSync(arquivo, "utf8")).legenda;
-    tipo = "reel"; saida = "reel-legenda.txt";
+    const dados = JSON.parse(readFileSync(arquivo, "utf8"));
+    legenda = dados.legenda;
+    tipo = ["historia", "livre"].includes(dados.tipo) ? dados.tipo : "reel"; saida = "reel-legenda.txt";
   } else {
     const arquivo = join(pasta, "cards.json");
     if (!existsSync(arquivo)) throw new ErroLegenda(`não achei cards.json em ${pasta}`);
