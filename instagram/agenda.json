@@ -1160,6 +1160,84 @@
       "ajuste": null,
       "resultado": null,
       "erro": null
+    },
+    {
+      "id": "2026-12-24-embarque-de-aviao:reel",
+      "pasta": "instagram/2026-12-24-embarque-de-aviao",
+      "formato": "reel",
+      "quando": "2026-12-24T12:00:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
+    },
+    {
+      "id": "2026-12-26-laranjas-de-kepler:reel",
+      "pasta": "instagram/2026-12-26-laranjas-de-kepler",
+      "formato": "reel",
+      "quando": "2026-12-28T12:00:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
+    },
+    {
+      "id": "2026-12-30-fila-lei-de-little:reel",
+      "pasta": "instagram/2026-12-30-fila-lei-de-little",
+      "formato": "reel",
+      "quando": "2026-12-30T12:00:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
+    },
+    {
+      "id": "2026-12-28-27-capitais:reel",
+      "pasta": "instagram/2026-12-28-27-capitais",
+      "formato": "reel",
+      "quando": "2027-01-01T12:00:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
+    },
+    {
+      "id": "2027-01-04-cafe-ponto-de-pedido:reel",
+      "pasta": "instagram/2027-01-04-cafe-ponto-de-pedido",
+      "formato": "reel",
+      "quando": "2027-01-04T12:00:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
+    },
+    {
+      "id": "2026-12-30-ponte-aerea-de-berlim:reel",
+      "pasta": "instagram/2026-12-30-ponte-aerea-de-berlim",
+      "formato": "reel",
+      "quando": "2027-01-06T12:00:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
     }
   ]
 }
