@@ -38,7 +38,7 @@ Upload é sempre privado (`docs/adr/0003`). `canal.json` guarda links, playlists
 
 `/historinha <tema>` (skill `historinha`): **Historinha**, o formato principal de vídeo curto — elenco fixo desenhado, narrador e voz sintética (`docs/adr/0013`), para YouTube Shorts e Reels. `reel.json` com `tipo: "historia"` → Checagem → `--folha` → `voz.mjs` → `gerar-reel.mjs` + `legenda.mjs --reel` → parada. Vocabulário de planos, poses e objetos em `design-system/motion/historia/GUIA.md`.
 
-**Reel livre** (`reel.json` com `tipo: "livre"`): narrador + visual próprio do vídeo, desenhado pelo `cena.mjs` da pasta (simulação, mapa, 3D do Blender, colagem, tipografia) — `design-system/motion/LIVRE.md`. `--rascunho` grava `rascunho.mp4` antes da voz.
+**Reel livre** (`reel.json` com `tipo: "livre"`): narrador + visual próprio do vídeo, desenhado pelo `cena.mjs` da pasta (simulação, mapa, 3D do Blender, colagem, tipografia) — `design-system/motion/LIVRE.md`, `docs/adr/0015`. `--rascunho` grava `rascunho.mp4` antes da voz.
 
 Reels, stories e story de aviso saem do motor de motion (`design-system/motion/`, Canvas2D no Chrome, `docs/adr/0011`): cada Cena tem um `tipo` (`texto`, `impacto`, `odometro`, `grafo`, `conta`, `grafico`, `tabela` e as Chamadas `pergunta`, `riscado`, `digitado`, `spoiler`, `mito-fato`, `desafio` — `design-system/motion/GUIA.md`) e a geometria vem do mesmo CSS da calibração. Reel de Cenas leva Trilha e Efeitos; story só Efeitos; Corte só o áudio original. Mídia na agenda ou no branch `fila` não se regera.
 

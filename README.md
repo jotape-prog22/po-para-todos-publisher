@@ -217,6 +217,10 @@ Se o Google responder que o nível gratuito não está disponível para o projet
 
 Nunca cole a chave em conversa nem ponha no GitHub.
 
+### Reels com visual próprio (reel livre)
+
+Além das Historinhas, há reels narrados em que cada vídeo tem um visual feito só para ele: simulação, mapa, 3D, colagem de arquivo, letras em movimento. Peça ao Claude, por exemplo, "faz um reel livre sobre X, com visual de mapa". A voz é a mesma das Historinhas (`node scripts/voz.mjs instagram/<pasta>`), e o vídeo sai com `node design-system/scripts/gerar-reel.mjs instagram/<pasta>`. Antes da voz, `--rascunho` grava um `rascunho.mp4` só para ver o visual. O vídeo final fica abaixo de 32 MB, porque o GitHub recusa arquivos maiores na fila de publicação; se a agenda reclamar de tamanho, peça ao Claude para diminuir o arquivo.
+
 ### O áudio não está no GitHub
 
 As músicas (`design-system/audio/trilhas/*.mp3`) e três efeitos (`whoosh-1.wav`, `caneta-1.wav`, `caneta-2.wav`) vêm do Pixabay. A licença do Pixabay deixa usar o som nos vídeos, mas proíbe distribuir o arquivo sozinho — e este repositório é público. Por isso esses arquivos ficam só no seu computador; o `.gitignore` não deixa o git levá-los. A lista (`biblioteca.json`) e os links continuam no GitHub, e os outros efeitos (Kenney, domínio público) também.

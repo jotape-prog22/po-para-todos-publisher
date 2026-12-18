@@ -86,15 +86,19 @@ Passo que confere se as afirmações de um post (fatos, números, a resposta de 
 _Avoid_: fact-check, validação
 
 **Reel**:
-Vídeo curto vertical (9:16) do Instagram, publicado pela API. Nasce de um Corte de vídeo já publicado ou é escrito do zero, em Cenas, como uma Curiosidade mais longa. O de Cenas leva Trilha e Efeitos sonoros, sem narração; a Historinha tem voz sintética (ADR-0013).
+Vídeo curto vertical (9:16) do Instagram, publicado pela API. Nasce de um Corte de vídeo já publicado ou é escrito do zero, em Cenas, como uma Curiosidade mais longa. O de Cenas leva Trilha e Efeitos sonoros, sem narração; a Historinha e o Reel livre têm voz sintética (ADR-0013, ADR-0015).
 _Avoid_: vídeo curto, short
 
 **Historinha**:
 Vídeo vertical de 25 a 50 s em que o elenco fixo (Bia, Seu Zé, Dona Cida, Léo) vive um problema do dia a dia e o narrador mostra o conceito de PO por trás. Feito de Planos, com voz sintética. Sai no YouTube Shorts e como Reel.
 _Avoid_: esquete, animação, storytelling
 
+**Reel livre**:
+Reel narrado em que cada vídeo tem um visual próprio, desenhado para ele (simulação, mapa, 3D, colagem, tipografia em movimento), em vez do elenco das Historinhas ou das Cenas de texto. Feito de Planos, com voz sintética.
+_Avoid_: reel de motion, reel especial
+
 **Plano**:
-Trecho contínuo de uma Historinha: um cenário, quem está nele e as falas que mandam na sua duração.
+Trecho contínuo de uma Historinha ou de um Reel livre: um cenário, quem está nele e as falas que mandam na sua duração.
 _Avoid_: cena (a Cena é dos reels de texto e dos stories)
 
 **Tirinha**:
