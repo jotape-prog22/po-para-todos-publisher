@@ -1,0 +1,56 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "planos 2, 3 e 4",
+      "texto": "Uniforme 60/20, camisetas 40/40, toalhas 20/60 (lavar/secar, em min).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história, ditos como exemplo na legenda. Conferi que as fichas, os blocos das máquinas e a regra usam os mesmos seis valores."
+    },
+    {
+      "onde": "plano 3",
+      "texto": "Uniforme, camisetas, toalhas: 3h20, com a secadora parada esperando.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Simulação: lava até 60, 100 e 120; seca 60-80, 100-140 e 140-200 = 200 min = 3h20. Buracos da secadora antes do fim: 0-60 e 80-100, os dois que a tela pinta. Segundo caminho, maior soma 'lava até k, seca de k em diante': também 200."
+    },
+    {
+      "onde": "plano 4",
+      "texto": "Toalhas, camisetas, uniforme: 2h20; enquanto a toalha seca, o resto vai lavando.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Simulação: lava até 20, 60 e 120; seca 20-80, 80-120 e 120-140 = 140 min = 2h20. Durante a secagem da toalha (20-80), a lavadora termina as camisetas (20-60) e começa o uniforme (60-120). Segundo caminho (maior soma) dá 140."
+    },
+    {
+      "onde": "planos 1, 5 e 7",
+      "texto": "Uma hora a menos, só trocando a ordem.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "200 − 140 = 60 min. Enumerei as 6 ordens: 140, 160, 160, 180, 180 e 200. A hora é a diferença entre a pior ordem e a melhor; de uma ordem intermediária o ganho seria de 20 ou 40 min. Mesmo com ordens diferentes em cada máquina (36 combinações), o mínimo continua 140."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "É a regra de Johnson: quem lava rápido vai primeiro; quem seca rápido, por último.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li o material de aula hospedado na NYU (página do Pinedo): primeiro vão os trabalhos com p1 < p2, em ordem crescente de p1; depois os com p1 ≥ p2, em ordem decrescente de p2; o resultado é ótimo para duas máquinas. Aplicada aqui: toalhas, camisetas, uniforme. A fala resume a regra.",
+      "fonte": "https://web-static.stern.nyu.edu/om/faculty/pinedo/scheduling/shakhlevich/handout08.pdf"
+    },
+    {
+      "onde": "legenda",
+      "texto": "A regra de Johnson é de 1954.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "O mesmo material diz: 'It was first presented in 1954 and is usually considered as the first result of scheduling theory'. Não abri o artigo original de S. M. Johnson.",
+      "fonte": "https://web-static.stern.nyu.edu/om/faculty/pinedo/scheduling/shakhlevich/handout08.pdf"
+    },
+    {
+      "onde": "legenda",
+      "texto": "Vale para tarefas que passam por duas máquinas, sempre na mesma sequência.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "É a definição do problema F2||Cmax no material lido: todos os trabalhos passam pelas máquinas na mesma sequência, e o algoritmo de Johnson minimiza o tempo total.",
+      "fonte": "https://web-static.stern.nyu.edu/om/faculty/pinedo/scheduling/shakhlevich/handout08.pdf"
+    }
+  ]
+}

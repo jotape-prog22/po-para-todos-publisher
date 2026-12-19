@@ -1,0 +1,41 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "story 2",
+      "texto": "Padaria, Bia, Cida, Léo, padaria: 12 quarteirões.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "2+4+2+4 = 12. Enumerei em Python as 6 ordens das três casas: 12, 14 e 18, cada uma duas vezes (ida e volta). 12 é o menor. Conferi também que nenhum desvio por outra casa encurta um trecho."
+    },
+    {
+      "onde": "story 2",
+      "texto": "As outras voltas dão 14 e 18.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Bia, Léo, Cida: 2+5+2+5 = 14. Cida, Bia, Léo: 5+4+5+4 = 18. Mesmo resultado na enumeração em Python."
+    },
+    {
+      "onde": "story 3",
+      "texto": "3 casas, 3 voltas; 5 casas, 60; 10 casas, 1.814.400.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "n!/2: 3!/2 = 3, 5!/2 = 60, 10!/2 = 1.814.400. Para 5, listei em Python todas as ordens sem repetir a volta ao contrário: 60. A padaria não entra em n."
+    },
+    {
+      "onde": "story 3",
+      "texto": "O número de voltas é (pontos - 1)!/2.",
+      "tipo": "fonte",
+      "fonte": "https://web.mit.edu/urban_or_book/www/book/chapter6/6.4.5.html",
+      "resultado": "confirmada",
+      "como": "Li o livro Urban Operations Research (Larson e Odoni, MIT): '(n - 1)!/2 different solutions of the TSP (since each tour can be run in either of two directions)'. Aqui n - 1 são as casas, sem a padaria. O capítulo de Gregory Gutin em 'The Traveling Salesman Problem and Its Variations' dá a mesma fórmula."
+    },
+    {
+      "onde": "story 3",
+      "texto": "Na Pesquisa Operacional, é o problema do caixeiro viajante.",
+      "tipo": "fonte",
+      "fonte": "https://web.mit.edu/urban_or_book/www/book/chapter6/6.4.5.html",
+      "resultado": "confirmada",
+      "como": "O mesmo capítulo: 'traveling salesman problem (TSP): find the minimum distance route that begins at a given node, visits all the members [...] and returns eventually to the initial' ponto."
+    }
+  ]
+}

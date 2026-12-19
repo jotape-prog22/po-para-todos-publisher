@@ -1,0 +1,982 @@
+{
+  "tipo": "historia",
+  "titulo": "Qual é o seu feijão?",
+  "trilha": "jazz-foco",
+  "planos": [
+    {
+      "fundo": "cozinha",
+      "opcoes": {
+        "hora": 11,
+        "colher": {
+          "quem": "cida",
+          "x": 850,
+          "y": 1400,
+          "lado": -1,
+          "ate": "f2:salada-0.1"
+        }
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 245,
+          "y": 960,
+          "z": 1.22
+        },
+        {
+          "em": "f1.fim-0.25",
+          "x": 255,
+          "y": 950,
+          "z": 1.28,
+          "curva": "linear"
+        },
+        {
+          "em": "f2+0.15",
+          "x": 540,
+          "y": 960,
+          "z": 1.0
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 850,
+          "y": 1400,
+          "pose": "mexer",
+          "item": "colher",
+          "humor": "feliz",
+          "olha": -0.3,
+          "acoes": [
+            {
+              "em": "f2",
+              "olha": -0.7,
+              "humor": "esperto"
+            },
+            {
+              "em": "f2:salada-0.1",
+              "pose": "apontar",
+              "humor": "feliz"
+            }
+          ]
+        },
+        {
+          "quem": "leo",
+          "x": 270,
+          "y": 1500,
+          "pose": "barriga",
+          "humor": "triste",
+          "olha": 0.6,
+          "acoes": [
+            {
+              "em": "f1:deixa-0.1",
+              "pose": "comemora",
+              "humor": "feliz",
+              "pulo": 50
+            },
+            {
+              "em": "f2",
+              "pose": "cintura",
+              "olha": 0.8
+            },
+            {
+              "em": "f2:salada",
+              "pose": "cortar",
+              "item": "faca",
+              "humor": "esperto",
+              "olha": 0.4
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "texto": "TÔ COM FOME!",
+          "ate": "f1:deixa",
+          "y": 410,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": 0,
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "leo",
+          "texto": "Vó, tô com fome! Deixa que eu ajudo!"
+        },
+        {
+          "quem": "cida",
+          "texto": "Então corta a salada, meu filho."
+        }
+      ]
+    },
+    {
+      "fundo": "cozinha",
+      "opcoes": {
+        "panelas": false,
+        "relogio": false
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 540,
+          "y": 960,
+          "z": 1.04
+        },
+        {
+          "em": "f1.fim",
+          "x": 560,
+          "y": 985,
+          "z": 1.14,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 330,
+          "y": 1430,
+          "escala": 1.25,
+          "pose": "cortar",
+          "item": "faca",
+          "humor": "esperto",
+          "olha": 0.35,
+          "acoes": [
+            {
+              "em": "f1:metade",
+              "pose": "comemora",
+              "humor": "rindo",
+              "olha": 0.2,
+              "y": 1530,
+              "pulo": 60
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "salada",
+          "camada": "frente",
+          "x": 420,
+          "y": 1292,
+          "tabua": true,
+          "tigela": {
+            "x": 830,
+            "y": 1296,
+            "escala": 1.12
+          },
+          "marcos": [
+            0,
+            "f1:metade"
+          ]
+        },
+        {
+          "tipo": "troca",
+          "camada": "tela",
+          "x": 590,
+          "y": 410,
+          "rotulo": "salada",
+          "de": "20 min",
+          "para": "10 min",
+          "marcos": [
+            "f1:fez-0.1",
+            "f1:metade"
+          ]
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:metade",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "O Léo voou. Fez a salada na metade do tempo."
+        }
+      ]
+    },
+    {
+      "fundo": "cozinha",
+      "opcoes": {
+        "relogio": false
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 540,
+          "y": 960,
+          "z": 1.0
+        },
+        {
+          "em": "f1:mesma",
+          "x": 540,
+          "y": 950,
+          "z": 1.1
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 270,
+          "y": 1500,
+          "pose": "cintura",
+          "humor": "feliz",
+          "olha": 0.7,
+          "acoes": [
+            {
+              "em": "f1:na-0.1",
+              "pose": "mao-na-cabeca",
+              "humor": "surpreso"
+            },
+            {
+              "em": "f1.fim-0.1",
+              "pose": "duvida",
+              "humor": "triste",
+              "olha": 0.1
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "relogio",
+          "camada": "frente",
+          "x": 750,
+          "y": 590,
+          "raio": 200,
+          "em": 0.05,
+          "dur": 1.3,
+          "de": 11,
+          "para": 12,
+          "previsto": {
+            "em": 0.1,
+            "rotulo": "previsto",
+            "texto": "12h"
+          },
+          "saiu": {
+            "em": "f1:mesma",
+            "rotulo": "saiu",
+            "texto": "12h"
+          }
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:mesma",
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "E o almoço saiu… na mesma hora."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1.0
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.04,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "barras",
+          "y": 690,
+          "escala": 60,
+          "cresce": {
+            "em": 0,
+            "dur": 1.0
+          },
+          "destaque": {
+            "em": "f1:feijão",
+            "tarefa": 0
+          },
+          "espera": {
+            "em": "f1:enquanto"
+          },
+          "tarefas": [
+            {
+              "nome": "feijão + tempero",
+              "textura": "feijao",
+              "partes": [
+                {
+                  "min": 50,
+                  "cor": "feijao"
+                },
+                {
+                  "min": 10,
+                  "cor": "laranja"
+                }
+              ]
+            },
+            {
+              "nome": "arroz",
+              "textura": "arroz",
+              "partes": [
+                {
+                  "min": 25,
+                  "cor": "creme",
+                  "tinta": "marinho"
+                }
+              ]
+            },
+            {
+              "nome": "salada",
+              "textura": "salada",
+              "partes": [
+                {
+                  "min": 20,
+                  "cor": "verde",
+                  "mudancas": [
+                    {
+                      "em": 0.85,
+                      "para": 10,
+                      "dur": 0.5
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "texto": "QUEM MANDA?",
+          "tam": 120,
+          "y": 420,
+          "ate": "f1:feijão-0.2"
+        },
+        {
+          "em": "f1:feijão",
+          "texto": "O FEIJÃO MANDA",
+          "cor": "amarelo",
+          "tam": 120,
+          "y": 420,
+          "ate": "f1:ninguém-0.25"
+        },
+        {
+          "em": "f1:ninguém",
+          "texto": "NINGUÉM ALMOÇA",
+          "tam": 120,
+          "y": 420
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:feijão",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Porque quem manda no relógio é o feijão. Enquanto ele não fica pronto, ninguém almoça."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azul"
+      },
+      "objetos": [
+        {
+          "tipo": "caminho",
+          "y": 960,
+          "critico": 1,
+          "marcos": [
+            0,
+            0.7,
+            "f1:demorada+0.2",
+            "f1:crítico"
+          ],
+          "rotas": [
+            {
+              "dy": -275,
+              "nos": [
+                {
+                  "nome": "arroz",
+                  "min": 25,
+                  "cor": "creme",
+                  "tinta": "marinho"
+                }
+              ]
+            },
+            {
+              "dy": 0,
+              "nos": [
+                {
+                  "nome": "feijão",
+                  "min": 50,
+                  "cor": "madeiraEscura"
+                },
+                {
+                  "nome": "tempero",
+                  "min": 10,
+                  "cor": "laranja"
+                }
+              ]
+            },
+            {
+              "dy": 310,
+              "nos": [
+                {
+                  "nome": "salada",
+                  "min": 10,
+                  "cor": "verde"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "texto": "ISSO TEM NOME",
+          "tam": 112,
+          "y": 430,
+          "ate": "f1:caminho-0.2"
+        },
+        {
+          "em": "f1:caminho",
+          "texto": [
+            "CAMINHO",
+            "CRÍTICO"
+          ],
+          "cor": "amarelo",
+          "tam": 120,
+          "y": 430
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na pesquisa operacional, isso é o caminho crítico: a sequência mais demorada."
+        }
+      ]
+    },
+    {
+      "fundo": "cozinha",
+      "opcoes": {
+        "hora": 11.1,
+        "semFeijao": true
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 500,
+          "y": 1000,
+          "z": 1.15
+        },
+        {
+          "em": "f1:nela",
+          "x": 560,
+          "y": 1010,
+          "z": 1.3
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 390,
+          "y": 1410,
+          "pose": "duvida",
+          "humor": "duvida",
+          "olha": 0.2,
+          "acoes": [
+            {
+              "em": "f1:nela-0.3",
+              "pose": "mexer",
+              "item": "colher",
+              "humor": "esperto",
+              "olha": 0.8
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "panela",
+          "camada": "frente",
+          "x": 610,
+          "y": 1238,
+          "escala": 1.0,
+          "modelo": "feijao",
+          "colher": {
+            "quem": "leo",
+            "x": 390,
+            "y": 1410,
+            "lado": 1,
+            "em": "f1:nela-0.15"
+          }
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Pra adiantar o almoço, é nela que se mexe."
+        }
+      ]
+    },
+    {
+      "fundo": "cozinha",
+      "opcoes": {
+        "hora": 11.1,
+        "semFeijao": true
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 550,
+          "y": 960,
+          "z": 1.04
+        },
+        {
+          "em": "f1.fim+0.3",
+          "x": 555,
+          "y": 975,
+          "z": 1.12,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 250,
+          "y": 1500,
+          "pose": "cintura",
+          "humor": "duvida",
+          "olha": 0.7,
+          "acoes": [
+            {
+              "em": "f1:pressão",
+              "pose": "comemora",
+              "humor": "surpreso"
+            }
+          ]
+        },
+        {
+          "quem": "cida",
+          "x": 890,
+          "y": 1440,
+          "pose": "cintura",
+          "humor": "esperto",
+          "olha": -0.5,
+          "acoes": [
+            {
+              "em": "f1:meu",
+              "pose": "bracos",
+              "olha": -0.2
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "panela",
+          "camada": "frente",
+          "x": 640,
+          "y": 1238,
+          "escala": 1.15,
+          "modelo": "pressao",
+          "marcos": [
+            0.1,
+            "f1:pressão"
+          ]
+        }
+      ],
+      "sons": [
+        {
+          "em": 0.36,
+          "som": "impacto"
+        }
+      ],
+      "cauda": 0.5,
+      "falas": [
+        {
+          "quem": "cida",
+          "texto": "Panela de pressão, meu filho."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "minimo": 2.6,
+      "objetos": [
+        {
+          "tipo": "barras",
+          "y": 690,
+          "escala": 60,
+          "antes": 60,
+          "cresce": {
+            "em": -2
+          },
+          "destaque": {
+            "em": -1,
+            "tarefa": 0
+          },
+          "espera": {
+            "em": -1
+          },
+          "tarefas": [
+            {
+              "nome": "feijão + tempero",
+              "textura": "feijao",
+              "partes": [
+                {
+                  "min": 50,
+                  "cor": "feijao",
+                  "mudancas": [
+                    {
+                      "em": 0.15,
+                      "para": 25,
+                      "dur": 0.8
+                    }
+                  ]
+                },
+                {
+                  "min": 10,
+                  "cor": "laranja"
+                }
+              ]
+            },
+            {
+              "nome": "arroz",
+              "textura": "arroz",
+              "partes": [
+                {
+                  "min": 25,
+                  "cor": "creme",
+                  "tinta": "marinho"
+                }
+              ]
+            },
+            {
+              "nome": "salada",
+              "textura": "salada",
+              "partes": [
+                {
+                  "min": 10,
+                  "cor": "verde"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0.5,
+          "texto": [
+            "25 MIN",
+            "MAIS CEDO"
+          ],
+          "cor": "amarelo",
+          "tam": 104,
+          "y": 400
+        }
+      ],
+      "sons": [
+        {
+          "em": 0.8,
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Pronto: vinte e cinco minutos mais cedo!"
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "verde"
+      },
+      "objetos": [
+        {
+          "tipo": "lista-feijao",
+          "y": 768,
+          "marcos": [
+            "f1:qual"
+          ],
+          "cartoes": [
+            {
+              "em": "f1:obra-0.15",
+              "nome": "OBRA",
+              "icone": "obra",
+              "barras": [
+                [
+                  0,
+                  0.3
+                ],
+                [
+                  0.08,
+                  0.9
+                ],
+                [
+                  0.1,
+                  0.42
+                ]
+              ],
+              "rotulo": "cura do concreto"
+            },
+            {
+              "em": "f1:mudança-0.15",
+              "nome": "MUDANÇA",
+              "icone": "mudanca",
+              "barras": [
+                [
+                  0,
+                  0.45
+                ],
+                [
+                  0,
+                  0.94
+                ],
+                [
+                  0.3,
+                  0.3
+                ]
+              ],
+              "rotulo": "encaixotar tudo"
+            },
+            {
+              "em": "f1:TCC-0.15",
+              "nome": "TCC",
+              "icone": "tcc",
+              "barras": [
+                [
+                  0,
+                  0.36
+                ],
+                [
+                  0.04,
+                  0.92
+                ],
+                [
+                  0.2,
+                  0.5
+                ]
+              ],
+              "rotulo": "coletar os dados"
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "texto": "VALE PRA TUDO",
+          "y": 450,
+          "tam": 120,
+          "ate": "f1:antes"
+        },
+        {
+          "em": "f1:descubra",
+          "texto": [
+            "QUAL É O",
+            "SEU FEIJÃO?"
+          ],
+          "cor": "amarelo",
+          "tam": 130,
+          "y": 440
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:qual",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Vale pra obra, pra mudança, pro TCC. Antes de correr, descubra qual é o seu feijão."
+        }
+      ]
+    },
+    {
+      "fundo": "cozinha",
+      "opcoes": {
+        "hora": 11.6,
+        "panelas": false
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 250,
+          "y": 960,
+          "z": 1.22
+        },
+        {
+          "em": "f1.fim",
+          "x": 260,
+          "y": 950,
+          "z": 1.3,
+          "curva": "linear"
+        },
+        {
+          "em": "f2+0.1",
+          "x": 540,
+          "y": 960,
+          "z": 1.0
+        },
+        {
+          "em": "f2:come+0.1",
+          "x": 540,
+          "y": 960,
+          "z": 1.0
+        },
+        {
+          "em": "f2.fim+0.5",
+          "x": 330,
+          "y": 980,
+          "z": 1.35
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 820,
+          "y": 1440,
+          "pose": "cintura",
+          "humor": "neutro",
+          "olha": -0.6,
+          "acoes": [
+            {
+              "em": "f2",
+              "humor": "esperto"
+            },
+            {
+              "em": "f2:come-0.15",
+              "pose": "apontar",
+              "humor": "feliz"
+            }
+          ]
+        },
+        {
+          "quem": "leo",
+          "x": 300,
+          "y": 1440,
+          "pose": "cintura",
+          "humor": "esperto",
+          "olha": 0.6,
+          "acoes": [
+            {
+              "em": "f1:precisava-0.1",
+              "pose": "duvida",
+              "humor": "duvida"
+            },
+            {
+              "em": "f1.fim+0.1",
+              "pose": "cintura",
+              "humor": "esperto"
+            },
+            {
+              "em": "f2:come",
+              "pose": "parado",
+              "humor": "surpreso",
+              "olha": 0.1
+            },
+            {
+              "em": "f2.fim+0.2",
+              "humor": "cansado",
+              "olha": 0
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "panela",
+          "camada": "frente",
+          "x": 570,
+          "y": 1256,
+          "escala": 0.8,
+          "modelo": "pressao",
+          "marcos": [
+            -1,
+            99
+          ]
+        },
+        {
+          "tipo": "salada",
+          "camada": "frente",
+          "x": 1500,
+          "y": 1300,
+          "escala": 1.18,
+          "cheia": 1,
+          "percurso": [
+            {
+              "em": "f2:come-0.05",
+              "x": 320,
+              "dur": 0.5
+            }
+          ]
+        }
+      ],
+      "sons": [
+        {
+          "em": "f2:come+0.2",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "leo",
+          "texto": "Então nem precisava da salada?"
+        },
+        {
+          "quem": "cida",
+          "texto": "Precisava, sim. Come tudo.",
+          "pausa": 0.3
+        }
+      ]
+    }
+  ],
+  "legenda": {
+    "gancho": "O Léo fez a salada na metade do tempo. Por que o almoço não saiu mais cedo?",
+    "corpo": "Porque o almoço só sai quando a parte mais demorada termina, e essa parte é o feijão. Correr com a salada só aumenta a espera dela.\n\nOs números do vídeo são um exemplo: feijão com tempero leva 60 minutos, arroz leva 25 e a salada caiu de 20 para 10. O almoço continua em 60. Com a panela de pressão, o feijão vai a 35 minutos, e o almoço vai junto.\n\nEssa sequência mais demorada se chama caminho crítico. Serve para obra, mudança e TCC: antes de acelerar qualquer tarefa, descubra qual delas segura a data final.",
+    "hashtags_tema": [
+      "#CaminhoCritico",
+      "#GestaoDeProjetos",
+      "#Planejamento"
+    ]
+  },
+  "youtube": {
+    "titulo": "Você está correndo na tarefa ERRADA #shorts",
+    "descricao": "O Léo fez a salada na metade do tempo. Por que o almoço não saiu mais cedo?\n\nPorque o almoço só sai quando a parte mais demorada termina, e essa parte é o feijão. Correr com a salada só aumenta a espera dela.\n\nOs números do vídeo são um exemplo: feijão com tempero leva 60 minutos, arroz leva 25 e a salada caiu de 20 para 10. O almoço continua em 60. Com a panela de pressão, o feijão vai a 35 minutos, e o almoço vai junto.\n\nEssa sequência mais demorada se chama caminho crítico. Serve para obra, mudança e TCC: antes de acelerar qualquer tarefa, descubra qual delas segura a data final.\n\n🎙️ Personagens desenhados e vozes geradas por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #CaminhoCritico #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "caminho crítico",
+      "CPM",
+      "gestão de projetos",
+      "produtividade",
+      "UNIRIO"
+    ]
+  }
+}

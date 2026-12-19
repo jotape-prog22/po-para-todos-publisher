@@ -1,0 +1,64 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "planos 1 e 2",
+      "texto": "R$ 36 por três dá R$ 12; a Bia, sozinha, já pagaria R$ 12.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo, ditos como exemplo na legenda: três trechos de R$ 12 no mesmo caminho, custos sozinhos de 12, 24 e 36. 36 ÷ 3 = 12, igual ao custo da Bia sozinha; economia dela = 0."
+    },
+    {
+      "onde": "planos 3, 4 e 5",
+      "texto": "Por trecho: Bia 4, Dona Cida 10, Seu Zé 22.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Trecho 1: 12 ÷ 3 = 4 para cada; trecho 2: 12 ÷ 2 = 6 para Cida e Zé; trecho 3: 12 só do Zé. Somas 4, 4+6 = 10 e 4+6+12 = 22; total 36, o preço da corrida."
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Todo mundo gasta menos do que sozinho.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "4 < 12, 10 < 24 e 22 < 36. Economias mostradas na tela: 8, 14 e 14."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Essa divisão é o valor de Shapley.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Refiz pela definição, com frações: média do custo que cada um acrescenta nas 6 ordens de chegada, com custo do grupo = parada mais distante. Resultado: 4, 10 e 22, igual à divisão por trecho."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Na teoria dos jogos, dividir cada trecho entre quem o usa é o valor de Shapley.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li 'Fair Ride Allocation on a Line', que trata justamente de dividir um táxi: diz que Littlechild e Owen (1973) mostraram que a regra que divide cada trecho em partes iguais, separadamente, coincide com o valor de Shapley.",
+      "fonte": "https://arxiv.org/pdf/2007.08045"
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Já foi usado até pra estudar a conta de pista de aeroporto.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Resumo de Littlechild e Thompson (1977): o modelo foi aplicado ao aeroporto de Birmingham para avaliar preços de 1968-1969 e sugere regras baseadas no valor de Shapley. É estudo, não cobrança real, e a fala diz 'estudar'. Li só o resumo.",
+      "fonte": "https://econpapers.repec.org/RePEc:rje:bellje:v:8:y:1977:i:spring:p:186-204"
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Avião maior usa mais trechos da pista, como quem desce mais longe.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Artigo sobre jogos de aeroporto (Saavedra-Nieves e Fiestras-Janeiro, 2025), seção 2: o custo da pista depende do maior avião para o qual ela é projetada, e cada trecho é dividido entre os movimentos que precisam dele.",
+      "fonte": "https://arxiv.org/pdf/2507.02894"
+    },
+    {
+      "onde": "legenda",
+      "texto": "Em 1977, Littlechild e Thompson aplicaram a mesma ideia a um estudo das tarifas de pista do aeroporto de Birmingham.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Resumo lido no EconPapers: custos da pista repartidos entre tipos de avião, regras baseadas no valor de Shapley e no nucléolo, modelo aplicado ao aeroporto de Birmingham em 1968-1969. Li só o resumo, não o artigo inteiro.",
+      "fonte": "https://econpapers.repec.org/RePEc:rje:bellje:v:8:y:1977:i:spring:p:186-204"
+    }
+  ]
+}

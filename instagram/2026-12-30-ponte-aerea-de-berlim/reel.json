@@ -1,0 +1,276 @@
+{
+  "tipo": "livre",
+  "titulo": "Até carvão chegava de avião",
+  "trilha": "detetives-tensos",
+  "capa_em": 2.2,
+  "planos": [
+    {
+      "corte": "seco",
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Até carvão chegava de avião. Pra dois milhões de pessoas."
+        }
+      ],
+      "sons": [
+        {
+          "em": 0,
+          "som": "whoosh"
+        },
+        {
+          "em": "f1:carvão",
+          "som": "impacto"
+        },
+        {
+          "em": "f1:dois",
+          "som": "impacto"
+        }
+      ]
+    },
+    {
+      "cauda": 1.15,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Berlim, 1948. Os soviéticos fecham estradas e trilhos."
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:soviéticos",
+          "som": "impacto"
+        },
+        {
+          "em": "f1:estradas+0.1",
+          "som": "impacto"
+        },
+        {
+          "em": "f1:trilhos+0.1",
+          "som": "impacto"
+        },
+        {
+          "em": "f1.fim+0.1",
+          "som": "caneta"
+        }
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Mas avião demais vira fila. Na chuva, empilharam no ar."
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:fila",
+          "som": "pop"
+        },
+        {
+          "em": "f1:chuva",
+          "som": "impacto"
+        }
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "O general Tunner decretou: errou o pouso? Volta pra base."
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:Tunner",
+          "som": "impacto"
+        },
+        {
+          "em": "f1:errou",
+          "som": "whoosh"
+        },
+        {
+          "em": "f1:Volta",
+          "som": "caneta"
+        },
+        {
+          "em": "f1:base",
+          "som": "impacto"
+        }
+      ]
+    },
+    {
+      "cauda": 0.5,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Um avião a cada três minutos. No recorde, quase um por minuto."
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:Um",
+          "som": "tick"
+        },
+        {
+          "em": "f1:cada",
+          "som": "tick"
+        },
+        {
+          "em": "f1:três",
+          "som": "impacto"
+        },
+        {
+          "em": "f1:minutos",
+          "som": "tick"
+        },
+        {
+          "em": "f1:recorde",
+          "som": "digitar"
+        },
+        {
+          "em": "f1:quase",
+          "som": "digitar"
+        },
+        {
+          "em": "f1:minuto",
+          "som": "impacto"
+        }
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "O dilema: trazer comida ou construir outra pista?"
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:comida",
+          "som": "impacto"
+        },
+        {
+          "em": "f1:construir",
+          "som": "impacto"
+        },
+        {
+          "em": "f1:pista",
+          "som": "caneta"
+        }
+      ]
+    },
+    {
+      "cauda": 0.45,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A equipe de Dantzig e Wood pôs isso em equações: programação linear, o melhor plano dentro dos limites."
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:Dantzig",
+          "som": "impacto"
+        },
+        {
+          "em": "f1:Wood",
+          "som": "pop"
+        },
+        {
+          "em": "f1:equações",
+          "som": "digitar"
+        },
+        {
+          "em": "f1:programação",
+          "som": "whoosh"
+        },
+        {
+          "em": "f1:melhor",
+          "som": "caneta"
+        },
+        {
+          "em": "f1:plano",
+          "som": "sino"
+        }
+      ]
+    },
+    {
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Ela não comandou a ponte. Mas a ponte virou um dos primeiros exemplos dela."
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:comandou",
+          "som": "impacto"
+        },
+        {
+          "em": "f1:virou",
+          "som": "caneta"
+        },
+        {
+          "em": "f1:exemplos",
+          "som": "pop"
+        }
+      ]
+    },
+    {
+      "cauda": 1.1,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Trazer menos hoje pode entregar mais amanhã."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Manda pra quem acha que planejar é perda de tempo.",
+          "pausa": 0.15
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:menos",
+          "som": "pop"
+        },
+        {
+          "em": "f1:mais",
+          "som": "impacto"
+        },
+        {
+          "em": "f2",
+          "som": "whoosh"
+        },
+        {
+          "em": "f2:planejar",
+          "som": "sino"
+        }
+      ]
+    }
+  ],
+  "legenda": {
+    "gancho": "Como alimentar uma cidade inteira só pelo ar?",
+    "corpo": "Em junho de 1948, a União Soviética bloqueou estradas, trilhos e canais até Berlim Ocidental. Comida, remédio e carvão para mais de 2 milhões de pessoas passaram a chegar de avião.\n\nMandar mais avião não bastava. Em 13 de agosto de 1948, com chuva e nuvem baixa, os aviões ficaram empilhados sobre a cidade. O general William Tunner impôs uma regra: quem errasse o pouso voltava cheio para a base. E um intervalo fixo: três minutos. Na Páscoa de 1949 foram 1.398 voos em 24 horas, somando os aeroportos da cidade.\n\nO dilema da pista também era real: cada tonelada de material de obra ocupava o lugar de uma tonelada de comida ou carvão. Na Força Aérea dos EUA, o grupo de George Dantzig e Marshall Wood usou a ponte aérea como exemplo de programação linear, a técnica de achar o melhor plano quando avião, tripulação e dinheiro têm limite. No modelo publicado em 1951 por Wood e Geisler, uma pista nova gasta 2 mil toneladas de carga e depois permite mais 95 mil a cada três meses, se não faltar avião, tripulação nem dinheiro (são toneladas americanas, de 907 kg).\n\nUm cuidado: a programação linear não comandou a ponte aérea. As máquinas da época não davam conta do modelo completo. A ponte foi um dos primeiros exemplos da técnica.\n\n📷 Fotos de arquivo em domínio público: Força Aérea, Exército e Marinha dos EUA, USDA e Casa Branca, via Wikimedia Commons. A foto de Dantzig é de 1976. O avião recortado é um C-54, o modelo da ponte, fotografado por volta de 1943.",
+    "hashtags_tema": [
+      "#ProgramacaoLinear",
+      "#PonteAereaDeBerlim",
+      "#Historia",
+      "#Logistica"
+    ]
+  },
+  "youtube": {
+    "titulo": "Até CARVÃO chegava de avião: a ponte aérea de Berlim #shorts",
+    "descricao": "Como alimentar uma cidade inteira só pelo ar?\n\nEm junho de 1948, a União Soviética bloqueou estradas, trilhos e canais até Berlim Ocidental. Comida, remédio e carvão para mais de 2 milhões de pessoas passaram a chegar de avião.\n\nMandar mais avião não bastava. Em 13 de agosto de 1948, com chuva e nuvem baixa, os aviões ficaram empilhados sobre a cidade. O general William Tunner impôs uma regra: quem errasse o pouso voltava cheio para a base. E um intervalo fixo: três minutos. Na Páscoa de 1949 foram 1.398 voos em 24 horas, somando os aeroportos da cidade.\n\nO dilema da pista também era real: cada tonelada de material de obra ocupava o lugar de uma tonelada de comida ou carvão. Na Força Aérea dos EUA, o grupo de George Dantzig e Marshall Wood usou a ponte aérea como exemplo de programação linear, a técnica de achar o melhor plano quando avião, tripulação e dinheiro têm limite. No modelo publicado em 1951 por Wood e Geisler, uma pista nova gasta 2 mil toneladas de carga e depois permite mais 95 mil a cada três meses, se não faltar avião, tripulação nem dinheiro (são toneladas americanas, de 907 kg).\n\nUm cuidado: a programação linear não comandou a ponte aérea. As máquinas da época não davam conta do modelo completo. A ponte foi um dos primeiros exemplos da técnica.\n\n📷 Fotos de arquivo em domínio público: Força Aérea, Exército e Marinha dos EUA, USDA e Casa Branca, via Wikimedia Commons. A foto de Dantzig é de 1976. O avião recortado é um C-54, o modelo da ponte, fotografado por volta de 1943.\n\n📚 Fontes: W. Tunner, Over the Hump; Wood e Dantzig, Econometrica, 1949; Wood e Geisler, em Activity Analysis of Production and Allocation, 1951.\n🎙️ Voz gerada por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #ProgramaçãoLinear #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "programação linear",
+      "ponte aérea de Berlim",
+      "George Dantzig",
+      "Berlin airlift",
+      "história",
+      "logística",
+      "UNIRIO"
+    ]
+  }
+}

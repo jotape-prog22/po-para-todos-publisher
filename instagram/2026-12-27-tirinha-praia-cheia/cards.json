@@ -1,0 +1,357 @@
+{
+  "tipo": "tirinha",
+  "cor": "ceu",
+  "cards": [
+    {
+      "tipo": "quadros",
+      "titulo": [
+        "PRAIA ÀS 7",
+        "DA MANHÃ"
+      ],
+      "quadros": [
+        {
+          "fundo": "quarto",
+          "camera": {
+            "x": 480,
+            "y": 1080,
+            "z": 0.98
+          },
+          "elenco": [
+            {
+              "quem": "bia",
+              "x": 700,
+              "y": 1600,
+              "escala": 1.2,
+              "pose": "celular",
+              "humor": "esperto",
+              "olha": -0.4
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "bia",
+              "texto": "Domingo a praia lota. Vou às sete, que não tem ninguém.",
+              "x": 350,
+              "y": 560,
+              "larg": 500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quadros",
+      "quadros": [
+        {
+          "fundo": "cozinha",
+          "opcoes": {
+            "panelas": false,
+            "hora": 8
+          },
+          "camera": {
+            "x": 560,
+            "y": 915,
+            "z": 1
+          },
+          "elenco": [
+            {
+              "quem": "leo",
+              "x": 340,
+              "y": 1520,
+              "escala": 1.3,
+              "pose": "celular",
+              "humor": "esperto",
+              "olha": 0.5
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "leo",
+              "texto": "Vou às sete!",
+              "x": 740,
+              "y": 240,
+              "larg": 500,
+              "tam": 72
+            }
+          ]
+        },
+        {
+          "fundo": "padaria",
+          "camera": {
+            "x": 620,
+            "y": 935,
+            "z": 1
+          },
+          "elenco": [
+            {
+              "quem": "ze",
+              "x": 830,
+              "y": 1560,
+              "escala": 1.2,
+              "pose": "celular",
+              "humor": "esperto",
+              "olha": -0.5
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "ze",
+              "texto": "Vou às sete!",
+              "x": 350,
+              "y": 840,
+              "larg": 500,
+              "tam": 72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quadros",
+      "quadros": [
+        {
+          "fundo": "praia",
+          "opcoes": {
+            "cedo": true
+          },
+          "camera": {
+            "x": 540,
+            "y": 1130,
+            "z": 0.92
+          },
+          "narracao": "Domingo, sete da manhã",
+          "elenco": [
+            {
+              "quem": "leo",
+              "x": 300,
+              "y": 1800,
+              "escala": 1.15,
+              "pose": "ombros",
+              "humor": "surpreso",
+              "olha": 0.5
+            },
+            {
+              "quem": "ze",
+              "x": 800,
+              "y": 1800,
+              "escala": 1.1,
+              "pose": "segurar",
+              "humor": "cansado",
+              "olha": -0.5
+            },
+            {
+              "quem": "bia",
+              "x": 545,
+              "y": 1800,
+              "escala": 1.2,
+              "pose": "mao-na-cabeca",
+              "humor": "irritado",
+              "olha": 0.3
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "praia",
+              "coisas": [
+                {
+                  "q": "guarda-sol",
+                  "x": 90,
+                  "y": 1390,
+                  "escala": 0.8,
+                  "cor": "amarelo"
+                },
+                {
+                  "q": "guarda-sol",
+                  "x": 620,
+                  "y": 1360,
+                  "escala": 0.74,
+                  "cor": "azul"
+                },
+                {
+                  "q": "guarda-sol",
+                  "x": 1010,
+                  "y": 1400,
+                  "escala": 0.8,
+                  "cor": "verde"
+                }
+              ]
+            },
+            {
+              "tipo": "gente",
+              "multidao": {
+                "n": 30,
+                "linhas": 3,
+                "x0": -100,
+                "x1": 1180,
+                "y0": 1380,
+                "y1": 1680,
+                "escala0": 0.62,
+                "escala": 0.98
+              }
+            },
+            {
+              "tipo": "gente",
+              "camada": "frente",
+              "pessoas": [
+                {
+                  "i": 2,
+                  "x": 60,
+                  "y": 1900,
+                  "olha": 0.8,
+                  "humor": "irritado"
+                },
+                {
+                  "i": 5,
+                  "x": 1040,
+                  "y": 1900,
+                  "olha": -0.8,
+                  "humor": "cansado",
+                  "pose": "celular"
+                }
+              ]
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "bia",
+              "texto": "De onde saiu essa gente?",
+              "x": 560,
+              "y": 270,
+              "larg": 560
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quadros",
+      "quadros": [
+        {
+          "fundo": "praia",
+          "camera": {
+            "x": 540,
+            "y": 1130,
+            "z": 0.96
+          },
+          "narracao": "Dez da manhã",
+          "elenco": [
+            {
+              "quem": "cida",
+              "x": 600,
+              "y": 1700,
+              "escala": 1.2,
+              "pose": "comemora",
+              "humor": "rindo",
+              "olha": -0.2
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "gente",
+              "pessoas": [
+                {
+                  "quem": "ze",
+                  "x": 70,
+                  "y": 1330,
+                  "escala": 0.34,
+                  "olha": -0.8,
+                  "humor": "cansado"
+                },
+                {
+                  "quem": "bia",
+                  "x": 150,
+                  "y": 1335,
+                  "escala": 0.34,
+                  "olha": -0.8,
+                  "humor": "irritado"
+                },
+                {
+                  "quem": "leo",
+                  "x": 225,
+                  "y": 1330,
+                  "escala": 0.34,
+                  "olha": -0.8,
+                  "humor": "cansado"
+                }
+              ]
+            },
+            {
+              "tipo": "praia",
+              "coisas": [
+                {
+                  "q": "guarda-sol",
+                  "x": 860,
+                  "y": 1640,
+                  "escala": 1.25,
+                  "cor": "vermelho"
+                },
+                {
+                  "q": "cadeira",
+                  "x": 600,
+                  "y": 1710,
+                  "escala": 1.25,
+                  "cor": "azul"
+                }
+              ]
+            },
+            {
+              "tipo": "praia",
+              "camada": "frente",
+              "coisas": [
+                {
+                  "q": "isopor",
+                  "x": 600,
+                  "y": 1760,
+                  "escala": 1.15
+                },
+                {
+                  "q": "castelo",
+                  "x": 190,
+                  "y": 1700,
+                  "escala": 1.1
+                }
+              ]
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "cida",
+              "texto": "Cheguei agora. Que sossego!",
+              "x": 420,
+              "y": 270,
+              "larg": 520
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "conceito",
+      "titulo": [
+        "O PROBLEMA DO",
+        "BAR EL FAROL"
+      ],
+      "cor": "roxo",
+      "texto": "Quando todo mundo confia na *mesma previsão*, a previsão falha. O economista Brian Arthur descreveu isso em 1994, com um bar que lotava.",
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 265,
+          "y": 1400,
+          "escala": 1.08,
+          "pose": "ombros",
+          "humor": "surpreso",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "bar",
+          "x": 740,
+          "y": 900
+        }
+      ],
+      "letra": 50
+    }
+  ]
+}

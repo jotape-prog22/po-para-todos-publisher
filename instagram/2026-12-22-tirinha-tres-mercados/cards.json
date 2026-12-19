@@ -1,0 +1,299 @@
+{
+  "tipo": "tirinha",
+  "cor": "verde",
+  "cards": [
+    {
+      "tipo": "quadros",
+      "titulo": [
+        "O LÉO FOI A",
+        "TRÊS MERCADOS"
+      ],
+      "quadros": [
+        {
+          "fundo": "cozinha",
+          "opcoes": {
+            "panelas": false,
+            "hora": 9
+          },
+          "camera": {
+            "x": 545,
+            "y": 960,
+            "z": 0.94
+          },
+          "elenco": [
+            {
+              "quem": "cida",
+              "x": 250,
+              "y": 1500,
+              "pose": "apontar",
+              "humor": "feliz",
+              "olha": 0.7
+            },
+            {
+              "quem": "leo",
+              "x": 890,
+              "y": 1500,
+              "pose": "mao-na-cabeca",
+              "humor": "feliz",
+              "olha": -0.6
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "compras",
+              "modo": "lista",
+              "camada": "frente",
+              "x": 585,
+              "y": 890,
+              "escala": 0.82,
+              "giro": 3
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "cida",
+              "texto": "Seis coisas, Léo. Vai num pé e volta no outro.",
+              "x": 560,
+              "y": 430,
+              "larg": 640
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quadros",
+      "quadros": [
+        {
+          "fundo": "rua",
+          "camera": {
+            "x": 540,
+            "y": 1010,
+            "z": 0.82
+          },
+          "elenco": [
+            {
+              "quem": "leo",
+              "x": 240,
+              "y": 1700,
+              "escala": 1.5,
+              "pose": "comemora",
+              "humor": "rindo",
+              "olha": 0.5
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "compras",
+              "modo": "lista",
+              "camada": "frente",
+              "x": 810,
+              "y": 930,
+              "escala": 1.16,
+              "giro": 4,
+              "tem": [
+                "arroz",
+                "ovo",
+                "café",
+                "queijo"
+              ],
+              "selo": "4 de 6",
+              "selo_x": -70,
+              "selo_y": -40
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "leo",
+              "texto": "Vou no Mercadão, que tem quase tudo!",
+              "x": 420,
+              "y": 120,
+              "larg": 640,
+              "rabicho": 56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quadros",
+      "quadros": [
+        {
+          "fundo": "rua",
+          "opcoes": {
+            "tarde": true
+          },
+          "camera": {
+            "x": 540,
+            "y": 905,
+            "z": 0.82
+          },
+          "narracao": "Duas horas depois",
+          "elenco": [
+            {
+              "quem": "leo",
+              "x": 540,
+              "y": 1690,
+              "escala": 1.5,
+              "pose": "parado",
+              "humor": "cansado",
+              "olha": 0.2
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "compras",
+              "modo": "sacola",
+              "camada": "frente",
+              "mercado": "azul",
+              "itens": [
+                "feijão"
+              ],
+              "x": 325,
+              "y": 1345,
+              "giro": 6,
+              "escala": 1.25
+            },
+            {
+              "tipo": "compras",
+              "modo": "sacola",
+              "camada": "frente",
+              "mercado": "verde",
+              "itens": [
+                "fruta"
+              ],
+              "x": 755,
+              "y": 1345,
+              "giro": -6,
+              "escala": 1.25
+            },
+            {
+              "tipo": "compras",
+              "modo": "sacola",
+              "camada": "frente",
+              "mercado": "mercadao",
+              "x": 540,
+              "y": 1380,
+              "escala": 1.3
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "leo",
+              "texto": "Faltou feijão. Faltou fruta. *Três mercados!*",
+              "x": 640,
+              "y": 215,
+              "larg": 640,
+              "rabicho": 56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "quadros",
+      "quadros": [
+        {
+          "altura": 1.35,
+          "fundo": "cozinha",
+          "opcoes": {
+            "panelas": false,
+            "hora": 11.5
+          },
+          "camera": {
+            "x": 530,
+            "y": 900,
+            "z": 0.95
+          },
+          "elenco": [
+            {
+              "quem": "cida",
+              "x": 300,
+              "y": 1500,
+              "pose": "bracos",
+              "humor": "esperto",
+              "olha": 0.7
+            },
+            {
+              "quem": "leo",
+              "x": 800,
+              "y": 1500,
+              "pose": "mao-na-cabeca",
+              "humor": "surpreso",
+              "olha": -0.6
+            }
+          ],
+          "baloes": [
+            {
+              "quem": "cida",
+              "texto": "Eu teria ido em dois.",
+              "x": 520,
+              "y": 110,
+              "larg": 640
+            }
+          ]
+        },
+        {
+          "fundo": "cor",
+          "opcoes": {
+            "cor": "azulEscuro"
+          },
+          "camera": {
+            "x": 540,
+            "y": 960,
+            "z": 1
+          },
+          "objetos": [
+            {
+              "tipo": "compras",
+              "modo": "soma",
+              "x": 470,
+              "y": 810,
+              "escala": 1.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "conceito",
+      "titulo": [
+        "COBERTURA DE",
+        "CONJUNTOS"
+      ],
+      "cor": "marinho",
+      "texto": "Começar pelo que resolve mais nem sempre dá o menor número de paradas. A pergunta certa é: *quais, juntos, cobrem tudo?*",
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 270,
+          "y": 1400,
+          "escala": 1.08,
+          "pose": "apontar-cima",
+          "humor": "esperto",
+          "olha": 0.6
+        },
+        {
+          "quem": "leo",
+          "x": 810,
+          "y": 1400,
+          "escala": 1.08,
+          "pose": "parado",
+          "humor": "surpreso",
+          "olha": -0.5
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "compras",
+          "modo": "conjuntos",
+          "x": 540,
+          "y": 420,
+          "escala": 0.86
+        }
+      ],
+      "tam": 98,
+      "letra": 50
+    }
+  ]
+}

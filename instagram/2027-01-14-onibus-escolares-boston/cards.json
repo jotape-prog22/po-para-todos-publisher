@@ -1,0 +1,11 @@
+{
+  "tipo": "curiosidade",
+  "cards": [
+    {
+      "tipo": "curiosidade",
+      "titulo": "A OTIMIZAÇÃO TIROU 50 ÔNIBUS ESCOLARES DAS RUAS DE BOSTON",
+      "texto": "Em 2017, um algoritmo passou a montar as rotas que antes eram feitas à mão. A rede pública economizou cerca de US$ 5 milhões por ano, sem aumentar o tempo médio de viagem dos alunos.",
+      "fonte": "Bertsimas, Delarue e Martin, PNAS, 2019"
+    }
+  ]
+}

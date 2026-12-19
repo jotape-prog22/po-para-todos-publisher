@@ -1,0 +1,99 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "card 2",
+      "texto": "20 times, 38 rodadas; segundo turno repete a ordem do primeiro com o mando trocado; basta montar o primeiro turno (19 rodadas).",
+      "tipo": "fonte",
+      "fonte": "http://profs.ic.uff.br/~celso/artigos/brsoccer8.pdf",
+      "resultado": "confirmada",
+      "como": "Li o texto completo na versão dos autores (PDF na página de C. Ribeiro na UFF, com o cabeçalho da Interfaces). Seção Tournament Structure: 'compact, mirrored double round-robin tournament played by n = 20 teams. There are 2·(n−1) = 38 rounds'. Seção Integer Programming Model: 'The complete schedule of a mirrored double round-robin tournament is fully determined by that of its first phase, because the games in the second phase are played in the same order as those in the first, but with interchanged venues'."
+    },
+    {
+      "onde": "card 3",
+      "texto": "Times da mesma dupla nunca jogam em casa na mesma rodada; Flamengo e Vasco eram dupla em 2010; no máximo um clássico por cidade em cada rodada, por segurança; nenhum time faz dois clássicos seguidos.",
+      "tipo": "fonte",
+      "fonte": "http://profs.ic.uff.br/~celso/artigos/brsoccer8.pdf",
+      "resultado": "confirmada",
+      "como": "Requisito (B.1): 'Teams in the same pair always have complementary home-away patterns: whenever one plays at home, the other plays away'. Tabela 1 (2010): linhas 13 e 14, Flamengo e Vasco da Gama. (C.5): 'at most one classic game played in each city in any round ... to avoid security and circulation problems'. (C.6): 'No team can play two classic games in consecutive rounds'. O card cita três exigências; o artigo tem cinco classes delas."
+    },
+    {
+      "onde": "card 4",
+      "texto": "Quebra é jogar duas vezes seguidas em casa ou fora; só 2 sequências não têm quebra; cada time precisa de uma diferente; o mínimo sob as regras da CBF são duas quebras por time em cada turno, uma em casa e uma fora.",
+      "tipo": "fonte",
+      "fonte": "http://profs.ic.uff.br/~celso/artigos/brsoccer8.pdf",
+      "resultado": "confirmada",
+      "como": "Tournament Structure: 'there is a home (respectively away) break whenever a team plays two consecutive home (respectively away) games'. Fase 1: 'every team must have a different HAP in every feasible schedule and there are only two home-away patterns without breaks'. (B.6): 'feasible schedules with a minimum number of breaks must include one home break and one away break for each team in each of the two phases'."
+    },
+    {
+      "onde": "cards 4 e 6",
+      "texto": "2 sequências sem quebra; 84 sequências permitidas.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Enumeração bruta em Python das 2^19 sequências de casa e fora do primeiro turno, espelhadas para 38 rodadas, aplicando (B.3) sem quebra nas rodadas 2, 3, 4 e 38, (B.4) mando da primeira rodada contrário ao da última e (B.5) uma quebra em casa e uma fora por turno: 84 sequências, 42 delas começando em casa; sem quebra, 2. O artigo chega ao mesmo 84 por fórmula: 2·((n−6)/2−1)·(n−6)/2 para n = 20."
+    },
+    {
+      "onde": "card 5",
+      "texto": "Programação inteira com variáveis 0-1: time i recebe o time j na rodada k; sequência de casa e fora de cada dupla; objetivo de maximizar clássicos em rodadas de fim de semana nos dois turnos.",
+      "tipo": "fonte",
+      "fonte": "http://profs.ic.uff.br/~celso/artigos/brsoccer8.pdf",
+      "resultado": "confirmada",
+      "como": "Definição de x_ijk ('1, if team i plays at home against team j in round k') e y_eℓ ('1, if team 2e−1 follows pattern ℓ and team 2e follows its complement'). Objetivo (1): 'maximize the number of classic games that can be played in double weekend rounds'; 'double weekend round' = rodadas r e r+n−1 ambas no fim de semana. 'Rodada 7' no card é só ilustração do índice k."
+    },
+    {
+      "onde": "card 6",
+      "texto": "O modelo inteiro não foi resolvido em um dia; três fases: listar 84 sequências, sortear as de cada dupla, otimizar os jogos; poucos minutos.",
+      "tipo": "fonte",
+      "fonte": "http://profs.ic.uff.br/~celso/artigos/brsoccer8.pdf",
+      "resultado": "confirmada",
+      "como": "Solution Approach: 'could not be solved by a commercial solver such as CPLEX 10.2 within an entire day of computations'. Fase 2: 'we randomly choose and assign a pair of complementary HAPs to each pair of teams'. Fase 3: programa inteiro simplificado; se não serve, 'the algorithm returns to the second phase'. Development: 'generates solutions in a few minutes of processing time'."
+    },
+    {
+      "onde": "card 7",
+      "texto": "Teste com 2005 e 2006: tabelas oficiais com 156 e 172 quebras e exigências violadas; as do modelo cumpriam todas; 56 jogos mais atraentes na TV aberta contra 43 e 47.",
+      "tipo": "fonte",
+      "fonte": "http://profs.ic.uff.br/~celso/artigos/brsoccer8.pdf",
+      "resultado": "confirmada",
+      "como": "Development and Practical Experience: 'The official schedules used in 2005 and 2006 violated some requirements, while the optimized schedules met all constraints. There were 156 breaks in the 2005 schedule and 172 breaks in the 2006 schedule'; 'all 56 of the most attractive games could be broadcast by open TV channels without conflicts; the ad hoc rules ... made it possible to broadcast only 43 and 47 games, respectively'. Divergência encontrada: o resumo dos mesmos autores no PATAT 2006 dá 152 quebras para 2005, não 156; usei o número do artigo de 2012. Nesse teste o objetivo era outro (jogos transmissíveis), não o dos clássicos do card 5."
+    },
+    {
+      "onde": "card 8",
+      "texto": "O sistema fez a tabela oficial das Séries A e B em 2009 e foi usado de novo em 2010; gera várias tabelas, e os organizadores avaliam, pedem ajustes e escolhem.",
+      "tipo": "fonte",
+      "fonte": "http://profs.ic.uff.br/~celso/artigos/brsoccer8.pdf",
+      "resultado": "confirmada",
+      "como": "'In 2009, the system was first used as the official scheduler for both the first and second divisions'; 'The optimization system was used for the second time in 2010'; 'We provided multiple schedules to the users, who selected their preferred choice'; 'The organizers (e.g., CBF, sponsors, and security authorities) checked each proposed schedule and imposed additional constraints (or removed existing constraints)'."
+    },
+    {
+      "onde": "card 8",
+      "texto": "O sistema foi usado também em 2011.",
+      "tipo": "fonte",
+      "fonte": "https://patatconference.org/patat2012/proceedings/3_1.pdf",
+      "resultado": "confirmada",
+      "como": "O artigo da Interfaces cobre 2009 e 2010. O uso em 2011 está no resumo dos mesmos autores no PATAT 2012 (li inteiro): 'using this interactive software to schedule the 2009, 2010, and 2011 editions of the tournament'. Não procurei confirmação na CBF, e não achei fonte sobre edições depois de 2011: por isso o card para em 2011."
+    },
+    {
+      "onde": "card 9",
+      "texto": "Interfaces, v. 42, n. 3, p. 260-272, 2012; autores Celso C. Ribeiro e Sebastián Urrutia.",
+      "tipo": "fonte",
+      "fonte": "https://econpapers.repec.org/RePEc:inm:orinte:v:42:y:2012:i:3:p:260-272",
+      "resultado": "confirmada",
+      "como": "EconPapers: 'Interfaces, 2012, vol. 42, issue 3, 260-272', DOI 10.1287/inte.1110.0566. Conferido também nos metadados do OpenAlex."
+    },
+    {
+      "onde": "legenda",
+      "texto": "Em 2010, com a Copa no meio do campeonato, só quatro rodadas caíam no fim de semana nos dois turnos; no máximo 9 dos 15 clássicos de cada turno cabiam nelas.",
+      "tipo": "fonte",
+      "fonte": "http://profs.ic.uff.br/~celso/artigos/brsoccer8.pdf",
+      "resultado": "confirmada",
+      "como": "'only four rounds are assigned to weekends in both tournament phases: 11, 12, 13, and 15'; 'at most 9 of 15 classic games can be played in double weekend rounds'. Conta refeita: clássicos por turno = 3 (Minas, Rio Grande do Sul, Goiás) + 6 (quatro times de São Paulo, com o Santos) + 6 (quatro do Rio) = 15; teto = 3 + 3 + 3 = 9, porque ninguém joga dois clássicos seguidos."
+    },
+    {
+      "onde": "legenda",
+      "texto": "Autores da UFF e da UFMG, em parceria com a CBF.",
+      "tipo": "fonte",
+      "fonte": "http://profs.ic.uff.br/~celso/artigos/brsoccer8.pdf",
+      "resultado": "confirmada",
+      "como": "Afiliações no PDF: Universidade Federal Fluminense e Universidade Federal de Minas Gerais. Introdução: 'optimization software developed by the authors in partnership with CBF'."
+    }
+  ]
+}

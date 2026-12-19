@@ -1,0 +1,118 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "plano 1",
+      "texto": "Embarcar na bagunça (ordem sorteada, com lugar marcado) é mais rápido que de trás pra frente.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Tabela 1 do artigo do teste: Random 4:44 contra Back-Front 6:11. O artigo de 2008 chega ao mesmo por simulação (2846 contra 6276 contagens, fig. 5). Um teste só por método, com incerteza estimada pelos autores em cerca de 10%; a diferença medida é de 23%.",
+      "fonte": "https://arxiv.org/pdf/1108.5211"
+    },
+    {
+      "onde": "plano 1",
+      "texto": "Na simulação, a bagunça termina (72/72) enquanto de trás pra frente ainda embarca.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "otimizar.mjs: 3024 passos contra 4035 com a mesma semente (92) e o mesmo tempo de mala por poltrona. Em 2000 sementes, a ordem sorteada ganhou nas 2000; a 92 foi escolhida por cair na mediana dos três métodos (4022, 3030 e 1998)."
+    },
+    {
+      "onde": "plano 2",
+      "texto": "De trás pra frente, todos param no mesmo trecho: um guarda a mala, a fila espera.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Steffen 2008, seção 3.1: duas fileiras de gente ocupam cerca de 12 fileiras do corredor, quase todos esperam a vez e 'load their luggage serially'. O artigo de 2011 diz que só 'the lead passenger or two' conseguem guardar a mala.",
+      "fonte": "https://arxiv.org/pdf/0802.0733"
+    },
+    {
+      "onde": "plano 2",
+      "texto": "Contador: 1 guardando a mala, 6 ou 7 parados na fila.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Recontei por um script à parte a partir do histórico da simulação (avião A, passos 555 a 598): sempre 1 guardando e 6 ou 7 parados no corredor. Na média do embarque inteiro são 0,9 malas simultâneas."
+    },
+    {
+      "onde": "plano 3",
+      "texto": "Na bagunça, várias malas sobem juntas.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Steffen e Hotchkiss: na ordem sorteada até seis pessoas podem guardar a mala ao mesmo tempo, porque elas se espalham pelo avião; a explicação do ganho é o uso paralelo do corredor.",
+      "fonte": "https://arxiv.org/pdf/1108.5211"
+    },
+    {
+      "onde": "plano 3",
+      "texto": "Contador: 4 guardando a mala, até 2 parados.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Recontei por um script à parte (avião B, passos 560 a 589): fileiras 9, 7, 4 e 3 ao mesmo tempo. É um bom momento da bagunça, e não a média, que é de 1,2 mala simultânea (contra 0,9 de trás pra frente e 1,8 na ordem de Steffen)."
+    },
+    {
+      "onde": "plano 4",
+      "texto": "Um físico (Jason Steffen, 2008) pôs o computador para trocar gente na fila e só aceitar se não piorar.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Seção 2.2: a posição de dois passageiros ao acaso é trocada, o avião é embarcado de novo e a troca fica se o tempo for igual ou menor; se piora, desfaz. Cerca de 10.000 iterações. Publicado no Journal of Air Transport Management 14(3), 146-150; Steffen era do Fermilab.",
+      "fonte": "https://arxiv.org/pdf/0802.0733"
+    },
+    {
+      "onde": "plano 4",
+      "texto": "Otimização por Monte Carlo.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "O resumo do artigo fala em 'Markov Chain Monte Carlo optimization algorithm'. Steffen avisa que, como nunca aceita piora, tecnicamente o método acha um ótimo local, e que aceitar pioras não mudou o resultado.",
+      "fonte": "https://arxiv.org/pdf/0802.0733"
+    },
+    {
+      "onde": "plano 4",
+      "texto": "10.000 tentativas e a curva do tempo de embarque caindo.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "É a nossa reprodução (otimizar.mjs): a mesma regra aplicada ao nosso modelo, de 3024 para 1952 passos, eixo vertical a partir do zero e horizontal em escala logarítmica. O sorteio das trocas foi escolhido para as três primeiras serem visíveis. No fim os pontos passam para a ordem de Steffen, que ele tirou do padrão achado na busca; não é a saída exata da nossa."
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Cada um senta duas fileiras à frente do anterior; janelas primeiro.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Artigo de 2011: vizinhos de fila sentam a duas fileiras um do outro em poltronas correspondentes (12F, 10F, 8F, 6F, 4F, 2F), com as janelas antes do meio e do corredor (fig. 4). A cada 6 pessoas a sequência recomeça no fundo.",
+      "fonte": "https://arxiv.org/pdf/1108.5211"
+    },
+    {
+      "onde": "plano 5",
+      "texto": "A distância de duas fileiras também aparece na nossa busca.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Rodei 15 buscas de 10.000 tentativas: a diferença de 2 fileiras entre vizinhos de fila virou a mais comum (250 de 1065 pares; eram 74 nas filas sorteadas)."
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Corrida dos três: Steffen chega a 72/72 antes dos outros.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Passo 2013 contra 3024 e 4035, os três no mesmo relógio e com a mesma semente. A ordem Steffen, bagunça, de trás pra frente se repetiu nas 2000 sementes testadas."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Num teste real, de trás pra frente: seis minutos (6:11). Bagunça: menos de cinco (4:44). A fila do físico: três e meio (3:36).",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Tabela 1, coluna 'Official time': Back-Front 6:11, Random 4:44, Steffen 3:36 (e Blocks 6:54, Wilma 4:13, que o vídeo não mostra). A voz arredonda; a tela dá o valor exato.",
+      "fonte": "https://arxiv.org/pdf/1108.5211"
+    },
+    {
+      "onde": "plano 6",
+      "texto": "72 passageiros, réplica de Boeing 757, 2011.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Resumo: 'mock 757 fuselage', 12 fileiras de seis, 72 passageiros de várias idades, estúdio no sul da Califórnia. O preprint é de 25/08/2011.",
+      "fonte": "https://arxiv.org/pdf/1108.5211"
+    },
+    {
+      "onde": "plano 7",
+      "texto": "Fila boa é a que não trava o corredor.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Conclusão dos dois artigos: ganha o método que deixa mais gente guardar a mala ao mesmo tempo, com uso eficiente do corredor.",
+      "fonte": "https://arxiv.org/pdf/1108.5211"
+    }
+  ]
+}

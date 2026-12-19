@@ -1,0 +1,390 @@
+{
+  "tipo": "livre",
+  "titulo": "As 27 capitais",
+  "trilha": "piano-inspirador",
+  "capa_em": 2.6,
+  "planos": [
+    {
+      "cauda": 0.35,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Testar todos os caminhos deste mapa levaria seis bilhões de anos."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Mais que a idade da Terra.",
+          "pausa": 0.2
+        }
+      ],
+      "sons": [
+        {
+          "som": "impacto",
+          "em": "f1:seis"
+        },
+        {
+          "som": "whoosh",
+          "em": "f2-0.15"
+        }
+      ],
+      "ev": {
+        "testar": {
+          "em": 0
+        },
+        "seis": {
+          "em": "f1:seis"
+        },
+        "fimF1": {
+          "em": "f1.fim"
+        },
+        "idade": {
+          "em": "f2:idade"
+        },
+        "terra": {
+          "em": "f2:Terra"
+        }
+      }
+    },
+    {
+      "cauda": 0.3,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "São vinte e sete capitais: passar por todas e voltar."
+        }
+      ],
+      "sons": [
+        {
+          "som": "tick",
+          "em": "f1:vinte"
+        },
+        {
+          "som": "tick",
+          "em": "f1:sete"
+        },
+        {
+          "som": "sino",
+          "em": "f1:voltar"
+        }
+      ],
+      "ev": {
+        "p2": {
+          "em": 0
+        },
+        "vinte": {
+          "em": "f1:vinte"
+        },
+        "passar": {
+          "em": "f1:passar"
+        },
+        "voltar": {
+          "em": "f1:voltar"
+        }
+      }
+    },
+    {
+      "cauda": 1.2,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Parece fácil: saindo do Rio, vá sempre pra mais próxima."
+        }
+      ],
+      "sons": [
+        {
+          "som": "pop",
+          "em": "f1:Rio"
+        },
+        {
+          "som": "tick",
+          "em": "f1:sempre"
+        },
+        {
+          "som": "tick",
+          "em": "f1:próxima"
+        },
+        {
+          "som": "tick",
+          "em": "f1.fim+0.1"
+        },
+        {
+          "som": "tick",
+          "em": "f1.fim+0.4"
+        },
+        {
+          "som": "tick",
+          "em": "f1.fim+0.65"
+        },
+        {
+          "som": "tick",
+          "em": "f1.fim+0.9"
+        }
+      ],
+      "ev": {
+        "p3": {
+          "em": 0
+        },
+        "rio": {
+          "em": "f1:Rio"
+        },
+        "sempre": {
+          "em": "f1:sempre"
+        },
+        "fimP3": {
+          "em": "f1.fim"
+        }
+      }
+    },
+    {
+      "corte": "seco",
+      "cauda": 0.7,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Aí você chega no Acre… e faltou a Bahia."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Quatro mil quilômetros jogados fora.",
+          "pausa": 0.6
+        }
+      ],
+      "sons": [
+        {
+          "som": "pop",
+          "em": "f1:Acre"
+        },
+        {
+          "som": "impacto",
+          "em": "f1:Bahia"
+        },
+        {
+          "som": "whoosh",
+          "em": "f1:Bahia+0.3"
+        },
+        {
+          "som": "impacto",
+          "em": "f2:jogados"
+        }
+      ],
+      "ev": {
+        "acre": {
+          "em": "f1:Acre"
+        },
+        "faltou": {
+          "em": "f1:faltou"
+        },
+        "bahia": {
+          "em": "f1:Bahia"
+        },
+        "quatro": {
+          "em": "f2:Quatro"
+        },
+        "jogados": {
+          "em": "f2:jogados"
+        },
+        "fimP4": {
+          "em": "f2.fim"
+        }
+      }
+    },
+    {
+      "cauda": 0.3,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A pesquisa operacional chama isso de caixeiro-viajante. E resolve com limites."
+        }
+      ],
+      "sons": [
+        {
+          "som": "impacto",
+          "em": "f1:caixeiroviajante"
+        },
+        {
+          "som": "pop",
+          "em": "f1:limites"
+        }
+      ],
+      "ev": {
+        "p5": {
+          "em": 0
+        },
+        "operacional": {
+          "em": "f1:operacional"
+        },
+        "caixeiro": {
+          "em": "f1:caixeiroviajante"
+        },
+        "resolve": {
+          "em": "f1:resolve"
+        },
+        "limites": {
+          "em": "f1:limites"
+        }
+      }
+    },
+    {
+      "corte": "seco",
+      "cauda": 0.45,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Quem liga o Acre à Bahia roda pelo menos dezesseis mil."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Já existe volta menor."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Fora: quinze trilhões de trilhões de caminhos. De uma vez!"
+        }
+      ],
+      "sons": [
+        {
+          "som": "whoosh",
+          "em": "f1:liga"
+        },
+        {
+          "som": "tick",
+          "em": "f1:dezesseis"
+        },
+        {
+          "som": "sino",
+          "em": "f2:menor"
+        },
+        {
+          "som": "impacto",
+          "em": "f3:vez"
+        }
+      ],
+      "ev": {
+        "liga": {
+          "em": "f1:liga"
+        },
+        "roda": {
+          "em": "f1:roda"
+        },
+        "dezesseis": {
+          "em": "f1:dezesseis"
+        },
+        "existe": {
+          "em": "f2:existe"
+        },
+        "menor": {
+          "em": "f2:menor"
+        },
+        "fora": {
+          "em": "f3:Fora"
+        },
+        "quinze": {
+          "em": "f3:quinze"
+        },
+        "vez": {
+          "em": "f3:vez"
+        }
+      }
+    },
+    {
+      "cauda": 0.5,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "E a melhor volta sai em menos de um segundo: quase catorze mil quilômetros."
+        }
+      ],
+      "sons": [
+        {
+          "som": "whoosh",
+          "em": "f1:volta"
+        },
+        {
+          "som": "sino",
+          "em": "f1:segundo"
+        },
+        {
+          "som": "impacto",
+          "em": "f1:catorze"
+        }
+      ],
+      "ev": {
+        "melhor": {
+          "em": "f1:melhor"
+        },
+        "menos": {
+          "em": "f1:menos"
+        },
+        "segundo": {
+          "em": "f1:segundo"
+        },
+        "quase": {
+          "em": "f1:quase"
+        },
+        "catorze": {
+          "em": "f1:catorze"
+        },
+        "fimP7": {
+          "em": "f1.fim"
+        }
+      }
+    },
+    {
+      "cauda": 1.3,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Manda pra quem sempre esquece uma parada."
+        }
+      ],
+      "sons": [
+        {
+          "som": "pop",
+          "em": "f1:esquece"
+        },
+        {
+          "som": "sino",
+          "em": "f1.fim+0.15"
+        }
+      ],
+      "ev": {
+        "manda": {
+          "em": "f1:Manda"
+        },
+        "esquece": {
+          "em": "f1:esquece"
+        },
+        "parada": {
+          "em": "f1:parada"
+        },
+        "fimP8": {
+          "em": "f1.fim"
+        }
+      }
+    }
+  ],
+  "legenda": {
+    "gancho": "Passar pelas 27 capitais e voltar pra casa: qual é o menor caminho?",
+    "corpo": "Com as 26 capitais de estado mais Brasília, existem 201.645.730.563.302.817.792.000.000 voltas diferentes (26! ÷ 2). Testando 1 bilhão por segundo, seriam 6,4 bilhões de anos. A Terra tem 4,5 bilhões.\n\nIr sempre para a capital mais próxima, saindo do Rio, dá 17.909 km e deixa 7 capitais do Nordeste para trás. A melhor volta tem 13.791 km: são 4.118 km a menos. O Rio é o pior ponto de partida para esse jeito de escolher; saindo de Manaus, ele erra só 409 km.\n\nComo descartar sem testar? Com um limite. Toda volta que liga Rio Branco direto a Salvador roda pelo menos 16.031 km. Como já conhecemos uma de 14.200 km, todas essas saem da conta juntas.\n\nDistâncias em linha reta, calculadas por nós. O ótimo foi conferido por dois métodos exatos. Luzes da noite: imagem Black Marble, da NASA.",
+    "hashtags_tema": [
+      "#CaixeiroViajante",
+      "#Brasil",
+      "#Geografia",
+      "#Matematica"
+    ]
+  },
+  "youtube": {
+    "titulo": "O menor caminho pelas 27 capitais do Brasil #shorts",
+    "descricao": "Passar pelas 27 capitais e voltar pra casa: qual é o menor caminho?\n\nCom as 26 capitais de estado mais Brasília, existem 201.645.730.563.302.817.792.000.000 voltas diferentes (26! ÷ 2). Testando 1 bilhão por segundo, seriam 6,4 bilhões de anos. A Terra tem 4,5 bilhões.\n\nIr sempre para a capital mais próxima, saindo do Rio, dá 17.909 km e deixa 7 capitais do Nordeste para trás. A melhor volta tem 13.791 km: são 4.118 km a menos. O Rio é o pior ponto de partida para esse jeito de escolher; saindo de Manaus, ele erra só 409 km.\n\nComo descartar sem testar? Com um limite. Toda volta que liga Rio Branco direto a Salvador roda pelo menos 16.031 km. Como já conhecemos uma de 14.200 km, todas essas saem da conta juntas.\n\nDistâncias em linha reta, calculadas por nós. O ótimo foi conferido por dois métodos exatos. Luzes da noite: imagem Black Marble, da NASA.\n\nMelhor volta: Rio de Janeiro, Vitória, Belo Horizonte, Goiânia, Brasília, Palmas, Salvador, Aracaju, Maceió, Recife, João Pessoa, Natal, Fortaleza, Teresina, São Luís, Belém, Macapá, Boa Vista, Manaus, Porto Velho, Rio Branco, Cuiabá, Campo Grande, Porto Alegre, Florianópolis, Curitiba, São Paulo e Rio.\n\nMapa: NASA Earth Observatory (Black Marble 2016), Natural Earth e Terrain Tiles (Mapzen/AWS: SRTM, GMTED2010, ETOPO1). Coordenadas das sedes municipais: IBGE.\n\n🎙️ Voz gerada por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #CaixeiroViajante #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "caixeiro viajante",
+      "capitais do brasil",
+      "travelling salesman problem",
+      "mapa do brasil",
+      "otimização",
+      "matemática",
+      "UNIRIO"
+    ]
+  }
+}

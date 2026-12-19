@@ -1,0 +1,42 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "story 2",
+      "texto": "O menor tempo é 17 minutos.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Busca exaustiva em Python (Dijkstra sobre todos os estados: quem está de cada lado e onde está a lanterna): mínimo 17. Soma do desenho: 2+1+10+2+2 = 17."
+    },
+    {
+      "onde": "story 2",
+      "texto": "Bia e Léo vão, Bia volta, Cida e Zé vão, Léo volta, Bia e Léo vão.",
+      "tipo": "fonte",
+      "fonte": "https://page.mi.fu-berlin.de/rote/Papers/pdf/Crossing+the+bridge+at+night.pdf",
+      "resultado": "confirmada",
+      "como": "Li o artigo de Günter Rote (2002), 'Crossing the Bridge at Night': o mesmo enigma, com 1, 2, 5 e 10, 'with a total time of t2 + t1 + t4 + t2 + t2 = t1 + 3t2 + t4 = 17'. O teorema 1 prova o mínimo."
+    },
+    {
+      "onde": "story 3",
+      "texto": "Se a Bia leva um por um, dá 19 minutos.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "10+1+5+1+2 = 19; em outra ordem (2+1+5+1+10) a soma é a mesma."
+    },
+    {
+      "onde": "story 3",
+      "texto": "O truque é juntar os dois mais lentos: os 5 somem dentro dos 10.",
+      "tipo": "fonte",
+      "fonte": "https://page.mi.fu-berlin.de/rote/Papers/pdf/Crossing+the+bridge+at+night.pdf",
+      "resultado": "confirmada",
+      "como": "O artigo explica que os dois mais lentos devem atravessar juntos 'to avoid having both terms t3 and t4 in the total time'. Vale para estes tempos; com outros, a melhor estratégia pode mudar."
+    },
+    {
+      "onde": "story 3",
+      "texto": "Na Pesquisa Operacional, isso é sequenciamento.",
+      "tipo": "fonte",
+      "fonte": "https://page.mi.fu-berlin.de/rote/Papers/pdf/Crossing+the+bridge+at+night.pdf",
+      "resultado": "nao-confirmada",
+      "como": "Não confirmei o rótulo: o artigo trata o enigma como problema de grafos e emparelhamento, não usa 'sequencing'. É uma leitura nossa, razoável (a ordem e os pares mudam o tempo total), mas sem fonte que chame assim."
+    }
+  ]
+}

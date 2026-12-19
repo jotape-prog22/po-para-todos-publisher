@@ -1,0 +1,20 @@
+Ceia às 21h. A que horas o peru precisa começar? Dá para descobrir com uma soma.
+
+A Dona Cida não corre na véspera: ela soma a sequência mais longa e conta para trás.
+
+1. Liste tudo, com o tempo de cada coisa.
+2. Marque o que depende do quê.
+3. Some cada sequência.
+4. Comece pela mais longa; o resto se encaixa na folga.
+
+No exemplo, o peru leva 230 minutos entre temperar, assar e descansar: 17h10. Troque pelos tempos da sua receita, porque cada forno é um forno.
+
+Na Pesquisa Operacional, essa sequência mais longa é o caminho crítico. Feliz Natal!
+
+💾 Salve para usar depois · mais Pesquisa Operacional no link da bio.
+
+✏️ Personagens desenhados por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #CaminhoCritico #CeiaDeNatal #Planejamento #Otimização #UNIRIO

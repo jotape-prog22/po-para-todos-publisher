@@ -1,0 +1,509 @@
+{
+  "tipo": "livre",
+  "titulo": "O feirante estava certo",
+  "trilha": "pizzicato-misterio",
+  "capa_em": 2.1,
+  "planos": [
+    {
+      "trecho": "pilha",
+      "chaves": [
+        {
+          "em": 0.36,
+          "marco": "toque"
+        },
+        {
+          "em": "f1:assim",
+          "marco": "assim"
+        },
+        {
+          "em": "f2:quase",
+          "marco": "quase"
+        },
+        {
+          "em": "f2:provar",
+          "marco": "provar"
+        }
+      ],
+      "ano": {
+        "em": "f2:quase",
+        "ate": "f2:anos+0.45"
+      },
+      "impactos": [
+        {
+          "em": 0.36
+        }
+      ],
+      "sons": [
+        {
+          "som": "impacto",
+          "em": 0.34,
+          "ganho": 0.6
+        },
+        {
+          "som": "pop",
+          "em": 0.66
+        },
+        {
+          "som": "digitar",
+          "em": "f2:quase+0.2"
+        },
+        {
+          "som": "digitar",
+          "em": "f2:quatrocentos+0.3"
+        },
+        {
+          "som": "sino",
+          "em": "f2:anos+0.4"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "O feirante empilha laranja assim."
+        },
+        {
+          "quem": "narrador",
+          "texto": "A matemática levou quase quatrocentos anos pra provar isso."
+        }
+      ]
+    },
+    {
+      "trecho": "solta",
+      "chaves": [
+        {
+          "em": "f1:enchem",
+          "marco": "enchem"
+        },
+        {
+          "em": "f1:sessenta",
+          "marco": "sessenta"
+        }
+      ],
+      "numero": {
+        "em": "f1:quatro-0.1"
+      },
+      "impactos": [
+        {
+          "em": "f1:quatro+0.07"
+        }
+      ],
+      "sons": [
+        {
+          "som": "pop",
+          "em": 0.45
+        },
+        {
+          "som": "pop",
+          "em": 0.7
+        },
+        {
+          "som": "pop",
+          "em": 0.95
+        },
+        {
+          "som": "whoosh",
+          "em": "f1:enchem"
+        },
+        {
+          "som": "impacto",
+          "em": "f1:quatro+0.05"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Jogadas na caixa, laranjas enchem uns sessenta e quatro por cento."
+        }
+      ],
+      "cauda": 0.5
+    },
+    {
+      "trecho": "vao",
+      "corte": "seco",
+      "chaves": [
+        {
+          "em": "f1:senta",
+          "marco": "senta"
+        },
+        {
+          "em": "f1:outras",
+          "marco": "outras"
+        },
+        {
+          "em": "f1:setenta",
+          "marco": "setenta"
+        }
+      ],
+      "numero": {
+        "em": "f1:quatro+0.1"
+      },
+      "impactos": [
+        {
+          "em": "f1:quatro+0.27"
+        }
+      ],
+      "sons": [
+        {
+          "som": "pop",
+          "em": 0.5
+        },
+        {
+          "som": "pop",
+          "em": 0.8
+        },
+        {
+          "som": "pop",
+          "em": "f1:vão+0.15"
+        },
+        {
+          "som": "whoosh",
+          "em": "f1:outras+0.2"
+        },
+        {
+          "som": "impacto",
+          "em": "f1:quatro+0.25"
+        },
+        {
+          "som": "tick",
+          "em": "f1:quatro+0.65"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na pilha da feira, cada uma senta no vão das outras: setenta e quatro."
+        }
+      ],
+      "cauda": 0.95
+    },
+    {
+      "trecho": "infinito",
+      "chaves": [
+        {
+          "em": "f1:máximo",
+          "marco": "maximo"
+        },
+        {
+          "em": "f1:infinitos",
+          "marco": "infinitos"
+        }
+      ],
+      "kepler": {
+        "em": "f1:Kepler+0.15"
+      },
+      "inf": {
+        "em": "f1:infinitos"
+      },
+      "sons": [
+        {
+          "som": "impacto",
+          "em": "f1:Kepler+0.32",
+          "ganho": 0.5
+        },
+        {
+          "som": "whoosh",
+          "em": "f1:infinitos-0.15"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Kepler apostou: é o máximo. Só que há infinitos jeitos de empilhar."
+        }
+      ]
+    },
+    {
+      "trecho": "casos",
+      "corte": "seco",
+      "chaves": [
+        {
+          "em": "f1:reduziu",
+          "marco": "reduziu"
+        },
+        {
+          "em": "f1:milhares",
+          "marco": "milhares"
+        }
+      ],
+      "hales": {
+        "em": "f1:Thomas"
+      },
+      "casos": {
+        "em": "f1:milhares"
+      },
+      "sons": [
+        {
+          "som": "digitar",
+          "em": 0.3
+        },
+        {
+          "som": "whoosh",
+          "em": "f1:reduziu+0.2"
+        },
+        {
+          "som": "tick",
+          "em": "f1:milhares"
+        },
+        {
+          "som": "impacto",
+          "em": "f1:milhares+0.35",
+          "ganho": 0.5
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Em noventa e oito, Thomas Hales reduziu o infinito a milhares de casos."
+        }
+      ]
+    },
+    {
+      "trecho": "limites",
+      "chaves": [
+        {
+          "em": "f1:programação",
+          "marco": "programacao"
+        },
+        {
+          "em": "f1:achar",
+          "marco": "achar"
+        },
+        {
+          "em": "f1:máximo",
+          "marco": "maximo"
+        },
+        {
+          "em": "f1:furar",
+          "marco": "furar"
+        },
+        {
+          "em": "f2:Quase",
+          "marco": "quase"
+        }
+      ],
+      "pl": {
+        "em": "f1:programação",
+        "ate": "f1:linear"
+      },
+      "max": {
+        "em": "f1:máximo"
+      },
+      "limite": {
+        "em": "f1:furar"
+      },
+      "mil": {
+        "em": "f2:Quase"
+      },
+      "sons": [
+        {
+          "som": "impacto",
+          "em": "f1:programação",
+          "ganho": 0.45
+        },
+        {
+          "som": "impacto",
+          "em": "f1:programação+0.55",
+          "ganho": 0.4
+        },
+        {
+          "som": "impacto",
+          "em": "f1:linear+0.1",
+          "ganho": 0.45
+        },
+        {
+          "som": "sino",
+          "em": "f1:máximo+0.1"
+        },
+        {
+          "som": "tick",
+          "em": "f1:nenhum"
+        },
+        {
+          "som": "whoosh",
+          "em": "f2:Quase+0.1"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Usou programação linear: achar o máximo sem furar nenhum limite."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Quase cem mil contas."
+        }
+      ]
+    },
+    {
+      "trecho": "certeza",
+      "chaves": [
+        {
+          "em": "f1:noventa",
+          "marco": "noventa"
+        },
+        {
+          "em": "f1:certeza",
+          "marco": "certeza"
+        },
+        {
+          "em": "f2:computador",
+          "marco": "computador"
+        },
+        {
+          "em": "f2:passo",
+          "marco": "passo"
+        }
+      ],
+      "numero": {
+        "em": "f1:noventa"
+      },
+      "falta": {
+        "em": "f1:certeza"
+      },
+      "ano": {
+        "em": "f2:2014"
+      },
+      "passo": {
+        "em": "f2:passo"
+      },
+      "impactos": [
+        {
+          "em": "f1:noventa+0.17"
+        },
+        {
+          "em": "f2:passo"
+        }
+      ],
+      "sons": [
+        {
+          "som": "impacto",
+          "em": "f1:noventa+0.15"
+        },
+        {
+          "som": "pop",
+          "em": "f1:certeza"
+        },
+        {
+          "som": "digitar",
+          "em": "f2:2014"
+        },
+        {
+          "som": "whoosh",
+          "em": "f2:computador"
+        },
+        {
+          "som": "impacto",
+          "em": "f2:passo"
+        },
+        {
+          "som": "sino",
+          "em": "f2:passo+0.2"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Os revisores deram noventa e nove por cento de certeza."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Em 2014, o computador conferiu cada passo."
+        }
+      ],
+      "cauda": 0.8
+    },
+    {
+      "trecho": "fim",
+      "cauda": 1.8,
+      "chaves": [
+        {
+          "em": "f1:feirante",
+          "marco": "feirante"
+        },
+        {
+          "em": "f2:puxa",
+          "marco": "puxa"
+        },
+        {
+          "em": "f2:baixo",
+          "marco": "baixo"
+        }
+      ],
+      "deu": {
+        "em": "f1:Deu",
+        "ate": "f1:feirante"
+      },
+      "puxa": {
+        "em": "f2:puxa"
+      },
+      "assina": {
+        "em": "f2.fim+0.25"
+      },
+      "impactos": [
+        {
+          "em": "f2:baixo"
+        }
+      ],
+      "sons": [
+        {
+          "som": "impacto",
+          "em": "f1:feirante"
+        },
+        {
+          "som": "pop",
+          "em": "f2:laranja+0.1"
+        },
+        {
+          "som": "impacto",
+          "em": "f2:baixo"
+        },
+        {
+          "som": "pop",
+          "em": "f2:baixo+0.3"
+        },
+        {
+          "som": "pop",
+          "em": "f2:baixo+0.55"
+        },
+        {
+          "som": "sino",
+          "em": "f2.fim+0.3"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Deu feirante."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Manda pra quem puxa a laranja de baixo."
+        }
+      ]
+    }
+  ],
+  "legenda": {
+    "gancho": "O feirante já sabia. A matemática levou 387 anos pra provar.",
+    "corpo": "Qual é o jeito mais apertado de empilhar laranjas? Em 1611, Johannes Kepler afirmou que era a pilha da feira, com cada laranja sentada no vão das de baixo. Ela ocupa cerca de 74% do espaço. Laranjas jogadas numa caixa e chacoalhadas ficam perto de 64%.\n\nProvar foi o difícil, porque há infinitos arranjos possíveis. Em 1998, Thomas Hales, com o aluno Samuel Ferguson, reduziu o problema a cerca de 5 mil casos e usou programação linear, uma ferramenta da Pesquisa Operacional que acha o melhor valor possível respeitando uma lista de limites. Foram quase 100 mil problemas desses no computador.\n\nOs revisores disseram ter 99% de certeza, mas não conseguiram conferir todas as contas. Hales então liderou uma prova formal, em que o computador confere cada passo da lógica. Ela foi concluída em 2014 e publicada em 2017.\n\nOs percentuais valem para pilhas bem grandes. Numa caixa pequena, as paredes desperdiçam espaço.\n\nFontes: T. Hales, An overview of the Kepler conjecture (arXiv math/9811071); Hales e outros, A formal proof of the Kepler conjecture (Forum of Mathematics, Pi, 2017).",
+    "hashtags_tema": [
+      "#ConjecturaDeKepler",
+      "#ProgramacaoLinear",
+      "#Matematica",
+      "#Laranja"
+    ]
+  },
+  "youtube": {
+    "titulo": "O feirante sabia: a prova levou 387 anos #shorts",
+    "descricao": "Qual é o jeito mais apertado de empilhar laranjas? Kepler apostou na pilha da feira em 1611. A prova só veio em 1998, com Thomas Hales e quase 100 mil problemas de programação linear.\n\nA pilha da feira ocupa cerca de 74% do espaço. Laranjas jogadas na caixa e chacoalhadas ficam perto de 64%. Os percentuais valem para pilhas bem grandes.\n\nOs revisores disseram ter 99% de certeza. Em 2014, uma prova formal conferida passo a passo por computador encerrou o assunto.\n\nFontes:\nT. Hales, An overview of the Kepler conjecture: https://arxiv.org/abs/math/9811071\nHales e outros, A formal proof of the Kepler conjecture: https://arxiv.org/abs/1501.02155\n\n🎙️ Narração com voz gerada por computador. Imagens 3D feitas no Blender.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #ProgramacaoLinear #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "programação linear",
+      "conjectura de Kepler",
+      "Thomas Hales",
+      "empilhamento de esferas",
+      "laranjas",
+      "matemática",
+      "UNIRIO"
+    ]
+  }
+}

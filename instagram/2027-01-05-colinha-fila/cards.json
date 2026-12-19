@@ -1,0 +1,228 @@
+{
+  "tipo": "colinha",
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": [
+        "3 CONTAS PARA",
+        "ENTENDER",
+        "QUALQUER FILA"
+      ],
+      "tam": 112,
+      "fundo": "padaria",
+      "camera": {
+        "x": 540,
+        "y": 1010,
+        "z": 1
+      },
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 330,
+          "y": 1700,
+          "escala": 1.35,
+          "pose": "ombros",
+          "humor": "cansado",
+          "olha": 0.2
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "gente",
+          "pessoas": [
+            {
+              "i": 4,
+              "x": -30,
+              "y": 1520,
+              "escala": 1.0,
+              "olha": 0.7,
+              "humor": "cansado",
+              "pose": "celular"
+            },
+            {
+              "i": 1,
+              "x": 155,
+              "y": 1520,
+              "escala": 1.0,
+              "olha": 0.7,
+              "humor": "irritado",
+              "pose": "cintura"
+            },
+            {
+              "i": 6,
+              "x": 340,
+              "y": 1520,
+              "escala": 1.0,
+              "olha": 0.7,
+              "humor": "neutro",
+              "pose": "bracos"
+            },
+            {
+              "i": 9,
+              "x": 525,
+              "y": 1520,
+              "escala": 1.0,
+              "olha": 0.7,
+              "humor": "cansado",
+              "pose": "parado"
+            },
+            {
+              "i": 3,
+              "x": 710,
+              "y": 1520,
+              "escala": 1.0,
+              "olha": 0.7,
+              "humor": "duvida",
+              "pose": "celular"
+            },
+            {
+              "i": 12,
+              "x": 895,
+              "y": 1520,
+              "escala": 1.0,
+              "olha": 0.7,
+              "humor": "irritado",
+              "pose": "mao-na-cabeca"
+            },
+            {
+              "i": 8,
+              "x": 1080,
+              "y": 1520,
+              "escala": 1.0,
+              "olha": 0.7,
+              "humor": "cansado",
+              "pose": "bracos"
+            }
+          ]
+        }
+      ],
+      "selo": {
+        "x": 880,
+        "y": 1060
+      },
+      "opcoes": {
+        "balcao": false
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Quanto vou esperar?",
+      "texto": "Divida quem está na frente por quem sai por minuto.",
+      "cor": "azulEscuro",
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 180,
+          "y": 1570,
+          "escala": 0.96,
+          "pose": "apontar-cima",
+          "humor": "esperto",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "conta-fila",
+          "modo": "espera",
+          "y": 255
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "A fila vai crescer?",
+      "texto": "Se chega mais do que sai, ela cresce sem parar.",
+      "cor": "roxo",
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 180,
+          "y": 1570,
+          "escala": 0.96,
+          "pose": "mao-na-cabeca",
+          "humor": "surpreso",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "conta-fila",
+          "modo": "cresce",
+          "y": 255
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Quantos caixas preciso?",
+      "texto": "Seis no limite. Abra pelo menos sete!",
+      "cor": "azulEscuro",
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 180,
+          "y": 1570,
+          "escala": 0.96,
+          "pose": "comemora",
+          "humor": "rindo",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "conta-fila",
+          "modo": "caixas",
+          "y": 255
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "3 CONTAS DA FILA",
+      "conceito": "teoria das filas",
+      "cor": "azulEscuro",
+      "itens": [
+        {
+          "titulo": "Quanto vou esperar?",
+          "texto": "na frente *÷* atendidos por minuto"
+        },
+        {
+          "titulo": "A fila vai crescer?",
+          "texto": "quem chega *−* quem sai, por minuto"
+        },
+        {
+          "titulo": "Quantos caixas preciso?",
+          "texto": "chegadas por minuto *×* minutos de cada um, e sempre *um pouco mais*"
+        }
+      ],
+      "pergunta": "A fila que me irrita:",
+      "pergunta_larg": 560,
+      "larg": 800,
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 840,
+          "y": 1590,
+          "escala": 1.02,
+          "pose": "apontar",
+          "humor": "esperto",
+          "olha": -0.7
+        }
+      ],
+      "objetos": [],
+      "nota": "Contas com médias, num ritmo estável."
+    }
+  ]
+}

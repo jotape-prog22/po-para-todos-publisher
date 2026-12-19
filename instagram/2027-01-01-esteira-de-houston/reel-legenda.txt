@@ -1,0 +1,19 @@
+Contam que um aeroporto fez todo mundo andar mais. E que a reclamação quase sumiu.
+
+A história é assim: a mala demorava, e um aeroporto de Houston fez o óbvio: contratou mais gente. A espera caiu para 8 minutos, dentro do padrão do setor. A reclamação continuou.
+
+Aí mediram: 1 minuto andando até a esteira e 7 parado na frente dela. Em vez de apressar a mala de novo, afastaram o desembarque. A caminhada ficou seis vezes maior, e a reclamação quase sumiu.
+
+O total não mudou: 6 andando e 2 parado ainda são 8 (conta nossa, supondo a mala no mesmo ritmo). Mudou o que eles otimizaram.
+
+A teoria das filas, da Pesquisa Operacional, calcula a espera no relógio. A psicologia das filas estuda a espera que a gente sente: tempo ocupado parece mais curto que tempo vazio, como escreveu David Maister em 1985.
+
+📰 O caso é contado por Alex Stone no The New York Times (2012), sem ano nem nome do aeroporto. Não achamos registro do próprio aeroporto.
+
+📲 Manda pra quem precisa ver isso · mais Pesquisa Operacional no canal, link na bio.
+
+🎙️ Narração com voz gerada por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #TeoriaDasFilas #PsicologiaDasFilas #Aeroporto #Filas #Otimização #UNIRIO

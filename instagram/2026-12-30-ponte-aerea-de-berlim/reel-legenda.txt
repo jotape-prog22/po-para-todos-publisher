@@ -1,0 +1,19 @@
+Como alimentar uma cidade inteira só pelo ar?
+
+Em junho de 1948, a União Soviética bloqueou estradas, trilhos e canais até Berlim Ocidental. Comida, remédio e carvão para mais de 2 milhões de pessoas passaram a chegar de avião.
+
+Mandar mais avião não bastava. Em 13 de agosto de 1948, com chuva e nuvem baixa, os aviões ficaram empilhados sobre a cidade. O general William Tunner impôs uma regra: quem errasse o pouso voltava cheio para a base. E um intervalo fixo: três minutos. Na Páscoa de 1949 foram 1.398 voos em 24 horas, somando os aeroportos da cidade.
+
+O dilema da pista também era real: cada tonelada de material de obra ocupava o lugar de uma tonelada de comida ou carvão. Na Força Aérea dos EUA, o grupo de George Dantzig e Marshall Wood usou a ponte aérea como exemplo de programação linear, a técnica de achar o melhor plano quando avião, tripulação e dinheiro têm limite. No modelo publicado em 1951 por Wood e Geisler, uma pista nova gasta 2 mil toneladas de carga e depois permite mais 95 mil a cada três meses, se não faltar avião, tripulação nem dinheiro (são toneladas americanas, de 907 kg).
+
+Um cuidado: a programação linear não comandou a ponte aérea. As máquinas da época não davam conta do modelo completo. A ponte foi um dos primeiros exemplos da técnica.
+
+📷 Fotos de arquivo em domínio público: Força Aérea, Exército e Marinha dos EUA, USDA e Casa Branca, via Wikimedia Commons. A foto de Dantzig é de 1976. O avião recortado é um C-54, o modelo da ponte, fotografado por volta de 1943.
+
+📲 Manda pra quem precisa ver isso · mais Pesquisa Operacional no canal, link na bio.
+
+🎙️ Narração com voz gerada por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #ProgramacaoLinear #PonteAereaDeBerlim #Historia #Logistica #Otimização #UNIRIO

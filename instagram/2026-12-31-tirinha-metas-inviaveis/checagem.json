@@ -1,0 +1,27 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "cards 2 e 3",
+      "texto": "As metas somam vinte e nove horas.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Refeito em Python com a lista do card 2: 8+8+2+2+2+2+3+2 = 29. Conferência por outro caminho: 8+8 = 16, cinco metas de 2 h = 10, mais 3 = 29. O desenho da pilha soma a mesma tabela."
+    },
+    {
+      "onde": "card 5",
+      "texto": "É quando nenhuma solução respeita todos os limites ao mesmo tempo.",
+      "tipo": "fonte",
+      "fonte": "https://en.wikipedia.org/wiki/Feasible_region",
+      "resultado": "confirmada",
+      "como": "Li o verbete: quando as restrições são contraditórias 'there are no points that satisfy all the constraints [...] the problem has no solution and is said to be infeasible'."
+    },
+    {
+      "onde": "card 5",
+      "texto": "Só tem dois jeitos: afrouxar um limite ou tirar uma meta.",
+      "tipo": "fonte",
+      "fonte": "https://docs.gurobi.com/projects/examples/en/12.0/overview/infeasibility.html",
+      "resultado": "confirmada",
+      "como": "Li o guia do Gurobi: ou se corrige a causa, ou se acha 'a set of constraints to relax'; um exemplo remove restrições até ficar viável e outro as relaxa. Corrigir um dado errado seria um terceiro caminho; aqui as metas são dadas, então sobram os dois."
+    }
+  ]
+}

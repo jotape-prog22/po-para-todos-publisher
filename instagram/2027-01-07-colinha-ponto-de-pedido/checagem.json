@@ -1,0 +1,33 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "cards 4 e 5",
+      "texto": "Café: 100 × 3 = 300, + 100 = 400 g.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo. Refeito em Python: 100*3+100 = 400. De trás para a frente: 400 g duram 4 dias, um a mais que os 3 da entrega."
+    },
+    {
+      "onde": "cards 4 e 5",
+      "texto": "Ração: 200 × 2 = 400, + 200 = 600 g.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo. 200*2+200 = 600. De trás para a frente: 600 g duram 3 dias, um a mais que os 2 da entrega."
+    },
+    {
+      "onde": "cards 4 e 5",
+      "texto": "Fraldas: 6 × 2 = 12, + 4 = 16.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo. 6*2+4 = 16. De trás para a frente: depois de 2 dias sobram 4 fraldas."
+    },
+    {
+      "onde": "cards 4 a 7",
+      "texto": "Compre quando o estoque chegar a: gasto por dia × dias até chegar + folga.",
+      "tipo": "fonte",
+      "fonte": "https://en.wikipedia.org/wiki/Reorder_point",
+      "resultado": "confirmada",
+      "como": "Li o verbete: 'Reorder Point = Normal consumption during lead-time + Safety Stock'; o estoque de segurança é 'a protection against shortages due to fluctuations in demand'. É a conta dos cards; 'ponto de pedido' é o nome em português."
+    }
+  ]
+}

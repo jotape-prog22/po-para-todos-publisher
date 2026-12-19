@@ -1,0 +1,861 @@
+{
+  "tipo": "historia",
+  "titulo": "Mas eu desço primeiro!",
+  "trilha": "faiscas-espertas",
+  "planos": [
+    {
+      "fundo": "carro",
+      "corte": "seco",
+      "camera": [
+        {
+          "em": 0,
+          "x": 470,
+          "y": 930,
+          "z": 1.12
+        },
+        {
+          "em": "f1:doze-0.1",
+          "x": 540,
+          "y": 960,
+          "z": 1.0
+        },
+        {
+          "em": "f2-0.05",
+          "x": 540,
+          "y": 960,
+          "z": 1.0
+        },
+        {
+          "em": "f2+0.3",
+          "x": 640,
+          "y": 960,
+          "z": 1.3
+        },
+        {
+          "em": "f2.fim+0.2",
+          "x": 650,
+          "y": 960,
+          "z": 1.34,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "ze",
+          "x": 190,
+          "y": 1478,
+          "escala": 0.9,
+          "pose": "apontar",
+          "humor": "feliz",
+          "olha": 0.5,
+          "acoes": [
+            {
+              "em": "f1:doze",
+              "pose": "ombros",
+              "humor": "rindo",
+              "olha": 0.4,
+              "pulo": 20
+            },
+            {
+              "em": "f2",
+              "pose": "parado",
+              "humor": "surpreso",
+              "olha": 0.8
+            }
+          ]
+        },
+        {
+          "quem": "cida",
+          "x": 468,
+          "y": 1470,
+          "escala": 0.9,
+          "pose": "parado",
+          "humor": "neutro",
+          "olha": -0.5,
+          "acoes": [
+            {
+              "em": "f1:doze",
+              "humor": "feliz",
+              "olha": 0
+            },
+            {
+              "em": "f2",
+              "humor": "surpreso",
+              "olha": 0.7
+            }
+          ]
+        },
+        {
+          "quem": "bia",
+          "x": 746,
+          "y": 1478,
+          "escala": 0.9,
+          "pose": "parado",
+          "humor": "neutro",
+          "olha": -0.5,
+          "acoes": [
+            {
+              "em": "f1:doze",
+              "humor": "duvida",
+              "olha": 0
+            },
+            {
+              "em": "f1:cada",
+              "humor": "irritado",
+              "olha": -0.4
+            },
+            {
+              "em": "f2",
+              "pose": "ombros",
+              "humor": "irritado",
+              "olha": -0.6,
+              "pulo": 24
+            },
+            {
+              "em": "f2:primeiro",
+              "pose": "cintura"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "racha",
+          "x": 560,
+          "y": 460,
+          "total": "R$ 36",
+          "parte": "R$ 12",
+          "alvos": [
+            [
+              190,
+              610
+            ],
+            [
+              468,
+              580
+            ],
+            [
+              746,
+              610
+            ]
+          ],
+          "marcos": [
+            "f1:trinta",
+            "f1:doze-0.1"
+          ],
+          "ate": "f2-0.05"
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f2+0.1",
+          "texto": [
+            "EU DESÇO",
+            "PRIMEIRO!"
+          ],
+          "cor": "amarelo",
+          "tam": 130,
+          "y": 420
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:doze",
+          "som": "pop"
+        },
+        {
+          "em": "f2",
+          "som": "impacto"
+        }
+      ],
+      "cauda": 0.35,
+      "falas": [
+        {
+          "quem": "ze",
+          "texto": "Trinta e seis reais. Doze pra cada!"
+        },
+        {
+          "quem": "bia",
+          "texto": "Mas eu desço primeiro!"
+        }
+      ]
+    },
+    {
+      "fundo": "carro",
+      "camera": [
+        {
+          "em": 0,
+          "x": 700,
+          "y": 1010,
+          "z": 1.5
+        },
+        {
+          "em": "f1.fim",
+          "x": 700,
+          "y": 1005,
+          "z": 1.58,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 468,
+          "y": 1470,
+          "escala": 0.9,
+          "pose": "parado",
+          "humor": "duvida",
+          "olha": 0.8
+        },
+        {
+          "quem": "bia",
+          "x": 746,
+          "y": 1478,
+          "escala": 0.9,
+          "pose": "cintura",
+          "humor": "esperto",
+          "olha": -0.2,
+          "acoes": [
+            {
+              "em": "f1:sozinha",
+              "pose": "mao-na-cabeca",
+              "humor": "duvida",
+              "olha": 0.2
+            },
+            {
+              "em": "f1:dividir",
+              "humor": "irritado",
+              "olha": -0.5
+            },
+            {
+              "em": "f1:nada",
+              "pose": "bracos",
+              "humor": "irritado",
+              "olha": 0.1
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "empate",
+          "camada": "tela",
+          "x": 540,
+          "y": 450,
+          "esquerda": {
+            "rotulo": "SOZINHA",
+            "valor": "R$ 12",
+            "cor": "azul"
+          },
+          "direita": {
+            "rotulo": "DIVIDINDO",
+            "valor": "R$ 12",
+            "cor": "laranja"
+          },
+          "carimbo": "ECONOMIA: R$ 0",
+          "marcos": [
+            "f1:sozinha-0.1",
+            "f1:dividir-0.1",
+            "f1:nada-0.15"
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "ate": "f1:sozinha-0.15",
+          "texto": "TEM RAZÃO!",
+          "cor": "amarelo",
+          "tam": 130,
+          "y": 350
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:nada",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A Bia tem razão. Sozinha, ela já pagaria doze. Dividir assim não ajuda em nada."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1.0
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.02,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "trechos",
+          "y": 670,
+          "custo": 12,
+          "paradas": [
+            {
+              "quem": "bia",
+              "nome": "Bia"
+            },
+            {
+              "quem": "cida",
+              "nome": "Dona Cida"
+            },
+            {
+              "quem": "ze",
+              "nome": "Seu Zé"
+            }
+          ],
+          "marcos": [
+            0,
+            "f1:primeiro-0.1",
+            "f1:segundo-0.1",
+            99
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "ate": "f1:primeiro-0.25",
+          "texto": "DIVIDA POR TRECHO",
+          "cor": "amarelo",
+          "tam": 116,
+          "y": 400
+        },
+        {
+          "em": "f1:primeiro-0.05",
+          "ate": "f1:segundo-0.25",
+          "texto": "OS 3 PAGAM",
+          "tam": 124,
+          "y": 400
+        },
+        {
+          "em": "f1:segundo-0.05",
+          "texto": "A BIA DESCEU!",
+          "cor": "amarelo",
+          "tam": 124,
+          "y": 400
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:primeiro+0.3",
+          "som": "pop"
+        },
+        {
+          "em": "f1:segundo+0.3",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Então divida por trecho. No primeiro, os três pagam. No segundo, só quem ainda está no carro."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "corte": "seco",
+      "camera": [
+        {
+          "em": 0,
+          "z": 1.02
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.04,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "trechos",
+          "y": 670,
+          "custo": 12,
+          "paradas": [
+            {
+              "quem": "bia",
+              "nome": "Bia"
+            },
+            {
+              "quem": "cida",
+              "nome": "Dona Cida"
+            },
+            {
+              "quem": "ze",
+              "nome": "Seu Zé"
+            }
+          ],
+          "marcos": [
+            -9,
+            -9,
+            -9,
+            "f1:último-0.15"
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:último-0.1",
+          "texto": "SÓ O SEU ZÉ",
+          "tam": 124,
+          "y": 400
+        }
+      ],
+      "cauda": 0.5,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "E o último trecho é só do Seu Zé."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azul"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1.0
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.03,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "economia",
+          "y": 540,
+          "marcos": [
+            0,
+            "f1:todo-0.1"
+          ],
+          "linhas": [
+            {
+              "em": "f1:quatro-0.2",
+              "quem": "bia",
+              "nome": "Bia",
+              "sozinho": 12,
+              "rachando": 4
+            },
+            {
+              "em": "f1:dez-0.2",
+              "quem": "cida",
+              "nome": "Dona Cida",
+              "sozinho": 24,
+              "rachando": 10
+            },
+            {
+              "em": "f1:vinte-0.2",
+              "quem": "ze",
+              "nome": "Seu Zé",
+              "sozinho": 36,
+              "rachando": 22
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "ate": "f1:todo-0.25",
+          "texto": "QUANTO CADA UM PAGA",
+          "tam": 116,
+          "y": 410
+        },
+        {
+          "em": "f1:todo-0.05",
+          "texto": "TODOS ECONOMIZAM!",
+          "cor": "amarelo",
+          "tam": 116,
+          "y": 410
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:todo",
+          "som": "sino"
+        }
+      ],
+      "cauda": 0.4,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A Bia paga quatro. A Dona Cida, dez. E o Zé, vinte e dois. Todo mundo gasta menos do que sozinho."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "verde"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1.0
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.03,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "pista",
+          "y": 690,
+          "raias": [
+            {
+              "quem": "bia",
+              "partes": [
+                4
+              ]
+            },
+            {
+              "quem": "cida",
+              "partes": [
+                4,
+                6
+              ]
+            },
+            {
+              "quem": "ze",
+              "partes": [
+                4,
+                6,
+                12
+              ]
+            }
+          ],
+          "marcos": [
+            0.1,
+            "f1:pista-0.35",
+            "f1:shapley"
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "ate": "f1:valor-0.15",
+          "texto": "ISSO TEM NOME",
+          "tam": 112,
+          "y": 430
+        },
+        {
+          "em": "f1:valor-0.05",
+          "texto": [
+            "VALOR DE",
+            "SHAPLEY"
+          ],
+          "cor": "amarelo",
+          "tam": 124,
+          "y": 430,
+          "ate": "f1:pista-0.4"
+        },
+        {
+          "em": "f1:pista-0.2",
+          "texto": [
+            "ATÉ PISTA DE",
+            "AEROPORTO!"
+          ],
+          "tam": 112,
+          "y": 430
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:pista-0.3",
+          "som": "whoosh"
+        }
+      ],
+      "cauda": 0.7,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na teoria dos jogos, é o valor de Shapley. Já foi usado até pra estudar a conta de pista de aeroporto."
+        }
+      ]
+    },
+    {
+      "fundo": "carro",
+      "opcoes": {
+        "entardecer": true
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 330,
+          "y": 980,
+          "z": 1.5
+        },
+        {
+          "em": "f1.fim-0.1",
+          "x": 330,
+          "y": 975,
+          "z": 1.56,
+          "curva": "linear"
+        },
+        {
+          "em": "f2-0.2",
+          "x": 440,
+          "y": 965,
+          "z": 1.25
+        },
+        {
+          "em": "f2.fim+0.3",
+          "x": 440,
+          "y": 965,
+          "z": 1.3,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "ze",
+          "x": 190,
+          "y": 1478,
+          "escala": 0.9,
+          "pose": "duvida",
+          "humor": "surpreso",
+          "olha": 0.4,
+          "acoes": [
+            {
+              "em": "f1:eu-0.05",
+              "pose": "apontar",
+              "humor": "irritado",
+              "olha": -0.5,
+              "pulo": 24
+            },
+            {
+              "em": "f2",
+              "pose": "parado",
+              "humor": "duvida",
+              "olha": 0.7
+            },
+            {
+              "em": "f2:bairros",
+              "humor": "surpreso",
+              "olha": 0.3
+            },
+            {
+              "em": "f2.fim",
+              "pose": "barriga",
+              "humor": "cansado",
+              "olha": 0.1
+            }
+          ]
+        },
+        {
+          "quem": "cida",
+          "x": 468,
+          "y": 1470,
+          "escala": 0.9,
+          "pose": "parado",
+          "humor": "neutro",
+          "olha": -0.6,
+          "acoes": [
+            {
+              "em": "f1:eu",
+              "humor": "surpreso"
+            },
+            {
+              "em": "f2-0.2",
+              "humor": "esperto",
+              "olha": -0.7
+            },
+            {
+              "em": "f2:bairros-0.1",
+              "pose": "cintura",
+              "humor": "esperto"
+            }
+          ]
+        },
+        {
+          "quem": "bia",
+          "x": 746,
+          "y": 1478,
+          "escala": 0.9,
+          "pose": "parado",
+          "humor": "feliz",
+          "olha": -0.6,
+          "acoes": [
+            {
+              "em": "f2:bairros",
+              "humor": "rindo"
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:eu-0.05",
+          "ate": "f2-0.2",
+          "texto": "VOU A PÉ!",
+          "cor": "amarelo",
+          "tam": 150,
+          "y": 420
+        },
+        {
+          "em": "f2:três-0.05",
+          "texto": "3 BAIRROS",
+          "tam": 150,
+          "y": 420
+        }
+      ],
+      "cauda": 0.5,
+      "falas": [
+        {
+          "quem": "ze",
+          "texto": "Vinte e dois? Eu vou a pé!"
+        },
+        {
+          "quem": "cida",
+          "texto": "São três bairros, Zé.",
+          "pausa": 0.4
+        }
+      ]
+    },
+    {
+      "fundo": "carro",
+      "opcoes": {
+        "entardecer": true,
+        "velocidade": 420
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 540,
+          "y": 960,
+          "z": 1.12
+        },
+        {
+          "em": "f1.fim+0.8",
+          "x": 540,
+          "y": 960,
+          "z": 0.98,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "ze",
+          "x": 190,
+          "y": 1478,
+          "escala": 0.9,
+          "pose": "barriga",
+          "humor": "cansado",
+          "olha": 0.1,
+          "acoes": [
+            {
+              "em": "f1:racha",
+              "pose": "apontar",
+              "humor": "feliz",
+              "olha": 0.5
+            }
+          ]
+        },
+        {
+          "quem": "cida",
+          "x": 468,
+          "y": 1470,
+          "escala": 0.9,
+          "pose": "parado",
+          "humor": "rindo",
+          "olha": -0.4,
+          "acoes": [
+            {
+              "em": "f1:racha",
+              "pose": "bracos",
+              "humor": "feliz",
+              "olha": 0.2
+            }
+          ]
+        },
+        {
+          "quem": "bia",
+          "x": 746,
+          "y": 1478,
+          "escala": 0.9,
+          "pose": "cintura",
+          "humor": "feliz",
+          "olha": -0.4,
+          "acoes": [
+            {
+              "em": "f1:racha",
+              "olha": 0.2,
+              "pulo": 24
+            },
+            {
+              "em": "f1:carro",
+              "humor": "rindo",
+              "pulo": 24
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:racha-0.05",
+          "texto": [
+            "4 + 10 + 22",
+            "= R$ 36"
+          ],
+          "cor": "amarelo",
+          "tam": 116,
+          "y": 440
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Manda pra quem racha o carro com você."
+        }
+      ]
+    }
+  ],
+  "legenda": {
+    "gancho": "Três pessoas, um carro só, R$ 36. Dividir em partes iguais é justo com quem desce primeiro?",
+    "corpo": "Nem sempre. No vídeo, a Bia pagaria R$ 12 indo sozinha e R$ 12 dividindo por igual: ela não economiza nada. A saída é dividir por trecho. Em cada pedaço do caminho, só paga quem ainda está no carro.\n\nOs números são um exemplo: três casas no mesmo caminho e R$ 12 por trecho. A Bia paga R$ 4, a Dona Cida paga R$ 10 e o Seu Zé paga R$ 22. A soma continua em R$ 36, e cada um gasta menos do que gastaria sozinho.\n\nEssa divisão coincide com o valor de Shapley, da teoria dos jogos. Em 1977, Littlechild e Thompson aplicaram a mesma ideia a um estudo das tarifas de pista do aeroporto de Birmingham: o avião grande precisa de uma pista que o pequeno não usa inteira.",
+    "hashtags_tema": [
+      "#ValorDeShapley",
+      "#TeoriaDosJogos",
+      "#RacharConta"
+    ]
+  },
+  "youtube": {
+    "titulo": "Você racha o carro do jeito ERRADO #shorts",
+    "descricao": "Três pessoas, um carro só, R$ 36. Dividir em partes iguais é justo com quem desce primeiro?\n\nNem sempre. No vídeo, a Bia pagaria R$ 12 indo sozinha e R$ 12 dividindo por igual: ela não economiza nada. A saída é dividir por trecho. Em cada pedaço do caminho, só paga quem ainda está no carro.\n\nOs números são um exemplo: três casas no mesmo caminho e R$ 12 por trecho. A Bia paga R$ 4, a Dona Cida paga R$ 10 e o Seu Zé paga R$ 22. A soma continua em R$ 36, e cada um gasta menos do que gastaria sozinho.\n\nEssa divisão coincide com o valor de Shapley, da teoria dos jogos. Em 1977, Littlechild e Thompson aplicaram a mesma ideia a um estudo das tarifas de pista do aeroporto de Birmingham: o avião grande precisa de uma pista que o pequeno não usa inteira.\n\n🎙️ Personagens desenhados e vozes geradas por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #TeoriaDosJogos #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "valor de Shapley",
+      "teoria dos jogos",
+      "rachar conta",
+      "dividir corrida",
+      "divisão justa",
+      "UNIRIO"
+    ]
+  }
+}

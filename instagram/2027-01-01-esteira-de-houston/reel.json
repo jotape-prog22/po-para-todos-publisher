@@ -1,0 +1,483 @@
+{
+ "tipo": "livre",
+ "titulo": "O aeroporto que fez todo mundo andar mais",
+ "trilha": "faiscas-espertas",
+ "capa_em": 0.9,
+ "planos": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Contam que, pra acabar com a reclamação, um aeroporto fez todo mundo andar mais."
+    },
+    {
+     "quem": "narrador",
+     "texto": "E que funcionou!"
+    }
+   ],
+   "ev": {
+    "aero": {
+     "em": "f1:aeroporto-0.1"
+    },
+    "mais": {
+     "em": "f1:mais"
+    },
+    "func": {
+     "em": "f2:funcionou"
+    }
+   },
+   "sons": [
+    {
+     "som": "whoosh",
+     "em": "f1:aeroporto-0.1"
+    },
+    {
+     "som": "pop",
+     "em": "f1:mais"
+    },
+    {
+     "som": "impacto",
+     "em": "f2:funcionou+0.13"
+    },
+    {
+     "som": "impacto",
+     "em": "f2:funcionou+0.39"
+    }
+   ]
+  },
+  {
+   "corte": "seco",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Em Houston, a mala demorava."
+    },
+    {
+     "quem": "narrador",
+     "texto": "E a reclamação fazia fila.",
+     "pausa": 0.4
+    }
+   ],
+   "ev": {
+    "mala": {
+     "em": "f1:mala"
+    },
+    "demorava": {
+     "em": "f1:demorava"
+    },
+    "recl": {
+     "em": "f2-0.04"
+    },
+    "fila": {
+     "em": "f2:fila"
+    }
+   },
+   "sons": [
+    {
+     "som": "digitar",
+     "em": 0.05
+    },
+    {
+     "som": "digitar",
+     "em": 0.2
+    },
+    {
+     "som": "digitar",
+     "em": 0.35
+    },
+    {
+     "som": "whoosh",
+     "em": "f1:mala"
+    },
+    {
+     "som": "tick",
+     "em": "f2"
+    },
+    {
+     "som": "tick",
+     "em": "f2+0.14"
+    },
+    {
+     "som": "tick",
+     "em": "f2+0.28"
+    },
+    {
+     "som": "tick",
+     "em": "f2+0.42"
+    },
+    {
+     "som": "whoosh",
+     "em": "f2:fila"
+    }
+   ]
+  },
+  {
+   "corte": "seco",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Contrataram mais gente."
+    },
+    {
+     "quem": "narrador",
+     "texto": "A espera caiu pra oito minutos."
+    },
+    {
+     "quem": "narrador",
+     "texto": "A reclamação continuou.",
+     "pausa": 0.45
+    }
+   ],
+   "ev": {
+    "mais": {
+     "em": "f1:mais"
+    },
+    "gente": {
+     "em": "f1:gente"
+    },
+    "caiu": {
+     "em": "f2:caiu"
+    },
+    "oito": {
+     "em": "f2:oito"
+    },
+    "padrao": {
+     "em": "f2:minutos+0.2"
+    },
+    "recl": {
+     "em": "f3-0.04"
+    },
+    "cont": {
+     "em": "f3:continuou"
+    }
+   },
+   "sons": [
+    {
+     "som": "pop",
+     "em": "f1:mais"
+    },
+    {
+     "som": "pop",
+     "em": "f1:gente"
+    },
+    {
+     "som": "impacto",
+     "em": "f2:oito"
+    },
+    {
+     "som": "sino",
+     "em": "f2:minutos+0.25"
+    },
+    {
+     "som": "whoosh",
+     "em": "f3"
+    },
+    {
+     "som": "impacto",
+     "em": "f3:continuou"
+    }
+   ]
+  },
+  {
+   "corte": "seco",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Aí mediram: um minuto andando, sete parado."
+    }
+   ],
+   "cauda": 0.75,
+   "ev": {
+    "mediram": {
+     "em": "f1:mediram"
+    },
+    "um": {
+     "em": "f1:um"
+    },
+    "sete": {
+     "em": "f1:sete"
+    },
+    "parado": {
+     "em": "f1:parado"
+    }
+   },
+   "sons": [
+    {
+     "som": "whoosh",
+     "em": "f1:mediram"
+    },
+    {
+     "som": "tick",
+     "em": "f1:um"
+    },
+    {
+     "som": "tick",
+     "em": "f1:sete"
+    },
+    {
+     "som": "tick",
+     "em": "f1:sete+0.2"
+    },
+    {
+     "som": "tick",
+     "em": "f1:sete+0.4"
+    },
+    {
+     "som": "tick",
+     "em": "f1:sete+0.6"
+    },
+    {
+     "som": "tick",
+     "em": "f1:sete+0.8"
+    }
+   ]
+  },
+  {
+   "corte": "seco",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Então afastaram o desembarque."
+    },
+    {
+     "quem": "narrador",
+     "texto": "A caminhada ficou seis vezes maior."
+    },
+    {
+     "quem": "narrador",
+     "texto": "E a reclamação quase sumiu.",
+     "pausa": 0.35
+    }
+   ],
+   "cauda": 0.5,
+   "ev": {
+    "afastaram": {
+     "em": "f1:afastaram+0.1"
+    },
+    "seis": {
+     "em": "f2:seis"
+    },
+    "maior": {
+     "em": "f2:maior"
+    },
+    "recl": {
+     "em": "f3-0.04"
+    },
+    "quase": {
+     "em": "f3:quase"
+    },
+    "sumiu": {
+     "em": "f3:sumiu"
+    }
+   },
+   "sons": [
+    {
+     "som": "impacto",
+     "em": "f1:afastaram+0.1"
+    },
+    {
+     "som": "tick",
+     "em": "f2:seis"
+    },
+    {
+     "som": "tick",
+     "em": "f2:vezes"
+    },
+    {
+     "som": "pop",
+     "em": "f2:maior"
+    },
+    {
+     "som": "impacto",
+     "em": "f3"
+    },
+    {
+     "som": "whoosh",
+     "em": "f3:quase"
+    },
+    {
+     "som": "tick",
+     "em": "f3:sumiu+0.25"
+    }
+   ]
+  },
+  {
+   "corte": "seco",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "A teoria das filas mede a espera no relógio."
+    },
+    {
+     "quem": "narrador",
+     "texto": "A psicologia das filas, a que a gente sente."
+    }
+   ],
+   "ev": {
+    "psi": {
+     "em": "f2"
+    },
+    "sente": {
+     "em": "f2:sente"
+    }
+   },
+   "sons": [
+    {
+     "som": "tick",
+     "em": 0.5
+    },
+    {
+     "som": "tick",
+     "em": 1.1
+    },
+    {
+     "som": "tick",
+     "em": 1.7
+    },
+    {
+     "som": "tick",
+     "em": 2.3
+    },
+    {
+     "som": "whoosh",
+     "em": "f2"
+    }
+   ]
+  },
+  {
+   "corte": "seco",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Tempo ocupado parece mais curto que tempo vazio."
+    }
+   ],
+   "cauda": 0.4,
+   "ev": {
+    "ocupado": {
+     "em": "f1:ocupado"
+    },
+    "curto": {
+     "em": "f1:curto"
+    },
+    "tempo2": {
+     "em": "f1:parece"
+    },
+    "vazio": {
+     "em": "f1:vazio"
+    }
+   },
+   "sons": [
+    {
+     "som": "pop",
+     "em": "f1:ocupado"
+    },
+    {
+     "som": "whoosh",
+     "em": "f1:curto"
+    },
+    {
+     "som": "sino",
+     "em": "f1:vazio"
+    }
+   ]
+  },
+  {
+   "corte": "seco",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "O relógio não mudou."
+    },
+    {
+     "quem": "narrador",
+     "texto": "Mudou o que eles resolveram otimizar."
+    }
+   ],
+   "ev": {
+    "nao": {
+     "em": "f1:não"
+    },
+    "mudou2": {
+     "em": "f2:mudou+0.1"
+    },
+    "otimizar": {
+     "em": "f2:otimizar"
+    }
+   },
+   "sons": [
+    {
+     "som": "tick",
+     "em": "f1:não"
+    },
+    {
+     "som": "whoosh",
+     "em": "f2"
+    },
+    {
+     "som": "impacto",
+     "em": "f2:otimizar"
+    }
+   ]
+  },
+  {
+   "corte": "seco",
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Manda pra quem criou raiz na esteira."
+    }
+   ],
+   "cauda": 1.3,
+   "ev": {
+    "quem": {
+     "em": "f1:quem"
+    },
+    "criou": {
+     "em": "f1:criou"
+    },
+    "raiz": {
+     "em": "f1:raiz-0.1"
+    }
+   },
+   "sons": [
+    {
+     "som": "whoosh",
+     "em": 0.05
+    },
+    {
+     "som": "impacto",
+     "em": "f1:criou"
+    },
+    {
+     "som": "caneta",
+     "em": "f1:raiz"
+    }
+   ]
+  }
+ ],
+ "legenda": {
+  "gancho": "Contam que um aeroporto fez todo mundo andar mais. E que a reclamação quase sumiu.",
+  "corpo": "A história é assim: a mala demorava, e um aeroporto de Houston fez o óbvio: contratou mais gente. A espera caiu para 8 minutos, dentro do padrão do setor. A reclamação continuou.\n\nAí mediram: 1 minuto andando até a esteira e 7 parado na frente dela. Em vez de apressar a mala de novo, afastaram o desembarque. A caminhada ficou seis vezes maior, e a reclamação quase sumiu.\n\nO total não mudou: 6 andando e 2 parado ainda são 8 (conta nossa, supondo a mala no mesmo ritmo). Mudou o que eles otimizaram.\n\nA teoria das filas, da Pesquisa Operacional, calcula a espera no relógio. A psicologia das filas estuda a espera que a gente sente: tempo ocupado parece mais curto que tempo vazio, como escreveu David Maister em 1985.\n\n📰 O caso é contado por Alex Stone no The New York Times (2012), sem ano nem nome do aeroporto. Não achamos registro do próprio aeroporto.",
+  "hashtags_tema": [
+   "#TeoriaDasFilas",
+   "#PsicologiaDasFilas",
+   "#Aeroporto",
+   "#Filas"
+  ]
+ },
+ "youtube": {
+  "titulo": "Contam que este aeroporto fez todo mundo ANDAR MAIS #shorts",
+  "descricao": "Contam que um aeroporto fez todo mundo andar mais. E que a reclamação quase sumiu.\n\nA história é assim: a mala demorava, e um aeroporto de Houston fez o óbvio: contratou mais gente. A espera caiu para 8 minutos, dentro do padrão do setor. A reclamação continuou.\n\nAí mediram: 1 minuto andando até a esteira e 7 parado na frente dela. Em vez de apressar a mala de novo, afastaram o desembarque. A caminhada ficou seis vezes maior, e a reclamação quase sumiu.\n\nO total não mudou: 6 andando e 2 parado ainda são 8 (conta nossa, supondo a mala no mesmo ritmo). Mudou o que eles otimizaram.\n\nA teoria das filas, da Pesquisa Operacional, calcula a espera no relógio. A psicologia das filas estuda a espera que a gente sente: tempo ocupado parece mais curto que tempo vazio, como escreveu David Maister em 1985.\n\n📰 O caso é contado por Alex Stone no The New York Times (2012), sem ano nem nome do aeroporto. Não achamos registro do próprio aeroporto.\n\n🎙️ Voz gerada por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #TeoriaDasFilas #shorts",
+  "tags": [
+   "pesquisa operacional",
+   "teoria das filas",
+   "psicologia das filas",
+   "aeroporto",
+   "esteira de bagagem",
+   "Houston",
+   "otimização",
+   "UNIRIO"
+  ]
+ }
+}

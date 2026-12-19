@@ -1,0 +1,15 @@
+O Léo fez a salada na metade do tempo. Por que o almoço não saiu mais cedo?
+
+Porque o almoço só sai quando a parte mais demorada termina, e essa parte é o feijão. Correr com a salada só aumenta a espera dela.
+
+Os números do vídeo são um exemplo: feijão com tempero leva 60 minutos, arroz leva 25 e a salada caiu de 20 para 10. O almoço continua em 60. Com a panela de pressão, o feijão vai a 35 minutos, e o almoço vai junto.
+
+Essa sequência mais demorada se chama caminho crítico. Serve para obra, mudança e TCC: antes de acelerar qualquer tarefa, descubra qual delas segura a data final.
+
+📲 Manda pra quem precisa ver isso · mais Pesquisa Operacional no canal, link na bio.
+
+🎙️ Personagens desenhados e vozes geradas por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #CaminhoCritico #GestaoDeProjetos #Planejamento #Otimização #UNIRIO
