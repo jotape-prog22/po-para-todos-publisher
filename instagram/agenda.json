@@ -1332,11 +1332,16 @@
       "formato": "post",
       "quando": "2026-12-25T11:45:00-03:00",
       "aprovado": true,
-      "estado": "agendado",
-      "feitos": [],
-      "tentativas": 0,
+      "estado": "publicado",
+      "feitos": [
+        "post"
+      ],
+      "tentativas": 1,
       "ajuste": null,
-      "resultado": null,
+      "resultado": {
+        "url": "https://www.instagram.com/p/DhYBjWsFWoA/",
+        "media_id": "18426495265080071"
+      },
       "erro": null
     }
   ]
