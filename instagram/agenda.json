@@ -1325,6 +1325,19 @@
       "ajuste": null,
       "resultado": null,
       "erro": null
+    },
+    {
+      "id": "2026-12-25-feliz-natal:post",
+      "pasta": "instagram/2026-12-25-feliz-natal",
+      "formato": "post",
+      "quando": "2026-12-25T11:45:00-03:00",
+      "aprovado": true,
+      "estado": "agendado",
+      "feitos": [],
+      "tentativas": 0,
+      "ajuste": null,
+      "resultado": null,
+      "erro": null
     }
   ]
 }

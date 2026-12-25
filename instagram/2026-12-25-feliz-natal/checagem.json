@@ -1,0 +1,5 @@
+{
+  "afirmacoes": [
+    { "onde": "card 1", "texto": "O pisca-pisca liga todos os enfeites com o mínimo de fio", "tipo": "conta", "resultado": "confirmada", "como": "As 17 ligações entre os 18 enfeites foram calculadas pelo algoritmo de Prim, com a distância em linha reta no desenho." }
+  ]
+}
