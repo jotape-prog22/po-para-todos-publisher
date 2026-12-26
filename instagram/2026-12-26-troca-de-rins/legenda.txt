@@ -1,0 +1,15 @@
+Você quer doar um rim a alguém, mas os dois são incompatíveis. Um artigo de 2004 mostrou como organizar trocas.
+
+A ideia é a troca em ciclo: cada paciente recebe o rim do doador de outro par. Quanto mais pares no cadastro, mais ciclos possíveis, e encontrar os melhores vira um problema de grafos. O método dos autores parte do algoritmo de ciclos de troca, que Shapley e Scarf atribuem a David Gale e que foi pensado para um mercado de casas sem dinheiro.
+
+Quando a prática só permitiu trocas entre dois pares, o modelo mudou. Em 2005, os autores relataram simulações com o algoritmo de Edmonds, que acha o maior número possível de duplas em um grafo.
+
+No Brasil, o Hospital das Clínicas da USP e a Santa Casa de Juiz de Fora realizaram o primeiro transplante renal pareado do país, segundo notícia de junho de 2026. O projeto reúne cerca de 200 pares, e o médico responsável diz que a lei ainda dificulta a expansão.
+
+✍️ Autores: Alvin E. Roth, Tayfun Sönmez, M. Utku Ünver
+
+💾 Salve este post para ler depois · mais conteúdo no link da bio.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #TeoriaDosGrafos #DoacaoDeOrgaos #TransplanteRenal #DesenhoDeMercados #Otimização #UNIRIO

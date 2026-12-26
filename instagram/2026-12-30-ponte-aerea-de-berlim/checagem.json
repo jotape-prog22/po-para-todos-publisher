@@ -1,0 +1,129 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "plano 1",
+      "texto": "Até carvão chegava de avião. Pra dois milhões de pessoas.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Museu dos Aliados (Berlim): a ponte abastecia a cidade e seus 'approximately two million inhabitants', e o carvão era grande parte da carga. Nas memórias do general Tunner há primeira carga de carvão e voos só de carvão. American Heritage (texto do próprio Tunner) fala em 2,5 milhões; a fala usa o número menor.",
+      "fonte": "https://www.alliiertenmuseum.de/en/?p=2631"
+    },
+    {
+      "onde": "plano 2",
+      "texto": "Berlim, 1948. Os soviéticos fecham estradas e trilhos. (tela: só sobra o céu)",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Museu dos Aliados: entre 19 e 29 de junho de 1948 os soviéticos bloquearam 'all routes by land, rail, and water' entre Berlim Ocidental e as zonas ocidentais; 'only the air corridors' ficaram livres. A fala não cita os canais; a legenda cita.",
+      "fonte": "https://www.alliiertenmuseum.de/en/?p=2631"
+    },
+    {
+      "onde": "plano 3",
+      "texto": "Mas avião demais vira fila. Na chuva, empilharam no ar. (tela: 13 de agosto de 1948)",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Tunner, Over the Hump, p. 152-154: em 13 de agosto, com temporal sobre Tempelhof e acidentes na pista, os aviões seguiam chegando a cada 3 minutos e foram empilhados de 3 mil a 12 mil pés. A causa foi a soma de chuva, pista travada e fluxo que não parava; por isso a fala junta 'avião demais' e 'na chuva'.",
+      "fonte": "https://archive.org/stream/OverTheHump/OverTheHump_djvu.txt"
+    },
+    {
+      "onde": "plano 4",
+      "texto": "O general Tunner decretou: errou o pouso? Volta pra base. (tela: comandante da ponte aérea)",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Over the Hump, p. 172: se o piloto perdesse o pouso 'for any reason whatsoever', seguiria em frente e voltaria à base de origem. Confirmado na Air & Space Forces Magazine ('a new rule forbidding second tries'). Comandava a força americana desde julho e a força combinada desde 15 de outubro de 1948.",
+      "fonte": "https://archive.org/stream/OverTheHump/OverTheHump_djvu.txt"
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Um avião a cada três minutos.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Over the Hump, p. 174: 'From the very beginning we operated on a three-minute interval', 480 pousos por dia em Tempelhof. O desenho oficial de 6 de setembro de 1948, usado no vídeo, traz a mesma cota de 3 minutos. Vale por aeroporto e era a meta da operação, não a média de todos os dias.",
+      "fonte": "https://archive.org/stream/OverTheHump/OverTheHump_djvu.txt"
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Tela: 1.398 voos em 24 horas, Páscoa de 1949.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Over the Hump, p. 221-222 (12.941 toneladas, 1.398 voos, do meio-dia de sábado ao meio-dia do domingo de Páscoa) e Museu dos Aliados (1.398). DIVERGÊNCIA: o National Air and Space Museum e a Wikipédia dão 1.383 voos, com a mesma tonelagem. Usei o número do comandante e do museu de Berlim.",
+      "fonte": "https://archive.org/stream/OverTheHump/OverTheHump_djvu.txt"
+    },
+    {
+      "onde": "plano 5",
+      "texto": "No recorde, quase um por minuto.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "24 h têm 1.440 minutos: 1.398 / 1.440 = 0,97 voo por minuto, ou um a cada 61,8 s. Com 1.383 voos daria um a cada 62,5 s. O Museu dos Aliados publica 62 segundos. É a soma dos aeroportos de Berlim."
+    },
+    {
+      "onde": "plano 5",
+      "texto": "O mural tem 1.398 aviões desenhados.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "O laço que desenha o mural conta exatamente 1.398 ícones: 33 linhas cheias de 42 (1.386) mais 12 na última. O contador da tela acompanha os ícones revelados."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "O dilema: trazer comida ou construir outra pista?",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Wood e Geisler, 1951, p. 197-201: construir pista gasta tonelagem que chegaria à cidade, e a decisão é se parte da carga será 'construction materials'. O dilema também foi real: Over the Hump, p. 211-212, conta que trazer cimento de avião tomaria o lugar de 'too many tons of vital supplies' e que as máquinas pesadas foram cortadas, levadas por ar e soldadas em Berlim.",
+      "fonte": "https://cowles.yale.edu/sites/default/files/2022-09/m13-all.pdf"
+    },
+    {
+      "onde": "plano 7",
+      "texto": "A equipe de Dantzig e Wood pôs isso em equações. (tela: Força Aérea)",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "O volume traz Wood, Dantzig e Murray Geisler no Departamento da Força Aérea dos EUA. O capítulo com o modelo da ponte e a escolha da pista é assinado por Wood e Geisler; Dantzig assina o modelo matemático geral (cap. II), que esse capítulo diz usar. Por isso a fala diz 'a equipe', e não que Dantzig escreveu o exemplo da pista.",
+      "fonte": "https://cowles.yale.edu/sites/default/files/2022-09/m13-all.pdf"
+    },
+    {
+      "onde": "plano 7",
+      "texto": "Tela: o que chega a Berlim = 95 × voos − 2 × pistas (mil t por 10 mil voos; mil t de obra).",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Wood e Geisler, 1951, p. 197, equação (1): a tonelagem entregue é 95 vezes o nível de voo (10 mil voos por trimestre) menos 2 vezes as pistas em construção, em milhares de toneladas. Os autores chamam o modelo de simplificado e a tabela de 'hypothetical'.",
+      "fonte": "https://cowles.yale.edu/sites/default/files/2022-09/m13-all.pdf"
+    },
+    {
+      "onde": "plano 7",
+      "texto": "Programação linear: o melhor plano dentro dos limites. (tela: aviões, tripulações, dinheiro)",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Cap. I e XII do mesmo livro: escolher as atividades que maximizam um objetivo linear sujeito a itens limitados; no exemplo os itens são suprimentos, pistas, tripulações, aviões e dinheiro. O gráfico da tela é esquema ilustrativo, sem números.",
+      "fonte": "https://cowles.yale.edu/sites/default/files/2022-09/m13-all.pdf"
+    },
+    {
+      "onde": "plano 8",
+      "texto": "Ela não comandou a ponte.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Vahrenkamp (2023): o modelo 'served neither to prepare nor to manage the airlift'. Judy Klein (Duke, 2015): as máquinas de cartão perfurado não resolviam a matriz completa. Os próprios Wood e Geisler (p. 202) dizem que os equipamentos da época não bastavam. DIVERGÊNCIA: num depoimento à INFORMS que só li em trecho de busca, Dantzig lembra ter resolvido o problema da ponte; isso não diz que o resultado guiou os voos.",
+      "fonte": "https://www.inlibra.com/document/download/pdf/uuid/45c968f1-95fd-3cd2-82fd-86086b14a32b"
+    },
+    {
+      "onde": "plano 8",
+      "texto": "Mas a ponte virou um dos primeiros exemplos dela. (ficha: Econometrica, 1949, Wood e Dantzig, Programming of Interdependent Activities)",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "A existência, o título, os autores e o ano estão na nota de rodapé da reimpressão (Cowles 13, p. 15). Que o artigo de 1949 usa uma ponte aérea como exemplo li em duas fontes secundárias: Bjerkholt (em Basu, Economic Models, p. 7) e um texto da UNLP. Klein chama a ponte de 'first major mathematical simulation' do projeto SCOOP. Não li o artigo original de 1949 (JSTOR, fechado).",
+      "fonte": "https://www.convexoptimization.com/TOOLS/basu.pdf"
+    },
+    {
+      "onde": "plano 9",
+      "texto": "Trazer menos hoje pode entregar mais amanhã. (tela: −2 mil t; até +95 mil t a cada 3 meses; modelo de 1951)",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Wood e Geisler, p. 197 e 201: uma pista gasta 2 mil toneladas e, pronta no trimestre seguinte, suporta 10 mil voos, isto é, 95 mil toneladas por trimestre; abrir mão de carga agora 'we may get increased deliveries in the next time period', desde que não faltem aviões, tripulações ou dinheiro. Daí o 'pode' e o 'até'. O livro não diz o tipo de tonelada; como o resto da ponte, deve ser a americana (907 kg).",
+      "fonte": "https://cowles.yale.edu/sites/default/files/2022-09/m13-all.pdf"
+    },
+    {
+      "onde": "plano 9",
+      "texto": "As barras estão em escala: uma pista 95, duas pistas 190, obra 2.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "No desenho, 3,6 px por mil toneladas: barra de 342 px, duas somam 684 px, fatia de 7,2 px. 342/95 = 684/190 = 7,2/2 = 3,6."
+    }
+  ]
+}

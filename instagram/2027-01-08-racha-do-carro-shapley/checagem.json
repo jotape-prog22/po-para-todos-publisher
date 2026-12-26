@@ -1,0 +1,78 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "planos 1 e 2",
+      "texto": "R$ 36 por três dá R$ 12; a Bia, sozinha, já pagaria R$ 12.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo, ditos como exemplo na legenda: três trechos de R$ 12 no mesmo caminho, custos sozinhos de 12, 24 e 36. 36 ÷ 3 = 12, igual ao custo da Bia sozinha; economia dela = 0."
+    },
+    {
+      "onde": "planos 3, 4 e 5",
+      "texto": "Cada trecho custa 12. No primeiro, 4 pra cada; no segundo, 6 pra cada; o último, 12, é só do Seu Zé. Somando: Bia 4, Dona Cida 10, Seu Zé 22.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Trecho 1: 12 ÷ 3 = 4 para cada; trecho 2: 12 ÷ 2 = 6 para Cida e Zé; trecho 3: 12 só do Zé. Somas 4, 4+6 = 10 e 4+6+12 = 22; total 36, o preço da corrida."
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Todo mundo gasta menos do que sozinho.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "4 < 12, 10 < 24 e 22 < 36. Economias mostradas na tela: 8, 14 e 14."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "A tabela: nas 6 ordens de entrar, a Bia acrescenta 12, 12, 0, 0, 0, 0; a Dona Cida 12, 0, 24, 24, 0, 0; o Seu Zé 12, 24, 12, 12, 36, 36. Médias: 4, 10 e 22.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Refeita fora do desenho, num script com frações: custo do grupo = 12 × a parada mais distante; em cada ordem, cada um acrescenta só o pedaço que o carro ainda não faria. Somas 24, 60 e 132, divididas por 6: 4, 10 e 22, iguais à divisão por trecho. Cada linha da tabela soma 36."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Valor de Shapley: cada um paga, em média, o custo que acrescenta.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li a definição na página 2 de 'Fair Ride Allocation on a Line': o que a pessoa paga é a média, em todas as ordens, do custo do grupo com ela menos o custo sem ela. A fala resume e não diz 'em média'; ao pé da letra, numa ordem só (Bia, Cida, Zé), cada um acrescentaria 12, que é a divisão por igual. Por isso a tela completa a frase: 'em cada ordem possível de entrar' e 'na média, paga'.",
+      "fonte": "https://arxiv.org/pdf/2007.08045"
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Na teoria dos jogos, dividir cada trecho em partes iguais entre quem o usa é o valor de Shapley.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li 'Fair Ride Allocation on a Line', que trata justamente de dividir um táxi: diz que Littlechild e Owen (1973) mostraram que a regra que divide cada trecho em partes iguais, separadamente, coincide com o valor de Shapley.",
+      "fonte": "https://arxiv.org/pdf/2007.08045"
+    },
+    {
+      "onde": "plano 7",
+      "texto": "Sozinho, o Seu Zé pagaria R$ 36; por trecho paga R$ 22 e economiza R$ 14.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Ele vai até o fim dos três trechos: 3 × 12 = 36. Por trecho: 4 + 6 + 12 = 22. 36 − 22 = 14."
+    },
+    {
+      "onde": "plano 8",
+      "texto": "4 + 10 + 22 = R$ 36.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "4 + 10 = 14; 14 + 22 = 36, o preço da corrida no plano 1. A divisão por trecho cobra a corrida inteira, sem sobra nem falta."
+    },
+    {
+      "onde": "legenda",
+      "texto": "O avião grande precisa de uma pista que o pequeno não usa inteira.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Artigo sobre jogos de aeroporto (Saavedra-Nieves e Fiestras-Janeiro, 2025), seção 2: o custo da pista depende do maior avião para o qual ela é projetada, e cada trecho é dividido entre os movimentos que precisam dele.",
+      "fonte": "https://arxiv.org/pdf/2507.02894"
+    },
+    {
+      "onde": "legenda",
+      "texto": "Em 1977, Littlechild e Thompson aplicaram a mesma ideia a um estudo das tarifas de pista do aeroporto de Birmingham.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Resumo lido no EconPapers: custos da pista repartidos entre tipos de avião, regras baseadas no valor de Shapley e no nucléolo, modelo aplicado ao aeroporto de Birmingham em 1968-1969. Li só o resumo, não o artigo inteiro.",
+      "fonte": "https://econpapers.repec.org/RePEc:rje:bellje:v:8:y:1977:i:spring:p:186-204"
+    }
+  ]
+}

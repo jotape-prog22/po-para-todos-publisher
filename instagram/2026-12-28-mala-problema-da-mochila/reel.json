@@ -1,0 +1,1039 @@
+{
+  "tipo": "historia",
+  "titulo": "Não fecha!",
+  "trilha": "faiscas-espertas",
+  "planos": [
+    {
+      "fundo": "quarto",
+      "camera": [
+        {
+          "em": 0,
+          "x": 440,
+          "y": 980,
+          "z": 1.16
+        },
+        {
+          "em": "f1.fim",
+          "x": 450,
+          "y": 975,
+          "z": 1.12,
+          "curva": "linear"
+        },
+        {
+          "em": "f2+0.2",
+          "x": 570,
+          "y": 960,
+          "z": 1
+        },
+        {
+          "em": "f3",
+          "x": 570,
+          "y": 960,
+          "z": 1
+        },
+        {
+          "em": "f3+0.4",
+          "x": 555,
+          "y": 955,
+          "z": 1.05
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 350,
+          "y": 1432,
+          "pose": "segurar",
+          "humor": "irritado",
+          "olha": 0.2,
+          "acoes": [
+            {
+              "em": 0.05,
+              "pulo": 60
+            },
+            {
+              "em": "f1:fecha",
+              "pulo": 70,
+              "humor": "irritado"
+            },
+            {
+              "em": "f1:como",
+              "pulo": 50,
+              "humor": "surpreso",
+              "olha": 0.5
+            },
+            {
+              "em": "f1.fim-0.35",
+              "pulo": 60
+            },
+            {
+              "em": "f2",
+              "olha": 0.7,
+              "humor": "duvida"
+            },
+            {
+              "em": "f2.fim",
+              "humor": "surpreso"
+            },
+            {
+              "em": "f3",
+              "pose": "bracos",
+              "humor": "irritado",
+              "olha": 0.4,
+              "pulo": 50
+            }
+          ]
+        },
+        {
+          "quem": "leo",
+          "x": 1330,
+          "y": 1570,
+          "pose": "cintura",
+          "humor": "duvida",
+          "olha": -0.6,
+          "acoes": [
+            {
+              "em": "f1.fim-0.3",
+              "x": 930,
+              "dur": 0.45
+            },
+            {
+              "em": "f2",
+              "pose": "apontar",
+              "humor": "esperto"
+            },
+            {
+              "em": "f3",
+              "pose": "duvida",
+              "humor": "surpreso"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "malona",
+          "camada": "frente",
+          "x": 350,
+          "y": 1560,
+          "violao": true,
+          "pessoa": {
+            "quem": "bia",
+            "x": 350,
+            "y": 1432,
+            "pose": "segurar",
+            "humor": "irritado",
+            "olha": 0.2,
+            "acoes": [
+              {
+                "em": 0.05,
+                "pulo": 60
+              },
+              {
+                "em": "f1:fecha",
+                "pulo": 70,
+                "humor": "irritado"
+              },
+              {
+                "em": "f1:como",
+                "pulo": 50,
+                "humor": "surpreso",
+                "olha": 0.5
+              },
+              {
+                "em": "f1.fim-0.35",
+                "pulo": 60
+              },
+              {
+                "em": "f2",
+                "olha": 0.7,
+                "humor": "duvida"
+              },
+              {
+                "em": "f2.fim",
+                "humor": "surpreso"
+              },
+              {
+                "em": "f3",
+                "pose": "bracos",
+                "humor": "irritado",
+                "olha": 0.4,
+                "pulo": 50
+              }
+            ]
+          }
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "texto": "NÃO FECHA!",
+          "y": 385,
+          "cor": "amarelo",
+          "ate": "f2"
+        },
+        {
+          "em": "f3",
+          "texto": "NUNCA!",
+          "y": 380,
+          "tam": 160
+        }
+      ],
+      "sons": [
+        {
+          "em": 0.3,
+          "som": "impacto"
+        },
+        {
+          "em": "f3",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "bia",
+          "texto": "Não fecha! Como assim, não fecha?"
+        },
+        {
+          "quem": "leo",
+          "texto": "Tira o violão."
+        },
+        {
+          "quem": "bia",
+          "texto": "Nunca!"
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.02,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "mala-planta",
+          "marcos": [
+            0,
+            "f1:violão+0.4"
+          ],
+          "itens": {
+            "violao": [
+              {
+                "em": "f1:violão-0.1",
+                "faz": "entra"
+              }
+            ]
+          },
+          "destaque": {
+            "em": "f1:pela",
+            "item": "violao"
+          },
+          "metade": {
+            "em": "f1:metade-0.1"
+          },
+          "notas": {
+            "em": "f1:nota-0.1"
+          }
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "texto": "UMA NOTA PRA CADA",
+          "y": 385,
+          "tam": 100,
+          "ate": "f1:começou-0.15"
+        },
+        {
+          "em": "f1:começou+0.05",
+          "texto": "PRIMEIRO, A FAVORITA",
+          "y": 385,
+          "tam": 100,
+          "ate": "f1:come-0.1"
+        },
+        {
+          "em": "f1:come+0.1",
+          "texto": "MAIS DA METADE!",
+          "y": 385,
+          "tam": 104,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:nota",
+          "som": "tick"
+        },
+        {
+          "em": "f1:nota+0.2",
+          "som": "tick"
+        },
+        {
+          "em": "f1:nota+0.4",
+          "som": "tick"
+        },
+        {
+          "em": "f1:nota+0.6",
+          "som": "tick"
+        },
+        {
+          "em": "f1:violão+0.4",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "A Bia deu nota pra cada coisa e começou pela favorita. O violão, sozinho, come mais da metade da mala."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "corte": "seco",
+      "camera": [
+        {
+          "em": 0,
+          "z": 1.02
+        },
+        {
+          "em": "f1.fim",
+          "z": 1,
+          "curva": "linear"
+        }
+      ],
+      "cauda": 0.5,
+      "objetos": [
+        {
+          "tipo": "mala-planta",
+          "marcos": [
+            -2,
+            -2
+          ],
+          "estado": [
+            "violao"
+          ],
+          "itens": {
+            "tenis": [
+              {
+                "em": "f1:tênis-0.2",
+                "faz": "entra"
+              }
+            ],
+            "casaco": [
+              {
+                "em": "f1:coube-0.35",
+                "faz": "recusa"
+              }
+            ],
+            "toalha": [
+              {
+                "em": "f1:nada-0.25",
+                "faz": "recusa"
+              }
+            ]
+          },
+          "soma": {
+            "em": "f1:total"
+          }
+        }
+      ],
+      "letreiros": [
+        {
+          "em": -1,
+          "texto": "MAIS DA METADE!",
+          "y": 385,
+          "tam": 104,
+          "cor": "amarelo",
+          "ate": 0.1
+        },
+        {
+          "em": "f1:nada",
+          "texto": "SÓ SOBROU 1 ESPAÇO",
+          "y": 385,
+          "tam": 100,
+          "ate": "f1:total"
+        },
+        {
+          "em": "f1:total+0.2",
+          "texto": "TOTAL: 15 PONTOS",
+          "y": 385,
+          "tam": 110,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:tênis+0.3",
+          "som": "pop"
+        },
+        {
+          "em": "f1:coube",
+          "som": "tick"
+        },
+        {
+          "em": "f1:nada+0.1",
+          "som": "tick"
+        },
+        {
+          "em": "f1:total+0.2",
+          "som": "impacto"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Depois entrou o tênis, e não coube mais nada. Total: quinze pontos."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.03,
+          "curva": "linear"
+        }
+      ],
+      "cauda": 1.3,
+      "objetos": [
+        {
+          "tipo": "mala-planta",
+          "marcos": [
+            -2,
+            -2
+          ],
+          "estado": [
+            "violao",
+            "tenis"
+          ],
+          "itens": {
+            "violao": [
+              {
+                "em": "f1:sem-0.1",
+                "faz": "sai"
+              }
+            ],
+            "casaco": [
+              {
+                "em": "f1:casaco-0.2",
+                "faz": "entra"
+              }
+            ],
+            "toalha": [
+              {
+                "em": "f1:toalha-0.2",
+                "faz": "entra"
+              }
+            ]
+          },
+          "brilho": {
+            "em": "f1:dezessete"
+          },
+          "placar": {
+            "em": "f1:tudo+0.15",
+            "vence": 0.55
+          }
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "texto": "E SEM O VIOLÃO?",
+          "y": 385,
+          "tam": 104,
+          "ate": "f1:cabe-0.1"
+        },
+        {
+          "em": "f1:cabe+0.05",
+          "texto": "MALA CHEIA!",
+          "y": 385,
+          "tam": 130,
+          "cor": "amarelo",
+          "ate": "f1:dá-0.1"
+        },
+        {
+          "em": "f1:dezessete",
+          "texto": "17 GANHA DE 15!",
+          "y": 385,
+          "tam": 116,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:casaco+0.3",
+          "som": "pop"
+        },
+        {
+          "em": "f1:toalha+0.3",
+          "som": "pop"
+        },
+        {
+          "em": "f1:dezessete",
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Agora, sem o violão: casaco, tênis e toalha. Cabe tudo, e dá dezessete!"
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azul"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.04,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "mochila",
+          "marcos": [
+            0,
+            "f1:escolher-0.1",
+            "f1:conjunto-0.1",
+            "f1:vale-0.1",
+            "f1:passar-0.1"
+          ],
+          "escala": 0.84,
+          "baixo": true
+        },
+        {
+          "tipo": "caixa-texto",
+          "x": 540,
+          "y": 575,
+          "tam": 50,
+          "texto": "O conjunto que *vale mais*,",
+          "em": "f1:conjunto"
+        },
+        {
+          "tipo": "caixa-texto",
+          "x": 540,
+          "y": 678,
+          "tam": 50,
+          "texto": "sem passar do *espaço*",
+          "em": "f1:sem"
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "texto": "ISSO TEM NOME",
+          "y": 390,
+          "tam": 110,
+          "ate": "f1:problema-0.15"
+        },
+        {
+          "em": "f1:problema",
+          "texto": [
+            "PROBLEMA",
+            "DA MOCHILA"
+          ],
+          "y": 390,
+          "tam": 100,
+          "cor": "amarelo"
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:problema",
+          "som": "impacto"
+        },
+        {
+          "em": "f1:conjunto",
+          "som": "pop"
+        },
+        {
+          "em": "f1:sem",
+          "som": "pop"
+        },
+        {
+          "em": "f1:espaço",
+          "som": "tick"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na pesquisa operacional, é o problema da mochila: escolher o conjunto que vale mais, sem passar do espaço."
+        }
+      ],
+      "cauda": 0.6
+    },
+    {
+      "fundo": "quarto",
+      "opcoes": {
+        "bagunca": false
+      },
+      "cauda": 0.7,
+      "camera": [
+        {
+          "em": 0,
+          "x": 540,
+          "y": 1070,
+          "z": 1.06
+        },
+        {
+          "em": "f1",
+          "x": 540,
+          "y": 1070,
+          "z": 1
+        },
+        {
+          "em": "f2:não",
+          "x": 545,
+          "y": 1062,
+          "z": 1.02
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 235,
+          "y": 1500,
+          "pose": "cintura",
+          "humor": "surpreso",
+          "olha": 0.5,
+          "acoes": [
+            {
+              "em": 0.6,
+              "humor": "feliz",
+              "pulo": 40
+            },
+            {
+              "em": "f1",
+              "pose": "apontar",
+              "humor": "duvida",
+              "olha": 0.7
+            },
+            {
+              "em": "f2:costas+0.2",
+              "pose": "parado",
+              "humor": "surpreso"
+            },
+            {
+              "em": "f2:não",
+              "humor": "rindo"
+            }
+          ]
+        },
+        {
+          "quem": "bia",
+          "x": 610,
+          "y": 1520,
+          "pose": "cintura",
+          "humor": "feliz",
+          "olha": -0.4,
+          "acoes": [
+            {
+              "em": 0.12,
+              "pulo": 50
+            },
+            {
+              "em": 0.5,
+              "pose": "comemora",
+              "humor": "rindo"
+            },
+            {
+              "em": 1.15,
+              "pose": "cintura",
+              "humor": "feliz"
+            },
+            {
+              "em": "f2",
+              "olha": 0.6,
+              "humor": "esperto"
+            },
+            {
+              "em": "f2:costas+0.1",
+              "pulo": 50,
+              "humor": "feliz",
+              "olha": 0.2
+            },
+            {
+              "em": "f2:não",
+              "pose": "ombros",
+              "humor": "rindo",
+              "olha": -0.4
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "violao",
+          "x": 945,
+          "y": 1290,
+          "giro": -1.5,
+          "escala": 1.15,
+          "pessoa": {
+            "quem": "bia",
+            "x": 610,
+            "y": 1520,
+            "pose": "cintura",
+            "humor": "feliz",
+            "olha": -0.4,
+            "acoes": [
+              {
+                "em": 0.12,
+                "pulo": 50
+              },
+              {
+                "em": 0.5,
+                "pose": "comemora",
+                "humor": "rindo"
+              },
+              {
+                "em": 1.15,
+                "pose": "cintura",
+                "humor": "feliz"
+              },
+              {
+                "em": "f2",
+                "olha": 0.6,
+                "humor": "esperto"
+              },
+              {
+                "em": "f2:costas+0.1",
+                "pulo": 50,
+                "humor": "feliz",
+                "olha": 0.2
+              },
+              {
+                "em": "f2:não",
+                "pose": "ombros",
+                "humor": "rindo",
+                "olha": -0.4
+              }
+            ]
+          },
+          "percurso": [
+            {
+              "em": "f2",
+              "x": 615,
+              "y": 1090,
+              "giro": -0.75,
+              "escala": 1.5,
+              "dur": 0.55,
+              "arco": 420
+            }
+          ]
+        },
+        {
+          "tipo": "malona",
+          "camada": "frente",
+          "x": 520,
+          "y": 1590,
+          "escala": 0.95,
+          "vao": 60,
+          "fecha": {
+            "em": 0.25
+          }
+        }
+      ],
+      "sons": [
+        {
+          "em": 0.5,
+          "som": "impacto"
+        },
+        {
+          "em": 0.6,
+          "som": "sino"
+        },
+        {
+          "em": "f2+0.5",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "leo",
+          "texto": "E o violão?",
+          "pausa": 1.1
+        },
+        {
+          "quem": "bia",
+          "texto": "Vai nas costas. Costas não é mala!",
+          "pausa": 0.2
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0.5,
+          "texto": "FECHOU!",
+          "y": 400,
+          "cor": "amarelo",
+          "ate": "f2"
+        },
+        {
+          "em": "f2:costas",
+          "texto": "VIOLÃO NAS COSTAS",
+          "y": 385,
+          "tam": 104
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "marinho"
+      },
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Então, antes de encher a mala, compare conjuntos. O favorito pode tomar o lugar de coisas que, juntas, valem mais."
+        }
+      ],
+      "cauda": 1.0,
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.02,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "resumo",
+          "y": 400,
+          "linhas": [
+            {
+              "em": "f1:antes",
+              "texto": "Antes de encher, compare *conjuntos*."
+            },
+            {
+              "em": "f1:favorito",
+              "texto": "O favorito pode tomar o lugar de coisas que, *juntas, valem mais*."
+            }
+          ],
+          "conta": {
+            "em": "f1:juntas",
+            "texto": "8 + 5 + 4 = 17 > 15"
+          }
+        },
+        {
+          "tipo": "caixa-texto",
+          "x": 540,
+          "y": 1275,
+          "tam": 42,
+          "cor": "azul",
+          "letra": "branco",
+          "destaque": "amarelo",
+          "texto": "casaco, tênis e toalha *(17)*\nganham de violão e tênis *(15)*",
+          "em": "f1:valem"
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:antes",
+          "som": "pop"
+        },
+        {
+          "em": "f1:favorito",
+          "som": "pop"
+        },
+        {
+          "em": "f1:juntas",
+          "som": "sino"
+        }
+      ]
+    },
+    {
+      "fundo": "quarto",
+      "camera": [
+        {
+          "em": 0,
+          "x": 540,
+          "y": 1050,
+          "z": 1.05
+        },
+        {
+          "em": "f1.fim",
+          "x": 540,
+          "y": 1050,
+          "z": 1,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 330,
+          "y": 1500,
+          "pose": "cintura",
+          "humor": "feliz",
+          "olha": 0.3,
+          "acoes": [
+            {
+              "em": "f1:senta",
+              "pulo": 50
+            },
+            {
+              "em": "f1:fechar",
+              "pose": "comemora",
+              "humor": "rindo",
+              "pulo": 60
+            }
+          ]
+        },
+        {
+          "quem": "bia",
+          "x": 800,
+          "y": 1530,
+          "pose": "cintura",
+          "humor": "feliz",
+          "olha": -0.4,
+          "acoes": [
+            {
+              "em": "f1:quem",
+              "pose": "celular",
+              "humor": "esperto"
+            },
+            {
+              "em": "f1:fechar",
+              "pose": "acenar",
+              "humor": "rindo",
+              "pulo": 60,
+              "olha": -0.1
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "violao",
+          "x": 810,
+          "y": 1090,
+          "giro": -0.75,
+          "escala": 1.45,
+          "pessoa": {
+            "quem": "bia",
+            "x": 800,
+            "y": 1530,
+            "pose": "cintura",
+            "humor": "feliz",
+            "olha": -0.4,
+            "acoes": [
+              {
+                "em": "f1:quem",
+                "pose": "celular",
+                "humor": "esperto"
+              },
+              {
+                "em": "f1:fechar",
+                "pose": "acenar",
+                "humor": "rindo",
+                "pulo": 60,
+                "olha": -0.1
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "malona",
+          "camada": "frente",
+          "x": 370,
+          "y": 1560,
+          "escala": 0.9,
+          "fecha": {
+            "em": -1
+          },
+          "pessoa": {
+            "quem": "leo",
+            "x": 330,
+            "y": 1500,
+            "pose": "cintura",
+            "humor": "feliz",
+            "olha": 0.3,
+            "acoes": [
+              {
+                "em": "f1:senta",
+                "pulo": 50
+              },
+              {
+                "em": "f1:fechar",
+                "pose": "comemora",
+                "humor": "rindo",
+                "pulo": 60
+              }
+            ]
+          }
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:fechar",
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Manda pra quem senta na mala pra fechar."
+        }
+      ],
+      "opcoes": {
+        "bagunca": false
+      }
+    }
+  ],
+  "legenda": {
+    "gancho": "A mala da Bia não fecha, e ela não larga o violão. O que você tirava?",
+    "corpo": "Levar primeiro aquilo de que você mais gosta parece certo, mas pode encher a mala com menos valor. O violão sozinho ocupa tanto lugar que o casaco e a toalha ficam de fora.\n\nOs números do vídeo são um exemplo: a mala tem 10 espaços. Violão ocupa 6 e vale nota 10, casaco 5 e 8, tênis 3 e 5, toalha 2 e 4. Violão com tênis soma 15. Casaco, tênis e toalha enchem a mala e somam 17.\n\nEsse é o problema da mochila, um clássico da pesquisa operacional: escolher o conjunto de maior valor que cabe no espaço. Com 4 coisas são só 16 combinações. Com 40, são mais de 1 trilhão, e aí é preciso um método melhor do que testar tudo.",
+    "hashtags_tema": [
+      "#ProblemaDaMochila",
+      "#Viagem",
+      "#ArrumarMala"
+    ]
+  },
+  "youtube": {
+    "titulo": "Sua mala NÃO FECHA? O culpado é o seu item favorito #shorts",
+    "descricao": "A mala da Bia não fecha, e ela não larga o violão. O que você tirava?\n\nLevar primeiro aquilo de que você mais gosta parece certo, mas pode encher a mala com menos valor. O violão sozinho ocupa tanto lugar que o casaco e a toalha ficam de fora.\n\nOs números do vídeo são um exemplo: a mala tem 10 espaços. Violão ocupa 6 e vale nota 10, casaco 5 e 8, tênis 3 e 5, toalha 2 e 4. Violão com tênis soma 15. Casaco, tênis e toalha enchem a mala e somam 17.\n\nEsse é o problema da mochila, um clássico da pesquisa operacional: escolher o conjunto de maior valor que cabe no espaço. Com 4 coisas são só 16 combinações. Com 40, são mais de 1 trilhão, e aí é preciso um método melhor do que testar tudo.\n\n🎙️ Personagens desenhados e vozes geradas por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #ProblemaDaMochila #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "problema da mochila",
+      "knapsack",
+      "arrumar mala",
+      "viagem",
+      "UNIRIO"
+    ]
+  }
+}

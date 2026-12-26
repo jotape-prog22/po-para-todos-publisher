@@ -1,0 +1,51 @@
+{
+  "tipo": "artigo",
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "MULTI-STAGE STOCHASTIC OPTIMIZATION APPLIED TO ENERGY PLANNING",
+      "autores": "Mario V. F. Pereira, Leontina M. V. G. Pinto",
+      "onde": "Mathematical Programming, 1991"
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "A decisão",
+      "texto": "Gerar energia com a água dos reservatórios ou queimar combustível nas térmicas? Se a água é poupada e chove muito, ela pode transbordar sem gerar nada. Se é gasta e chove pouco, pode faltar energia. A escolha de hoje muda o custo dos próximos meses."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "O modelo",
+      "texto": "Variáveis: quanto gera cada hidrelétrica e cada térmica, mês a mês. Objetivo: o menor custo médio de combustível e de falta de energia. Restrições: atender à demanda, fechar o balanço de água dos reservatórios e respeitar os limites das usinas."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "A incerteza",
+      "texto": "Ninguém sabe quanta água vai chegar aos rios. O problema é estocástico, ou seja, depende do acaso, e tem várias etapas. Com 10 opções por mês durante 2 anos, a árvore de decisões teria 10 elevado a 24 ramos: o número 1 seguido de 24 zeros."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "O custo futuro",
+      "texto": "A programação dinâmica resolve um mês por vez e resume o resto em uma função: o custo futuro de cada nível de água. Só que ela precisa de uma tabela de níveis. Com 10 níveis por reservatório, 5 reservatórios já somam 100 mil combinações."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "A ideia dos autores",
+      "texto": "Trocar a tabela por planos, chamados cortes. Cada mês é um programa linear, e as variáveis duais dele dizem quanto o custo cai com um pouco mais de água guardada. Esse valor dá a inclinação do corte, que nunca passa do custo futuro verdadeiro."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Ida e volta",
+      "texto": "Na ida, o método simula a operação com vazões sorteadas e vê por quais níveis de água o sistema passa. Na volta, do último mês ao primeiro, cria cortes nesses níveis. A cada rodada, a aproximação do custo futuro melhora ou fica igual."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Na prática",
+      "texto": "O NEWAVE, modelo usado no Brasil para planejar a operação do sistema elétrico, é baseado nesse método. Em palestra de 2020, Pereira mostrou um caso do país com 85 reservatórios e 120 meses, resolvido em 110 minutos por 25 servidores."
+    },
+    {
+      "tipo": "fim",
+      "texto": "PEREIRA, M. V. F.; PINTO, L. M. V. G. Multi-stage stochastic optimization applied to energy planning. Mathematical Programming, v. 52, p. 359-375, 1991.",
+      "link": "doi.org/10.1007/BF01582895"
+    }
+  ]
+}

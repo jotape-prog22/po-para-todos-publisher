@@ -1,0 +1,123 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "cards 2 a 7 (artigo de 1991)",
+      "texto": "O que o próprio artigo de 1991 escreve, seção por seção.",
+      "tipo": "fonte",
+      "fonte": "https://doi.org/10.1007/BF01582895",
+      "resultado": "sem-acesso",
+      "como": "Não li o artigo: o texto é pago (Springer) e não achei cópia aberta; a página do editor e a cópia arquivada também não abriram. Do artigo li só a resenha do zbMATH, no portal MaRDI. Os cards descrevem o método pelas fontes abertas listadas abaixo, incluindo uma palestra do próprio autor. Uma busca indica que o resumo traz um estudo de caso com 39 reservatórios; como não li isso na fonte, ficou fora do post."
+    },
+    {
+      "onde": "capa e cards 5 a 7",
+      "texto": "O artigo propõe um algoritmo para otimização em várias etapas, baseado em programação dinâmica dual, aplicado à operação de um sistema hidrotérmico.",
+      "tipo": "fonte",
+      "fonte": "https://portal.mardi4nfdi.de/wiki/Publication:1181742",
+      "resultado": "confirmada",
+      "como": "Resenha do zbMATH, lida no portal MaRDI: 'An algorithm for the solution of multistage optimization problems is proposed. This algorithm is based on the notion of dual dynamic programming … An application to the problem of optimal scheduling of a hydrothermal generating system is shown'."
+    },
+    {
+      "onde": "card 2",
+      "texto": "Poupar água e chover muito pode levar a transbordar sem gerar; gastar e chover pouco pode levar à falta de energia.",
+      "tipo": "fonte",
+      "fonte": "https://cos.ufrj.br/semana/2020/slides/Mario.pdf",
+      "resultado": "confirmada",
+      "como": "Li a palestra de Mario Veiga Pereira (PESC/COPPE, 11/11/2020). Slide 5: 'Manter os reservatórios cheios e usar geração térmica' com afluências altas → 'Vertimento'; 'Minimizar o custo de combustível esvaziando os reservatórios' com afluências baixas → 'Déficit'."
+    },
+    {
+      "onde": "card 3",
+      "texto": "Objetivo: menor custo médio de combustível e de falta de energia; restrições de demanda, balanço de água e limites das usinas.",
+      "tipo": "fonte",
+      "fonte": "https://optimization-online.org/wp-content/uploads/2012/10/3664.pdf",
+      "resultado": "confirmada",
+      "como": "Li as seções 1 e 5 do preprint (autores da Georgia Tech e do ONS). Seção 5.2: 'minimize the expected cost of the operation along the 120 months planning horizon, while supplying the area loads and obeying technical constraints. The total cost is the sum of thermal generating costs plus a penalty term that reflects energy shortage'. Balanço de água e limites por usina: formulação do artigo do SciELO (Zambelli et al., seção 2). É a formulação geral do problema, não a transcrição do artigo de 1991."
+    },
+    {
+      "onde": "card 4",
+      "texto": "Com 10 opções por mês durante 2 anos, a árvore de decisões teria 10 elevado a 24 ramos.",
+      "tipo": "fonte",
+      "fonte": "https://cos.ufrj.br/semana/2020/slides/Mario.pdf",
+      "resultado": "confirmada",
+      "como": "Slide 5: 'o número de ramos da árvore cresce exponencialmente … 10 decisões ao longo de 24 meses (2 anos) ⇒ 10^24'."
+    },
+    {
+      "onde": "cards 4 e 5",
+      "texto": "10 opções em 24 meses = 10^24; 10 níveis em 5 reservatórios = 100 mil combinações.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Multiplicando etapa por etapa: 10 × 10 × … (24 vezes) = 1 seguido de 24 zeros. 10 × 10 × 10 × 10 × 10 = 100.000."
+    },
+    {
+      "onde": "card 5",
+      "texto": "A programação dinâmica usa a função de custo futuro e precisa discretizar os níveis; 5 reservatórios já dão 100 mil combinações.",
+      "tipo": "fonte",
+      "fonte": "https://cos.ufrj.br/semana/2020/slides/Mario.pdf",
+      "resultado": "confirmada",
+      "como": "Slide 6: 'A SDP requer a discretização dos estados (armazenamento): 1 reservatório 10^1 estados; 5 reservatórios 10^5 estados; sistemas reais podem ter 100 reservatórios (!)'."
+    },
+    {
+      "onde": "card 6",
+      "texto": "Planos (cortes) obtidos das variáveis duais substituem a tabela e nunca passam do custo futuro verdadeiro.",
+      "tipo": "fonte",
+      "fonte": "https://cos.ufrj.br/semana/2020/slides/Mario.pdf",
+      "resultado": "confirmada",
+      "como": "Slide 8: 'Alivia a maldição da dimensionalidade usando hiperplanos para representar a FCF … Estes hiperplanos são obtidos das variáveis duais do problema operativo. São um lower bound da FCF'. Vale para o caso convexo, em que cada etapa é um programa linear."
+    },
+    {
+      "onde": "card 7",
+      "texto": "Na ida, simula a operação; na volta, cria cortes nos níveis visitados; a cada rodada a aproximação melhora ou fica igual.",
+      "tipo": "fonte",
+      "fonte": "https://cos.ufrj.br/semana/2020/slides/Mario.pdf",
+      "resultado": "confirmada",
+      "como": "Slide 8: 'Como obter estados plausíveis? Simulando a operação do sistema (passo forward)'; 'Passo backward: recursão de SDP para os estados identificados na forward. Os novos hiperplanos melhoram a representação da FCF'. 'Ou fica igual' é consequência: acrescentar um corte nunca reduz o máximo dos cortes. Vazões sorteadas: dissertação da PUC-Rio, seção 3.4 ('sequências de afluências sorteadas')."
+    },
+    {
+      "onde": "card 8",
+      "texto": "O NEWAVE, usado no Brasil para planejar a operação, é baseado nesse método.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/ca/a/MGWjtSCqzxdKBcGLhn4Jykx/?lang=en",
+      "resultado": "confirmada",
+      "como": "Zambelli et al., introdução: 'the methodology currently used in Brazil, the NEWAVE model, which is based on stochastic dual dynamic programming (SDDP) (Pereira and Pinto, 1991)'. O artigo propõe um modelo concorrente e critica o NEWAVE, mas confirma o uso. O artigo é da década de 2010; não conferi em documento do ONS de 2026 se o uso segue igual."
+    },
+    {
+      "onde": "card 8",
+      "texto": "Caso do Brasil com 85 reservatórios e 120 meses, resolvido em 110 minutos por 25 servidores.",
+      "tipo": "fonte",
+      "fonte": "https://cos.ufrj.br/semana/2020/slides/Mario.pdf",
+      "resultado": "confirmada",
+      "como": "Slide 28, conferido também na imagem: '160 hidrelétricas (85 reservatórios), 140 térmicas'; 'Estágios: 120 meses (10 anos)'; 'Tempo total de execução: 110 minutos; 25 servidores com 16 processadores cada'. É um caso rodado pela PSR, empresa do autor, não o NEWAVE."
+    },
+    {
+      "onde": "card 9",
+      "texto": "Referência: Mathematical Programming, v. 52, p. 359-375, 1991.",
+      "tipo": "fonte",
+      "fonte": "https://doi.org/10.1007/BF01582895",
+      "resultado": "confirmada",
+      "como": "Registro do DOI no OpenAlex: v. 52, n. 1-3, p. 359-375, 1991; autores Mario V. F. Pereira e Leontina M. V. G. Pinto."
+    },
+    {
+      "onde": "legenda",
+      "texto": "Os dois autores assinaram pela PUC-Rio; o método nasceu no Brasil.",
+      "tipo": "fonte",
+      "fonte": "https://doi.org/10.1007/BF01582895",
+      "resultado": "confirmada",
+      "como": "OpenAlex, afiliação declarada no artigo para os dois: 'Electric Engineering Department, Catholic University of Rio de Janeiro'. A Wikipédia diz que o algoritmo foi desenvolvido quando Pereira trabalhava no CEPEL, também no Rio; por isso a legenda diz 'assinaram pela PUC-Rio'."
+    },
+    {
+      "onde": "legenda",
+      "texto": "O valor da água; usa-se água até que o valor dela se iguale ao custo da térmica mais cara em uso.",
+      "tipo": "fonte",
+      "fonte": "https://www.maxwell.vrac.puc-rio.br/12961/12961_4.PDF",
+      "resultado": "confirmada",
+      "como": "Dissertação da PUC-Rio, seção 3.2: 'A derivada desta função é conhecida como Valor da Água'; 'igualar o Valor da Água ao custo de geração da térmica mais cara que estiver sendo acionada'."
+    },
+    {
+      "onde": "legenda",
+      "texto": "Segundo Pereira, o SDDP é aplicado em mais de 70 países.",
+      "tipo": "fonte",
+      "fonte": "https://cos.ufrj.br/semana/2020/slides/Mario.pdf",
+      "resultado": "confirmada",
+      "como": "Slide 27: 'O SDDP é aplicado em mais de setenta países'. Declaração do próprio autor, por isso atribuída a ele."
+    }
+  ]
+}

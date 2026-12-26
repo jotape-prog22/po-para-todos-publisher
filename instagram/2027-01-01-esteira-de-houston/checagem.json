@@ -1,0 +1,83 @@
+{
+ "afirmacoes": [
+  {
+   "onde": "plano 1",
+   "texto": "Contam que, pra acabar com a reclamação, um aeroporto fez todo mundo andar mais. E que funcionou!",
+   "tipo": "fonte",
+   "fonte": "https://www.patheos.com/blogs/jesuscreed/?p=31598",
+   "resultado": "confirmada",
+   "como": "Abri duas reproduções independentes do artigo de Alex Stone (NYT, 19/08/2012): Jesus Creed/Patheos e Isegoria. As duas trazem o mesmo relato: o aeroporto afastou os portões de chegada, o passageiro passou a andar seis vezes mais e as reclamações caíram a quase zero. O nytimes.com não abriu daqui. 'Funcionou' vale para as reclamações. O vídeo diz 'contam que' porque a origem é só esse relato."
+  },
+  {
+   "onde": "planos 2 a 5",
+   "texto": "A história da esteira de Houston aconteceu como contada.",
+   "tipo": "fonte",
+   "fonte": "https://www.airtraveler.club/insider/airport-operations/houston-baggage-fix-cut-complaints-yet-nobody-can-verify-it-happened/",
+   "resultado": "nao-confirmada",
+   "como": "A origem rastreável é uma só: o artigo de Alex Stone no NYT, que fala em 'um aeroporto de Houston', sem ano, companhia ou terminal. A apuração do Air Traveler Club não achou documento do aeroporto nem artigo científico sobre o caso. A Chicago Booth Review (2015) diz que foi o Hobby e fala em 5 minutos de caminhada, sem citar fonte. Por isso o vídeo mostra 'Caso contado por Alex Stone, The New York Times, 2012' durante o caso e a legenda avisa."
+  },
+  {
+   "onde": "plano 2",
+   "texto": "Em Houston, a mala demorava, e a reclamação fazia fila.",
+   "tipo": "fonte",
+   "fonte": "https://www.patheos.com/blogs/jesuscreed/?p=31598",
+   "resultado": "confirmada",
+   "como": "O relato abre com executivos de um aeroporto de Houston diante de um número fora do comum de reclamações sobre a demora na esteira de bagagem. 'Fazia fila' é figura de linguagem."
+  },
+  {
+   "onde": "plano 3",
+   "texto": "Contrataram mais gente. A espera caiu pra oito minutos, dentro do padrão. A reclamação continuou.",
+   "tipo": "fonte",
+   "fonte": "https://www.isegoria.net/?p=41214",
+   "resultado": "confirmada",
+   "como": "Reprodução do NYT: aumentaram o número de carregadores, a espera média caiu para oito minutos ('well within industry benchmarks') e as reclamações persistiram. É média, e a legenda conta a ordem dos fatos."
+  },
+  {
+   "onde": "plano 4",
+   "texto": "Um minuto andando, sete parado.",
+   "tipo": "fonte",
+   "fonte": "https://www.isegoria.net/?p=41214",
+   "resultado": "confirmada",
+   "como": "Reprodução do NYT: um minuto do portão à esteira e mais sete para pegar a mala; cerca de 88% do tempo em pé, esperando. Conferi a conta: 7 ÷ 8 = 87,5%, que arredonda para 88%."
+  },
+  {
+   "onde": "plano 5",
+   "texto": "Afastaram o desembarque. A caminhada ficou seis vezes maior. A reclamação quase sumiu.",
+   "tipo": "fonte",
+   "fonte": "https://www.patheos.com/blogs/jesuscreed/?p=31598",
+   "resultado": "confirmada",
+   "como": "Reprodução do NYT: em vez de reduzir a espera, afastaram os portões de chegada do terminal principal e mandaram as malas para a esteira mais distante; o passageiro andou 'six times longer' e as reclamações 'dropped to near zero'."
+  },
+  {
+   "onde": "plano 8",
+   "texto": "Total de 8 minutos: 1 andando e 7 parado viram 6 andando e 2 parado. O relógio não mudou.",
+   "tipo": "conta",
+   "resultado": "confirmada",
+   "como": "Conta nossa, não número da fonte: 6 × 1 = 6 minutos andando; 8 − 6 = 2 parado; 6 + 2 = 8 = 1 + 7. Supõe que a mala continuou chegando no mesmo tempo, coerente com o NYT, que diz que a mudança não foi para reduzir a espera. A legenda declara a suposição."
+  },
+  {
+   "onde": "plano 6",
+   "texto": "A teoria das filas mede a espera no relógio.",
+   "tipo": "fonte",
+   "fonte": "https://en.wikipedia.org/wiki/Queueing_theory",
+   "resultado": "confirmada",
+   "como": "A teoria das filas é o estudo matemático das filas de espera; os modelos servem para prever o tamanho da fila e o tempo de espera, e a área é tratada como ramo da Pesquisa Operacional."
+  },
+  {
+   "onde": "plano 6",
+   "texto": "A psicologia das filas, a [espera] que a gente sente.",
+   "tipo": "fonte",
+   "fonte": "https://www.isegoria.net/?p=41214",
+   "resultado": "confirmada",
+   "como": "Richard Larson (MIT), citado no artigo: 'Often the psychology of queuing is more important than the statistics of the wait itself.' O artigo dele de 1987 (Operations Research 35(6)) existe, mas é fechado: não li o texto, e ele não é citado no vídeo."
+  },
+  {
+   "onde": "plano 7",
+   "texto": "Tempo ocupado parece mais curto que tempo vazio.",
+   "tipo": "fonte",
+   "fonte": "https://davidmaister.com/articles/the-psychology-of-waiting-lines/",
+   "resultado": "confirmada",
+   "como": "Abri o artigo de David Maister, 'The Psychology of Waiting Lines' (1985): é uma das proposições, 'Occupied Time Feels Shorter Than Unoccupied Time'. 'Vazio' traduz 'unoccupied'."
+  }
+ ]
+}

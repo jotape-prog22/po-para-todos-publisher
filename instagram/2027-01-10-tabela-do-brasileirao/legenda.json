@@ -1,0 +1,11 @@
+{
+  "gancho": "Quem decide em que rodada cai o clássico? Em 2009, a tabela oficial do Brasileirão saiu de um modelo de programação inteira.",
+  "corpo": "Celso Ribeiro (UFF) e Sebastián Urrutia (UFMG) desenvolveram o sistema em parceria com a CBF. Programação inteira é otimização em que as decisões são números inteiros, aqui 0 ou 1: ou o jogo está naquela rodada, ou não está.\n\nO ano de 2010 mostra por que a conta é difícil. Com a Copa no meio do campeonato, só quatro rodadas caíam no fim de semana nos dois turnos. Como nenhum time pode fazer dois clássicos seguidos, no máximo 9 dos 15 clássicos de cada turno cabiam ali.\n\nNo canal, a série de programação inteira explica as variáveis 0-1, e a de branch and bound, como se resolve um modelo assim.",
+  "autores": "Celso C. Ribeiro, Sebastián Urrutia",
+  "hashtags_tema": [
+    "#ProgramacaoInteira",
+    "#Brasileirao",
+    "#PesquisaOperacionalNoEsporte",
+    "#Futebol"
+  ]
+}

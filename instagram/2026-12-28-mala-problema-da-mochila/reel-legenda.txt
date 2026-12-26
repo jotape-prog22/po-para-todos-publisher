@@ -1,0 +1,15 @@
+A mala da Bia não fecha, e ela não larga o violão. O que você tirava?
+
+Levar primeiro aquilo de que você mais gosta parece certo, mas pode encher a mala com menos valor. O violão sozinho ocupa tanto lugar que o casaco e a toalha ficam de fora.
+
+Os números do vídeo são um exemplo: a mala tem 10 espaços. Violão ocupa 6 e vale nota 10, casaco 5 e 8, tênis 3 e 5, toalha 2 e 4. Violão com tênis soma 15. Casaco, tênis e toalha enchem a mala e somam 17.
+
+Esse é o problema da mochila, um clássico da pesquisa operacional: escolher o conjunto de maior valor que cabe no espaço. Com 4 coisas são só 16 combinações. Com 40, são mais de 1 trilhão, e aí é preciso um método melhor do que testar tudo.
+
+📲 Manda pra quem precisa ver isso · mais Pesquisa Operacional no canal, link na bio.
+
+🎙️ Personagens desenhados e vozes geradas por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #ProblemaDaMochila #Viagem #ArrumarMala #Otimização #UNIRIO

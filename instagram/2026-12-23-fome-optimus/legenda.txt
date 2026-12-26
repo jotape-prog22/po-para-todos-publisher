@@ -1,0 +1,13 @@
+Que alimentos comprar, de onde e por onde levar? A ONU responde com um modelo de otimização.
+
+O Programa Mundial de Alimentos (WFP) atende dezenas de milhões de pessoas por ano. O modelo dele é de programação linear inteira mista: um objetivo e regras escritos como somas, com algumas decisões que só podem ser sim ou não. As variáveis são os gramas de cada alimento por pessoa e as toneladas em cada trecho do caminho. As restrições garantem os nutrientes, respeitam a capacidade de fornecedores, portos e armazéns e mantêm uma cesta que as pessoas aceitem comer.
+
+No Iraque, a cesta mensal passou de US$ 13,13 para US$ 11,54 por pessoa. Ela foi distribuída em 2016 e 2017 e poupou mais de US$ 25 milhões. Toda a economia veio de trocar alimentos e porções, não do transporte. Com o mesmo dinheiro, dava para atender mais 109 mil pessoas por mês.
+
+A ferramenta se chama Optimus. Segundo o WFP, já foi usada em 44 operações e ajudou a agência a ganhar o Prêmio Franz Edelman de 2021, concedido a aplicações de Pesquisa Operacional.
+
+💾 Salve este post para lembrar depois · mais curiosidades de PO no link da bio.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #ProgramacaoInteira #LogisticaHumanitaria #SegurancaAlimentar #CadeiaDeSuprimentos #Otimização #UNIRIO

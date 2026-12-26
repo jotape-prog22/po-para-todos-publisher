@@ -1,0 +1,17 @@
+Passar pelas 27 capitais e voltar pra casa: qual é o menor caminho?
+
+Com as 26 capitais de estado mais Brasília, existem 201.645.730.563.302.817.792.000.000 voltas diferentes (26! ÷ 2). Testando 1 bilhão por segundo, seriam 6,4 bilhões de anos. A Terra tem 4,5 bilhões.
+
+Ir sempre para a capital mais próxima, saindo do Rio, dá 17.909 km e deixa 7 capitais do Nordeste para trás. A melhor volta tem 13.791 km: são 4.118 km a menos. O Rio é o pior ponto de partida para esse jeito de escolher; saindo de Manaus, ele erra só 409 km.
+
+Como descartar sem testar? Com um limite. Toda volta que liga Rio Branco direto a Salvador roda pelo menos 16.031 km. Como já conhecemos uma de 14.200 km, todas essas saem da conta juntas.
+
+Distâncias em linha reta, calculadas por nós. O ótimo foi conferido por dois métodos exatos. Luzes da noite: imagem Black Marble, da NASA.
+
+📲 Manda pra quem precisa ver isso · mais Pesquisa Operacional no canal, link na bio.
+
+🎙️ Narração com voz gerada por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #CaixeiroViajante #Brasil #Geografia #Matematica #Otimização #UNIRIO

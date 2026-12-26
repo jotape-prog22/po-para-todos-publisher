@@ -1,0 +1,51 @@
+{
+  "tipo": "artigo",
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "APLICAÇÃO DO MODELO HIPERCUBO DE FILAS PARA AVALIAR A DESCENTRALIZAÇÃO DE AMBULÂNCIAS…",
+      "autores": "Renata Algisi Takeda, João Alexandre Widmer, Reinaldo Morabito",
+      "onde": "Pesquisa Operacional, 2004"
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "A decisão",
+      "texto": "Em 1998, o SAMU de Campinas tinha 10 ambulâncias para urgências: 8 básicas e 2 avançadas, as UTIs móveis. Livres, todas esperavam na mesma base, no centro. A pergunta: vale a pena espalhar parte delas pelas regiões da cidade, sem comprar nenhuma?"
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Por que é uma fila",
+      "texto": "A ambulância mais próxima só serve se estiver livre. No pico, das 10h às 14h, chegavam cerca de 5 chamados por hora, e cada atendimento levava pouco mais de uma hora. Os chamados chegam ao acaso: é um problema de teoria de filas, com mapa."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "O modelo hipercubo",
+      "texto": "Cada ambulância está livre (0) ou ocupada (1). Com 10, são 1.024 combinações, os cantos de um cubo de 10 dimensões: daí o nome. O modelo monta 1.024 equações e calcula a chance de cada combinação. Dela saem os tempos de viagem e a ocupação."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Os dados",
+      "texto": "Foram 209 chamados no horário de pico, em dez dias úteis de novembro, em cinco regiões. Uma lista diz quem sai primeiro para cada região e quem é reserva. No teste, o modelo errou por só 0,7 minuto a viagem média observada, de 14,5 minutos."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Espalhar, mas não todas",
+      "texto": "Com 6 das 8 básicas fora da base, a viagem média cai de 13,6 para 11,4 minutos, sem comprar nada. Tirar as 8, como a equipe do SAMU sugeria, dá resultado pior: o centro também chama muito e ficaria sem ambulância básica por perto."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Quem ganha, quem perde",
+      "texto": "Com 6 espalhadas, a viagem média dos chamados básicos cai de 15,8 para 11,5 minutos na região oeste, mas sobe de 5,5 para 9 no centro. O hipercubo não escolhe a melhor configuração: ele mede cada uma, e a decisão continua com quem administra o serviço."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "E se comprar mais?",
+      "texto": "Partindo do arranjo com 6 espalhadas, uma básica a mais leva a viagem média a 10,3 minutos. Com duas básicas e uma avançada a mais, vai a 7,9. O artigo compara cenários calculados pelo modelo; não informa se Campinas adotou algum deles."
+    },
+    {
+      "tipo": "fim",
+      "texto": "TAKEDA, R. A.; WIDMER, J. A.; MORABITO, R. Aplicação do modelo hipercubo de filas para avaliar a descentralização de ambulâncias em um sistema urbano de atendimento médico de urgência. Pesquisa Operacional, v. 24, n. 1, p. 39-71, 2004.",
+      "link": "doi.org/10.1590/S0101-74382004000100004"
+    }
+  ]
+}

@@ -1,0 +1,1061 @@
+{
+  "tipo": "historia",
+  "titulo": "Adeus, domingo!",
+  "trilha": "jazz-foco",
+  "planos": [
+    {
+      "fundo": "lavanderia",
+      "opcoes": {
+        "lava": false,
+        "seca": false,
+        "vazias": true
+      },
+      "corte": "seco",
+      "camera": [
+        {
+          "em": 0,
+          "x": 400,
+          "y": 1010,
+          "z": 1.28
+        },
+        {
+          "em": "f1.fim-0.2",
+          "x": 410,
+          "y": 1000,
+          "z": 1.34,
+          "curva": "linear"
+        },
+        {
+          "em": "f2+0.2",
+          "x": 540,
+          "y": 960,
+          "z": 1
+        },
+        {
+          "em": "f2.fim",
+          "x": 540,
+          "y": 985,
+          "z": 1.05,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 400,
+          "y": 1520,
+          "pose": "mao-na-cabeca",
+          "humor": "surpreso",
+          "olha": -0.3,
+          "acoes": [
+            {
+              "em": "f1:roupa",
+              "olha": 0.5
+            },
+            {
+              "em": "f1:adeus-0.05",
+              "pose": "ombros",
+              "humor": "irritado",
+              "olha": 0.1,
+              "pulo": 40
+            },
+            {
+              "em": "f2",
+              "pose": "cintura",
+              "humor": "duvida",
+              "olha": 0.4
+            },
+            {
+              "em": "f2:hora-0.05",
+              "pose": "duvida",
+              "humor": "surpreso",
+              "olha": 0.2,
+              "pulo": 40
+            },
+            {
+              "em": "f2:trocar",
+              "pose": "mao-na-cabeca",
+              "humor": "duvida",
+              "olha": -0.4
+            },
+            {
+              "em": "f2:ordem",
+              "olha": 0.5
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "roupa",
+          "camada": "frente",
+          "x": 200,
+          "y": 1720,
+          "monte": "uniforme",
+          "nome": "UNIFORME",
+          "percurso": [
+            {
+              "em": "f2:trocar-0.1",
+              "x": 880,
+              "dur": 0.75,
+              "alto": 230
+            }
+          ],
+          "alto": 300,
+          "pecas": 22
+        },
+        {
+          "tipo": "roupa",
+          "camada": "frente",
+          "x": 540,
+          "y": 1740,
+          "monte": "camisetas",
+          "nome": "CAMISETAS",
+          "alto": 300,
+          "pecas": 22
+        },
+        {
+          "tipo": "roupa",
+          "camada": "frente",
+          "x": 880,
+          "y": 1720,
+          "monte": "toalhas",
+          "nome": "TOALHAS",
+          "percurso": [
+            {
+              "em": "f2:trocar-0.1",
+              "x": 200,
+              "dur": 0.75,
+              "alto": 60
+            }
+          ],
+          "alto": 300,
+          "pecas": 22
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "ate": "f1:adeus-0.25",
+          "texto": "3 MÁQUINAS?!",
+          "tam": 130,
+          "y": 400
+        },
+        {
+          "em": "f1:adeus-0.1",
+          "ate": "f2",
+          "texto": [
+            "ADEUS,",
+            "DOMINGO!"
+          ],
+          "cor": "amarelo",
+          "tam": 140,
+          "y": 430
+        },
+        {
+          "em": "f2:hora-0.1",
+          "ate": "f2:trocar-0.2",
+          "texto": "1 HORA?",
+          "tam": 150,
+          "y": 430
+        },
+        {
+          "em": "f2:trocar-0.1",
+          "texto": [
+            "TROCA",
+            "A ORDEM!"
+          ],
+          "cor": "amarelo",
+          "tam": 130,
+          "y": 430
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:adeus",
+          "som": "impacto"
+        },
+        {
+          "em": "f2:trocar",
+          "som": "whoosh"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "bia",
+          "texto": "Três máquinas de roupa? Adeus, domingo!"
+        },
+        {
+          "quem": "narrador",
+          "texto": "Dá pra ganhar uma hora, Bia. É só trocar a ordem."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azul"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.03,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "tempos-roupa",
+          "y": 540,
+          "fichas": [
+            {
+              "em": 0,
+              "monte": "uniforme",
+              "nome": "UNIFORME",
+              "lava": {
+                "min": 60,
+                "em": "f1:lava-0.1",
+                "dur": 0.8
+              },
+              "seca": {
+                "min": 20,
+                "em": "f1:seca",
+                "dur": 0.25
+              }
+            },
+            {
+              "em": 0.25,
+              "monte": "toalhas",
+              "nome": "TOALHAS",
+              "lava": {
+                "min": 20,
+                "em": "f1:toalha+0.4",
+                "dur": 0.25
+              },
+              "seca": {
+                "min": 60,
+                "em": "f1:demora",
+                "dur": 0.8
+              }
+            },
+            {
+              "em": 0.5,
+              "monte": "camisetas",
+              "nome": "CAMISETAS",
+              "lava": {
+                "min": 40,
+                "em": "f1:secar+0.1",
+                "dur": 0.4
+              },
+              "seca": {
+                "min": 40,
+                "em": "f1:secar+0.25",
+                "dur": 0.4
+              }
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "ate": "f1:toalha-0.25",
+          "texto": "CADA UMA É DE UM JEITO",
+          "tam": 116,
+          "y": 410
+        },
+        {
+          "em": "f1:toalha-0.05",
+          "texto": "É O CONTRÁRIO!",
+          "cor": "amarelo",
+          "tam": 116,
+          "y": 410
+        }
+      ],
+      "cauda": 0.8,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "O uniforme lava devagar e seca rápido. A toalha lava rápido e demora pra secar."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.04,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "maquinas",
+          "y": 700,
+          "roupas": [
+            {
+              "monte": "uniforme",
+              "lava": 60,
+              "seca": 20
+            },
+            {
+              "monte": "camisetas",
+              "lava": 40,
+              "seca": 40
+            },
+            {
+              "monte": "toalhas",
+              "lava": 20,
+              "seca": 60
+            }
+          ],
+          "ordem": [
+            0,
+            1,
+            2
+          ],
+          "cresce": {
+            "em": 0.1,
+            "etapas": [
+              {
+                "em": 0.15,
+                "ate": "f1:primeiro+0.45",
+                "min": 60
+              },
+              {
+                "em": "f1:esperando",
+                "ate": "f1:esperando+1.9",
+                "min": 200
+              }
+            ]
+          },
+          "parada": {
+            "em": "f1:passa-0.1"
+          }
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "ate": "f1:passa-0.3",
+          "texto": "UNIFORME PRIMEIRO",
+          "tam": 116,
+          "y": 410
+        },
+        {
+          "em": "f1:passa-0.1",
+          "ate": "f1:esperando+1.7",
+          "texto": "SECADORA PARADA!",
+          "cor": "amarelo",
+          "tam": 116,
+          "y": 410
+        },
+        {
+          "em": "f1:esperando+1.9",
+          "texto": "3H20 NO TOTAL",
+          "tam": 116,
+          "y": 410
+        }
+      ],
+      "cauda": 2.2,
+      "sons": [
+        {
+          "em": "f1:parada-0.05",
+          "som": "impacto"
+        },
+        {
+          "em": "f1:esperando+1.9",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Se o uniforme vai primeiro, a secadora passa uma hora parada, esperando."
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "corte": "seco",
+      "camera": [
+        {
+          "em": 0,
+          "z": 1.04
+        },
+        {
+          "em": "f1.fim",
+          "z": 1,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "maquinas",
+          "y": 700,
+          "roupas": [
+            {
+              "monte": "uniforme",
+              "lava": 60,
+              "seca": 20
+            },
+            {
+              "monte": "camisetas",
+              "lava": 40,
+              "seca": 40
+            },
+            {
+              "monte": "toalhas",
+              "lava": 20,
+              "seca": 60
+            }
+          ],
+          "ordem": [
+            0,
+            1,
+            2
+          ],
+          "nova": [
+            2,
+            1,
+            0
+          ],
+          "troca": {
+            "em": "f1:toalha-0.1",
+            "dur": 0.8
+          },
+          "corre": {
+            "em": "f1:secadora-0.1",
+            "etapas": [
+              {
+                "em": "f1:secadora-0.1",
+                "ate": "f1:cedo",
+                "min": 20
+              },
+              {
+                "em": "f1:enquanto-0.05",
+                "ate": "f1.fim+0.1",
+                "min": 140
+              }
+            ]
+          },
+          "sobra": {
+            "em": "f1.fim+0.3"
+          },
+          "parada": {
+            "em": -1
+          }
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:toalha-0.1",
+          "ate": "f1:começa-0.1",
+          "texto": "TOALHA PRIMEIRO",
+          "cor": "amarelo",
+          "tam": 116,
+          "y": 410
+        },
+        {
+          "em": "f1:começa+0.1",
+          "ate": "f1:enquanto-0.1",
+          "texto": "COMEÇA AOS 20 MIN!",
+          "cor": "amarelo",
+          "tam": 116,
+          "y": 410
+        },
+        {
+          "em": "f1:enquanto+0.1",
+          "ate": "f1.fim+0.1",
+          "texto": "AS DUAS RODANDO!",
+          "tam": 116,
+          "y": 410
+        },
+        {
+          "em": "f1.fim+0.3",
+          "texto": "2H20 NO TOTAL",
+          "cor": "amarelo",
+          "tam": 116,
+          "y": 410
+        }
+      ],
+      "cauda": 1.6,
+      "sons": [
+        {
+          "em": "f1:toalha-0.1",
+          "som": "whoosh"
+        },
+        {
+          "em": "f1:cedo",
+          "som": "pop"
+        },
+        {
+          "em": "f1.fim+0.3",
+          "som": "sino"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Agora a toalha primeiro. A secadora começa cedo e, enquanto ela trabalha, o resto vai lavando."
+        }
+      ]
+    },
+    {
+      "fundo": "lavanderia",
+      "camera": [
+        {
+          "em": 0,
+          "x": 540,
+          "y": 960,
+          "z": 1
+        },
+        {
+          "em": "f1:uma-0.1",
+          "x": 500,
+          "y": 975,
+          "z": 1.02,
+          "curva": "linear"
+        },
+        {
+          "em": "f1:uma+0.4",
+          "x": 470,
+          "y": 990,
+          "z": 1.12
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 330,
+          "y": 1540,
+          "pose": "apontar",
+          "humor": "duvida",
+          "olha": 0.7,
+          "acoes": [
+            {
+              "em": "f1:mesmas",
+              "pose": "cintura",
+              "humor": "esperto",
+              "olha": 0.6
+            },
+            {
+              "em": "f1:uma-0.1",
+              "pose": "comemora",
+              "humor": "rindo",
+              "olha": 0.2,
+              "pulo": 70
+            },
+            {
+              "em": "f1:menos",
+              "pulo": 60
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "troca",
+          "camada": "tela",
+          "x": 590,
+          "y": 430,
+          "rotulo": "tudo lavado e seco em",
+          "de": "3h20",
+          "para": "2h20",
+          "marcos": [
+            0.05,
+            "f1:uma-0.1"
+          ]
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:uma",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Mesma roupa, mesmas máquinas. Uma hora a menos!"
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azul"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.03,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "ordem-roupa",
+          "y": 930,
+          "marcos": [
+            0.05
+          ],
+          "rotulos": [
+            "1º",
+            "2º",
+            "por último"
+          ],
+          "fichas": [
+            {
+              "monte": "uniforme",
+              "nome": "UNIFORME",
+              "lava": 60,
+              "seca": 20
+            },
+            {
+              "monte": "camisetas",
+              "nome": "CAMISETAS",
+              "lava": 40,
+              "seca": 40
+            },
+            {
+              "monte": "toalhas",
+              "nome": "TOALHAS",
+              "lava": 20,
+              "seca": 60
+            }
+          ],
+          "foco": [
+            {
+              "em": "f1:lava-0.2",
+              "ate": "f1:primeiro+0.5",
+              "quem": 2,
+              "campo": "lava"
+            },
+            {
+              "em": "f1:seca-0.2",
+              "quem": 0,
+              "campo": "seca"
+            }
+          ],
+          "passos": [
+            {
+              "em": "f1:primeiro-0.2",
+              "quem": 2,
+              "ordem": [
+                2,
+                0,
+                1
+              ]
+            },
+            {
+              "em": "f1:último-0.15",
+              "quem": 0,
+              "ordem": [
+                2,
+                1,
+                0
+              ]
+            }
+          ],
+          "regra": [
+            {
+              "em": "f1:primeiro+0.25",
+              "vaga": 0,
+              "texto": "lava rápido"
+            },
+            {
+              "em": "f1:último+0.3",
+              "vaga": 2,
+              "texto": "seca rápido"
+            }
+          ]
+        }
+      ],
+      "letreiros": [
+        {
+          "em": 0,
+          "ate": "f1:regra-0.2",
+          "texto": "ISSO TEM NOME",
+          "tam": 112,
+          "y": 420
+        },
+        {
+          "em": "f1:regra-0.05",
+          "texto": [
+            "REGRA DE",
+            "JOHNSON"
+          ],
+          "cor": "amarelo",
+          "tam": 124,
+          "y": 420
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:primeiro",
+          "som": "pop"
+        },
+        {
+          "em": "f1:último",
+          "som": "pop"
+        }
+      ],
+      "cauda": 1.1,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Na pesquisa operacional, é a regra de Johnson: quem lava rápido vai primeiro. Quem seca rápido, por último."
+        }
+      ]
+    },
+    {
+      "fundo": "lavanderia",
+      "opcoes": {
+        "lava": false,
+        "seca": false,
+        "vazias": true,
+        "sol": true
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 540,
+          "y": 960,
+          "z": 1
+        },
+        {
+          "em": "f1.fim+0.8",
+          "x": 520,
+          "y": 950,
+          "z": 1.06,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "bia",
+          "x": 420,
+          "y": 1520,
+          "pose": "duvida",
+          "humor": "feliz",
+          "olha": 0.4,
+          "acoes": [
+            {
+              "em": "f1:seco-0.1",
+              "pose": "cintura",
+              "humor": "esperto",
+              "olha": 0.5
+            },
+            {
+              "em": "f1:sobrou-0.05",
+              "pose": "comemora",
+              "humor": "rindo",
+              "olha": 0.1,
+              "pulo": 80
+            },
+            {
+              "em": "f1.fim+0.1",
+              "pulo": 60
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "roupa",
+          "camada": "frente",
+          "x": 200,
+          "y": 1720,
+          "monte": "toalhas",
+          "nome": "TOALHAS",
+          "dobrada": true,
+          "pecas": 5,
+          "em": 0.05
+        },
+        {
+          "tipo": "roupa",
+          "camada": "frente",
+          "x": 540,
+          "y": 1740,
+          "monte": "camisetas",
+          "nome": "CAMISETAS",
+          "dobrada": true,
+          "pecas": 5,
+          "em": 0.23
+        },
+        {
+          "tipo": "roupa",
+          "camada": "frente",
+          "x": 880,
+          "y": 1720,
+          "monte": "uniforme",
+          "nome": "UNIFORME",
+          "dobrada": true,
+          "pecas": 5,
+          "em": 0.41
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:seco-0.15",
+          "ate": "f1:ainda-0.05",
+          "texto": "TUDO SECO!",
+          "tam": 140,
+          "y": 420
+        },
+        {
+          "em": "f1:sobrou-0.1",
+          "texto": [
+            "SOBROU",
+            "DOMINGO!"
+          ],
+          "cor": "amarelo",
+          "tam": 130,
+          "y": 430
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:seco",
+          "som": "pop"
+        },
+        {
+          "em": "f1:sobrou",
+          "som": "sino"
+        }
+      ],
+      "cauda": 0.9,
+      "falas": [
+        {
+          "quem": "bia",
+          "texto": "Tudo seco! E ainda sobrou domingo!"
+        }
+      ]
+    },
+    {
+      "fundo": "cor",
+      "opcoes": {
+        "cor": "azulEscuro"
+      },
+      "camera": [
+        {
+          "em": 0,
+          "z": 1
+        },
+        {
+          "em": "f1.fim",
+          "z": 1.03,
+          "curva": "linear"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "resumo",
+          "y": 430,
+          "linhas": [
+            {
+              "em": "f1:quando-0.1",
+              "texto": "São duas etapas?\n*A ordem importa.*"
+            },
+            {
+              "em": "f1:rápido-0.05",
+              "texto": "Rápido na 1ª etapa:\n*começa*."
+            },
+            {
+              "em": "f1:segunda-0.35",
+              "texto": "Rápido na 2ª etapa:\n*fica pro fim*."
+            }
+          ],
+          "conta": {
+            "em": "f1:fim",
+            "texto": "mesma roupa: 3h20 → 2h20"
+          }
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:quando-0.1",
+          "som": "pop"
+        },
+        {
+          "em": "f1:rápido-0.05",
+          "som": "pop"
+        },
+        {
+          "em": "f1:segunda-0.35",
+          "som": "pop"
+        },
+        {
+          "em": "f1:fim",
+          "som": "sino"
+        }
+      ],
+      "cauda": 1.2,
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Então, quando tudo passa por duas etapas, a ordem muda o tempo. Rápido na primeira? Começa. Rápido na segunda? Fica pro fim."
+        }
+      ]
+    },
+    {
+      "fundo": "lavanderia",
+      "opcoes": {
+        "lava": false,
+        "seca": false,
+        "vazias": true,
+        "sol": true
+      },
+      "camera": [
+        {
+          "em": 0,
+          "x": 540,
+          "y": 960,
+          "z": 1
+        },
+        {
+          "em": "f1.fim+0.8",
+          "x": 540,
+          "y": 940,
+          "z": 1.06,
+          "curva": "linear"
+        }
+      ],
+      "elenco": [
+        {
+          "quem": "leo",
+          "x": 815,
+          "y": 1540,
+          "pose": "celular",
+          "humor": "feliz",
+          "olha": -0.3,
+          "acoes": [
+            {
+              "em": "f1:roupa",
+              "humor": "rindo",
+              "olha": -0.5,
+              "pulo": 40
+            }
+          ]
+        },
+        {
+          "quem": "bia",
+          "x": 300,
+          "y": 1540,
+          "pose": "apontar",
+          "humor": "feliz",
+          "olha": 0.6,
+          "acoes": [
+            {
+              "em": "f1:roupa-0.05",
+              "pose": "acenar",
+              "humor": "rindo",
+              "olha": 0.1
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "roupa",
+          "camada": "frente",
+          "x": 200,
+          "y": 1720,
+          "monte": "toalhas",
+          "nome": "TOALHAS",
+          "dobrada": true,
+          "pecas": 5,
+          "em": -1
+        },
+        {
+          "tipo": "roupa",
+          "camada": "frente",
+          "x": 540,
+          "y": 1740,
+          "monte": "camisetas",
+          "nome": "CAMISETAS",
+          "dobrada": true,
+          "pecas": 5,
+          "em": -1
+        },
+        {
+          "tipo": "roupa",
+          "camada": "frente",
+          "x": 880,
+          "y": 1720,
+          "monte": "uniforme",
+          "nome": "UNIFORME",
+          "dobrada": true,
+          "pecas": 5,
+          "em": -1
+        }
+      ],
+      "letreiros": [
+        {
+          "em": "f1:roupa-0.1",
+          "texto": [
+            "ROUPA",
+            "ACUMULADA?"
+          ],
+          "cor": "amarelo",
+          "tam": 124,
+          "y": 420
+        }
+      ],
+      "sons": [
+        {
+          "em": "f1:roupa",
+          "som": "pop"
+        }
+      ],
+      "falas": [
+        {
+          "quem": "narrador",
+          "texto": "Manda pra quem tem roupa acumulada."
+        }
+      ]
+    }
+  ],
+  "legenda": {
+    "gancho": "A Bia tem três máquinas de roupa e um domingo só. Dá para ganhar uma hora sem lavar mais rápido?",
+    "corpo": "Dá: basta trocar a ordem. Com o uniforme primeiro, a secadora fica parada, esperando a primeira lavagem acabar. Com a toalha primeiro, ela começa a trabalhar cedo e o resto vai lavando enquanto isso.\n\nOs números do vídeo são um exemplo, com uma lavadora e uma secadora: o uniforme lava em 60 minutos e seca em 20, as camisetas levam 40 e 40, e as toalhas lavam em 20 e secam em 60. A ordem uniforme, camisetas e toalhas leva 3h20. A ordem contrária leva 2h20, a menor entre as seis possíveis.\n\nÉ a regra de Johnson, publicada em 1954: quem passa rápido pela primeira máquina vai primeiro, e quem passa rápido pela segunda fica por último. Ela vale para qualquer fila de tarefas que passa por duas máquinas, sempre na mesma sequência.",
+    "hashtags_tema": [
+      "#RegraDeJohnson",
+      "#Sequenciamento",
+      "#Produtividade"
+    ]
+  },
+  "youtube": {
+    "titulo": "Você lava roupa na ordem ERRADA #shorts",
+    "descricao": "A Bia tem três máquinas de roupa e um domingo só. Dá para ganhar uma hora sem lavar mais rápido?\n\nDá: basta trocar a ordem. Com o uniforme primeiro, a secadora fica parada, esperando a primeira lavagem acabar. Com a toalha primeiro, ela começa a trabalhar cedo e o resto vai lavando enquanto isso.\n\nOs números do vídeo são um exemplo, com uma lavadora e uma secadora: o uniforme lava em 60 minutos e seca em 20, as camisetas levam 40 e 40, e as toalhas lavam em 20 e secam em 60. A ordem uniforme, camisetas e toalhas leva 3h20. A ordem contrária leva 2h20, a menor entre as seis possíveis.\n\nÉ a regra de Johnson, publicada em 1954: quem passa rápido pela primeira máquina vai primeiro, e quem passa rápido pela segunda fica por último. Ela vale para qualquer fila de tarefas que passa por duas máquinas, sempre na mesma sequência.\n\n🎙️ Personagens desenhados e vozes geradas por computador.\n📚 PO para Todos, projeto de extensão da UNIRIO.\n\n#PesquisaOperacional #RegraDeJohnson #shorts",
+    "tags": [
+      "pesquisa operacional",
+      "regra de Johnson",
+      "sequenciamento",
+      "flow shop",
+      "produtividade",
+      "lavar roupa",
+      "UNIRIO"
+    ]
+  }
+}

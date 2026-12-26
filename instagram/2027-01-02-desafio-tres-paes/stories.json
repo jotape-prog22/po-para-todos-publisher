@@ -1,0 +1,410 @@
+{
+  "tipo": "stories",
+  "publicacao": "api",
+  "stories": [
+    {
+      "tipo": "historia",
+      "planos": [
+        {
+          "fundo": "padaria",
+          "minimo": 13,
+          "camera": [
+            {
+              "em": 0,
+              "x": 540,
+              "y": 960,
+              "z": 1
+            }
+          ],
+          "letreiros": [
+            {
+              "em": 0,
+              "texto": [
+                "TRÊS PÃES",
+                "NA CHAPA"
+              ],
+              "y": 462,
+              "cor": "amarelo",
+              "tam": 108
+            }
+          ],
+          "elenco": [
+            {
+              "quem": "ze",
+              "x": 540,
+              "y": 1665,
+              "escala": 1.1,
+              "olha": 0.2,
+              "pose": "parado",
+              "humor": "feliz",
+              "acoes": [
+                {
+                  "em": 0.8,
+                  "pose": "apontar-cima",
+                  "humor": "feliz",
+                  "pulo": 30
+                },
+                {
+                  "em": 3.6,
+                  "pose": "cintura",
+                  "humor": "neutro",
+                  "olha": -0.3
+                },
+                {
+                  "em": 5.8,
+                  "pose": "bandeja",
+                  "humor": "feliz",
+                  "olha": 0.6
+                },
+                {
+                  "em": 8.8,
+                  "humor": "duvida",
+                  "olha": 0.2
+                }
+              ]
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "chapa",
+              "camada": "frente",
+              "modo": "mostra",
+              "x": 540,
+              "y": 1372,
+              "escala": 0.86,
+              "c": {
+                "em": 6
+              },
+              "cx": 273,
+              "cy": -282
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 1.2,
+              "texto": "Na chapa cabem *dois pães*",
+              "y": 622,
+              "tam": 41
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 3.6,
+              "texto": "cada lado leva *1 minuto*",
+              "y": 704,
+              "tam": 41
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 6,
+              "texto": "são *três pães*, dos dois lados",
+              "y": 786,
+              "tam": 41
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 8.8,
+              "texto": "Qual é o menor tempo?",
+              "y": 1594,
+              "tam": 52,
+              "larg": 800,
+              "cor": "vermelho",
+              "letra": "branco"
+            }
+          ],
+          "sons": [
+            {
+              "em": 0.05,
+              "som": "impacto"
+            },
+            {
+              "em": 1.2,
+              "som": "tick"
+            },
+            {
+              "em": 3.6,
+              "som": "tick"
+            },
+            {
+              "em": 6,
+              "som": "tick"
+            },
+            {
+              "em": 8.8,
+              "som": "sino"
+            }
+          ],
+          "opcoes": {
+            "balcao": false
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "planos": [
+        {
+          "fundo": "cor",
+          "minimo": 14.5,
+          "camera": [
+            {
+              "em": 0,
+              "x": 540,
+              "y": 960,
+              "z": 1
+            }
+          ],
+          "letreiros": [
+            {
+              "em": 0,
+              "texto": [
+                "3 MINUTOS,",
+                "NÃO 4"
+              ],
+              "y": 440,
+              "cor": "amarelo",
+              "tam": 116
+            }
+          ],
+          "elenco": [
+            {
+              "quem": "ze",
+              "x": 540,
+              "y": 2400,
+              "escala": 0.95,
+              "olha": 0.1,
+              "pose": "parado",
+              "humor": "neutro",
+              "acoes": [
+                {
+                  "em": 5.1,
+                  "humor": "surpreso"
+                },
+                {
+                  "em": 8.7,
+                  "humor": "feliz"
+                },
+                {
+                  "em": 12.2,
+                  "pose": "comemora",
+                  "humor": "rindo",
+                  "pulo": 60
+                }
+              ]
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "chapa",
+              "modo": "assa",
+              "em": 1.6,
+              "seg": 3,
+              "x": 540,
+              "y": 970
+            }
+          ],
+          "sons": [
+            {
+              "em": 0.05,
+              "som": "impacto"
+            },
+            {
+              "em": 1.6,
+              "som": "whoosh"
+            },
+            {
+              "em": 5.15,
+              "som": "whoosh"
+            },
+            {
+              "em": 8.7,
+              "som": "whoosh"
+            },
+            {
+              "em": 12.25,
+              "som": "sino"
+            }
+          ],
+          "opcoes": {
+            "cor": "azulEscuro"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "planos": [
+        {
+          "fundo": "cor",
+          "minimo": 15,
+          "camera": [
+            {
+              "em": 0,
+              "x": 540,
+              "y": 960,
+              "z": 1
+            }
+          ],
+          "letreiros": [
+            {
+              "em": 0,
+              "texto": "O TRUQUE",
+              "y": 440,
+              "cor": "amarelo",
+              "tam": 130
+            }
+          ],
+          "elenco": [
+            {
+              "quem": "ze",
+              "x": 300,
+              "y": 1800,
+              "escala": 0.8,
+              "olha": 0.5,
+              "pose": "parado",
+              "humor": "neutro",
+              "acoes": [
+                {
+                  "em": 1.2,
+                  "humor": "cansado",
+                  "pose": "barriga"
+                },
+                {
+                  "em": 5,
+                  "pose": "comemora",
+                  "humor": "rindo",
+                  "pulo": 40
+                },
+                {
+                  "em": 8,
+                  "pose": "apontar-cima",
+                  "humor": "feliz"
+                }
+              ]
+            },
+            {
+              "quem": "leo",
+              "x": 800,
+              "y": 1800,
+              "escala": 0.8,
+              "olha": -0.5,
+              "pose": "mao-na-cabeca",
+              "humor": "duvida",
+              "acoes": [
+                {
+                  "em": 5,
+                  "pose": "cintura",
+                  "humor": "surpreso"
+                },
+                {
+                  "em": 8,
+                  "pose": "acenar",
+                  "humor": "feliz"
+                }
+              ]
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "chapa",
+              "camada": "tela",
+              "modo": "grade",
+              "x": 540,
+              "y": 640,
+              "vao": 320,
+              "linhas": [
+                {
+                  "em": 0.8,
+                  "rotulo": "A e B, depois o C",
+                  "total": "4",
+                  "lugares": [
+                    [
+                      "A1",
+                      "A2",
+                      "C1",
+                      "C2"
+                    ],
+                    [
+                      "B1",
+                      "B2",
+                      null,
+                      null
+                    ]
+                  ]
+                },
+                {
+                  "em": 4.2,
+                  "rotulo": "sem lugar vazio",
+                  "total": "3",
+                  "vence": true,
+                  "lugares": [
+                    [
+                      "A1",
+                      "A2",
+                      "B2"
+                    ],
+                    [
+                      "B1",
+                      "C1",
+                      "C2"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 6.8,
+              "texto": "São 6 lados, e cabem 2 por minuto:\n*6 ÷ 2 = 3*. Chapa sempre cheia!",
+              "y": 1570,
+              "tam": 44,
+              "larg": 860,
+              "ate": 10.4
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 10.6,
+              "texto": "Na Pesquisa Operacional, isso é *programação de tarefas*.",
+              "y": 1570,
+              "tam": 44,
+              "larg": 860
+            }
+          ],
+          "sons": [
+            {
+              "em": 0.05,
+              "som": "impacto"
+            },
+            {
+              "em": 0.8,
+              "som": "pop"
+            },
+            {
+              "em": 4.2,
+              "som": "pop"
+            },
+            {
+              "em": 5.9,
+              "som": "sino"
+            },
+            {
+              "em": 6.8,
+              "som": "pop"
+            },
+            {
+              "em": 10.6,
+              "som": "pop"
+            }
+          ],
+          "opcoes": {
+            "cor": "azulEscuro"
+          }
+        }
+      ]
+    }
+  ]
+}
