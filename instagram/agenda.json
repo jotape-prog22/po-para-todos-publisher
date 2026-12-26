@@ -1041,11 +1041,17 @@
       "formato": "post",
       "quando": "2026-12-26T12:00:00-03:00",
       "aprovado": true,
-      "estado": "agendado",
-      "feitos": [],
-      "tentativas": 0,
+      "estado": "publicado",
+      "feitos": [
+        "post",
+        "story-aviso"
+      ],
+      "tentativas": 1,
       "ajuste": null,
-      "resultado": null,
+      "resultado": {
+        "url": "https://www.instagram.com/p/Dhapr9Zm_r_/",
+        "media_id": "18104306438553827"
+      },
       "erro": null
     },
     {
