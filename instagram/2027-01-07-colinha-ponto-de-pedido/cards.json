@@ -1,0 +1,280 @@
+{
+  "tipo": "colinha",
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": [
+        "QUANDO",
+        "COMPRAR",
+        "DE NOVO"
+      ],
+      "tam": 128,
+      "fundo": "cozinha",
+      "opcoes": {
+        "panelas": false,
+        "hora": 7.2
+      },
+      "camera": {
+        "x": 470,
+        "y": 900,
+        "z": 1.1
+      },
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 500,
+          "y": 1500,
+          "escala": 1.25,
+          "pose": "mao-na-cabeca",
+          "humor": "surpreso",
+          "olha": -0.7
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "pote",
+          "camada": "frente",
+          "x": 175,
+          "y": 1258,
+          "w": 230,
+          "h": 280,
+          "nivel": 0.02,
+          "rotulo": "CAFÉ",
+          "tampa": false
+        }
+      ],
+      "selo": {
+        "x": 890,
+        "y": 1060
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Quanto você gasta por dia?",
+      "texto": "Serve para tudo o que acaba em casa.",
+      "cor": "azulEscuro",
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 180,
+          "y": 1570,
+          "escala": 0.96,
+          "pose": "apontar-cima",
+          "humor": "feliz",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "ponto-de-pedido",
+          "modo": "gasto",
+          "y": 255
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Quantos dias até chegar?",
+      "texto": "Do dia em que você pede até abrir o pacote.",
+      "cor": "roxo",
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 180,
+          "y": 1570,
+          "escala": 0.96,
+          "pose": "cintura",
+          "humor": "esperto",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "ponto-de-pedido",
+          "modo": "dias",
+          "y": 255
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Multiplique os dois",
+      "texto": "É o que você vai gastar enquanto espera.",
+      "cor": "azulEscuro",
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 180,
+          "y": 1570,
+          "escala": 0.96,
+          "pose": "apontar-cima",
+          "humor": "feliz",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "ponto-de-pedido",
+          "modo": "multiplica",
+          "y": 255
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Some uma folga",
+      "texto": "Para o caminhão que atrasa e a visita que chega.",
+      "cor": "roxo",
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 180,
+          "y": 1570,
+          "escala": 0.96,
+          "pose": "ombros",
+          "humor": "duvida",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "ponto-de-pedido",
+          "modo": "folga",
+          "y": 255
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Marque o risco no pote",
+      "texto": "Chegou no risco, comprou. Acabou o susto!",
+      "cor": "azulEscuro",
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 180,
+          "y": 1570,
+          "escala": 0.96,
+          "pose": "comemora",
+          "humor": "rindo",
+          "olha": 0.6
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "ponto-de-pedido",
+          "modo": "risco",
+          "y": 245
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "QUANDO COMPRAR DE NOVO",
+      "conceito": "ponto de pedido",
+      "cor": "azulEscuro",
+      "tabela": {
+        "colunas": [
+          "o quê",
+          "por dia",
+          "dias",
+          "folga",
+          "compre com"
+        ],
+        "larguras": [
+          250,
+          170,
+          120,
+          170,
+          210
+        ],
+        "alt": 94,
+        "linhas": [
+          [
+            "café",
+            "100 g",
+            "3",
+            "100 g",
+            "400 g"
+          ],
+          [
+            "ração",
+            "200 g",
+            "2",
+            "200 g",
+            "600 g"
+          ],
+          [
+            "fraldas",
+            "6",
+            "2",
+            "4",
+            "16"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 850,
+          "y": 1500,
+          "escala": 0.8,
+          "pose": "apontar",
+          "humor": "feliz",
+          "olha": -0.6
+        }
+      ],
+      "objetos": [],
+      "recuo": 36,
+      "nota": "*compre com* = por dia × dias + folga. Complete com o que acaba aí!",
+      "nota_larg": 600
+    }
+  ],
+  "aviso": {
+    "camera": {
+      "x": 500,
+      "y": 880
+    }
+  }
+}

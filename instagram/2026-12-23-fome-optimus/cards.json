@@ -1,0 +1,11 @@
+{
+  "tipo": "curiosidade",
+  "cards": [
+    {
+      "tipo": "curiosidade",
+      "titulo": "CESTA OTIMIZADA POUPOU US$ 25 MILHÕES À ONU",
+      "texto": "A ONU usa um modelo de otimização para montar a ajuda alimentar. Ele decide o que comprar, de onde e por onde levar. No Iraque, a nova cesta custou 12% menos e perdeu só 3 das 1.844 quilocalorias por dia.",
+      "fonte": "Peters et al., INFORMS J. on Optimization, 2021"
+    }
+  ]
+}

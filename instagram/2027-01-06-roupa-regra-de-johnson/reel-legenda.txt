@@ -1,0 +1,15 @@
+A Bia tem três máquinas de roupa e um domingo só. Dá para ganhar uma hora sem lavar mais rápido?
+
+Dá: basta trocar a ordem. Com o uniforme primeiro, a secadora fica parada, esperando a primeira lavagem acabar. Com a toalha primeiro, ela começa a trabalhar cedo e o resto vai lavando enquanto isso.
+
+Os números do vídeo são um exemplo, com uma lavadora e uma secadora: o uniforme lava em 60 minutos e seca em 20, as camisetas levam 40 e 40, e as toalhas lavam em 20 e secam em 60. A ordem uniforme, camisetas e toalhas leva 3h20. A ordem contrária leva 2h20, a menor entre as seis possíveis.
+
+É a regra de Johnson, publicada em 1954: quem passa rápido pela primeira máquina vai primeiro, e quem passa rápido pela segunda fica por último. Ela vale para qualquer fila de tarefas que passa por duas máquinas, sempre na mesma sequência.
+
+📲 Manda pra quem precisa ver isso · mais Pesquisa Operacional no canal, link na bio.
+
+🎙️ Personagens desenhados e vozes geradas por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #RegraDeJohnson #Sequenciamento #Produtividade #Otimização #UNIRIO

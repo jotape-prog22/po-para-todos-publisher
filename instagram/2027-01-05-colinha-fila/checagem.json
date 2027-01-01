@@ -1,0 +1,41 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "card 2",
+      "texto": "20 na frente ÷ 2 por minuto = 10 min de espera.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Simulado em Python: de 2 em 2, a fila de 20 acaba em 10 min. Vale com o ritmo médio estável; o resumo diz isso."
+    },
+    {
+      "onde": "cards 2 e 5",
+      "texto": "Pessoas na frente ÷ atendidas por minuto dá a espera.",
+      "tipo": "fonte",
+      "fonte": "https://www.ic.unicamp.br/~nfonseca/MO648/doc/Little%27s%20Law-Published.pdf",
+      "resultado": "confirmada",
+      "como": "Li o capítulo de Little e Graves: 'under steady state conditions, the average number of items in a queuing system equals the average rate at which items arrive multiplied by the average time'. Com L e a taxa, a espera é a divisão."
+    },
+    {
+      "onde": "card 3",
+      "texto": "Chegam 3 e saem 2: +1 por minuto, +60 em 1 hora.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "3 - 2 = 1 por minuto; somado minuto a minuto em Python por 60 minutos: 60. É a média, se o ritmo não mudar."
+    },
+    {
+      "onde": "card 4",
+      "texto": "3 por minuto × 2 min cada um = 6 caixas ocupados.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "3 chegadas/min × 2 min = 6 atendimentos ao mesmo tempo. Por outro caminho: um caixa atende 0,5 por minuto, e 3 ÷ 0,5 = 6."
+    },
+    {
+      "onde": "cards 4 e 5",
+      "texto": "Com seis no limite, abra pelo menos sete.",
+      "tipo": "fonte",
+      "fonte": "https://serveng.technion.ac.il/files/Lectures/MultiServer.pdf",
+      "resultado": "confirmada",
+      "como": "Li os slides da Technion (Mandelbaum): 'Offered load λ/µ' é o 'average number of busy servers', e 'Assume ρ < 1 for stability', ou seja, caixas > 6. Pela fórmula de Erlang C, em Python, com 7 caixas a espera média fica em 1,2 min; com 6 ela não para de crescer."
+    }
+  ]
+}

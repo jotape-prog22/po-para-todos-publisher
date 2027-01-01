@@ -1,0 +1,157 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "plano 1",
+      "texto": "A pilha da feira (base quadrada, cada laranja no vão de quatro) é o empilhamento de Kepler.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "A Wikipedia mostra balas de canhão empilhadas em pirâmide de base triangular e retangular e diz que as duas são a rede cúbica de face centrada (FCC). Hales diz que o ensaio de Kepler descreve exatamente esse empilhamento.",
+      "fonte": "https://en.wikipedia.org/wiki/Close-packing_of_equal_spheres"
+    },
+    {
+      "onde": "plano 1",
+      "texto": "A pilha perfeita.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Título da tela. 'Perfeita' no sentido do teorema: nenhum empilhamento de bolas iguais ocupa mais espaço que a FCC ('no packing of congruent balls in Euclidean three-space has density greater than that of the face-centered cubic packing').",
+      "fonte": "https://arxiv.org/pdf/1501.02155"
+    },
+    {
+      "onde": "plano 1",
+      "texto": "Quase 400 anos: de 1611 a 1998.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "1998 − 1611 = 387 anos. Datas em Hales (1611, ensaio de Kepler) e no artigo da prova formal, que abre com 'established by Ferguson and Hales in 1998'."
+    },
+    {
+      "onde": "plano 2",
+      "texto": "Laranjas jogadas na caixa e chacoalhadas enchem uns 64% do espaço.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li: 'for spheres it is 0.64' para o empacotamento aleatório mais apertado (faixa de 0,625 a 0,641 na tabela). Só despejar, sem chacoalhar, dá menos (0,59 a 0,60); por isso o vídeo mostra a caixa chacoalhando e a narração diz 'uns'. Vale para volume grande: numa caixa pequena a parede desperdiça espaço (dito na legenda).",
+      "fonte": "https://en.wikipedia.org/wiki/Random_close_pack"
+    },
+    {
+      "onde": "plano 2",
+      "texto": "Imagem do corte: 64% de laranja.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "A pilha solta da imagem é simulação física (Bullet) com 271 esferas. O corte mostrado foi escolhido na altura em que a janela central tem 64,2% de laranja, medida ponto a ponto. A média de todos os cortes dessa caixa dá 60%, abaixo de 64% porque a simulação não chega ao aperto máximo. A imagem ilustra o número da fonte, não o prova."
+    },
+    {
+      "onde": "plano 3",
+      "texto": "Na pilha da feira, 74% do espaço é laranja.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Conta: numa célula FCC de lado 2√2 cabem 4 esferas de raio 1: 4·(4π/3)/(2√2)³ = π/√18 = 0,7405. Confere com Hales ('π/√18, or about 0.74048'). Por outro caminho, o corte da imagem (grade 2×2 cortada 0,24 acima do centro) tem π(1−0,24²)/4 = 74,0% de laranja."
+    },
+    {
+      "onde": "plano 3",
+      "texto": "Cada laranja senta no vão das outras.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "É a construção da FCC em camadas: cada esfera da camada de cima encosta em quatro da camada quadrada de baixo. A imagem usa essas coordenadas exatas (camadas a √2 raios).",
+      "fonte": "https://en.wikipedia.org/wiki/Close-packing_of_equal_spheres"
+    },
+    {
+      "onde": "plano 4",
+      "texto": "Kepler apostou: é o máximo (1611).",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Hales cita o ensaio de 1611: o empilhamento 'will be the tightest possible, so that in no other arrangement could more pellets be stuffed into the same container', e diz que essa afirmação virou a conjectura de Kepler. 'Apostou' resume que ele afirmou sem provar.",
+      "fonte": "https://arxiv.org/pdf/math/9811071"
+    },
+    {
+      "onde": "plano 4",
+      "texto": "Há infinitos jeitos de empilhar.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "O artigo da prova formal fala em reduzir 'infinite packings' a um número finito de casos. Posições de esferas variam de forma contínua, então os arranjos são infinitos.",
+      "fonte": "https://arxiv.org/pdf/1501.02155"
+    },
+    {
+      "onde": "plano 5",
+      "texto": "Em 1998, Thomas Hales reduziu o infinito a milhares de casos (cerca de 5 mil).",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Hales: 'There are about 5000 cases that arise'. A prova formal: 'reduces infinite packings that are potential counterexamples […] to finite packings' e 'The truth of the Kepler conjecture was established by Ferguson and Hales in 1998'. O vídeo cita só Hales; Samuel Ferguson está na legenda.",
+      "fonte": "https://arxiv.org/pdf/math/9811071"
+    },
+    {
+      "onde": "plano 5",
+      "texto": "A folha de casos na imagem tem cerca de 5 mil montinhos.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "48 × 108 = 5.184 montinhos, contados no script. São arranjos sorteados, ilustrativos; não são os casos da prova."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Hales usou programação linear.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Hales lista entre as técnicas 'Linear programming bounds': os problemas não lineares são trocados por problemas lineares que os limitam, 'solved by linear programming methods by computer'.",
+      "fonte": "https://arxiv.org/pdf/math/9811071"
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Programação linear: achar o máximo sem furar nenhum limite.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Definição: otimizar uma função linear sujeita a restrições lineares. A frase omite que objetivo e limites são lineares (retos); a imagem mostra isso, com limites planos e o ótimo num vértice. Na prova, o uso é achar um teto para cada caso suspeito.",
+      "fonte": "https://en.wikipedia.org/wiki/Linear_programming"
+    },
+    {
+      "onde": "plano 6",
+      "texto": "A bolinha verde para no ponto mais alto permitido.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "O script resolve o problema de verdade: maximizar a altura com 6 limites planos, listando todos os vértices viáveis. O caminho sobe por uma aresta, como no simplex, e termina no vértice de maior altura (o script falha se não for)."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "Quase cem mil contas (problemas de programação linear).",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Hales: 'Nearly 100000 such problems enter into the proof', cada um com 100 a 200 variáveis e 1.000 a 2.000 restrições. Na prova formal de 2014 o número é outro (43.078), mas a narração fala da prova de 1998.",
+      "fonte": "https://arxiv.org/pdf/math/9811071"
+    },
+    {
+      "onde": "plano 6",
+      "texto": "O campo de laranjas cortadas mostra quase 100 mil peças.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "316 × 316 = 99.856 peças, contadas no script."
+    },
+    {
+      "onde": "plano 7",
+      "texto": "Os revisores deram 99% de certeza.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li no Plus (Universidade de Cambridge): Gábor Fejes Tóth, chefe dos revisores, disse estar '99% certain of the correctness of the proof', sem conseguir certificá-la por completo. A Wikipedia diz o mesmo. É uma frase dos revisores, não uma probabilidade calculada.",
+      "fonte": "https://plus.maths.org/content/welcome-maths-lab"
+    },
+    {
+      "onde": "plano 7",
+      "texto": "Em 2014, o computador conferiu cada passo.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Wikipedia: fim do projeto Flyspeck anunciado em 10/08/2014. O artigo da prova formal confirma verificações em julho e agosto de 2014, com os assistentes HOL Light e Isabelle, e se declara o relato oficial do projeto concluído. Publicado em 2017 (Forum of Mathematics, Pi, vol. 5).",
+      "fonte": "https://en.wikipedia.org/wiki/Kepler_conjecture"
+    },
+    {
+      "onde": "plano 7",
+      "texto": "99 laranjas e um lugar vazio; depois, 100.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Grade de 10 × 10 com uma vaga: 99%."
+    },
+    {
+      "onde": "plano 8",
+      "texto": "Deu feirante: a pilha da feira é a melhor.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "O teorema: nenhum empilhamento de esferas iguais tem densidade maior que a da FCC. 'Melhor' quer dizer que ninguém ganha; há outros arranjos que empatam (empilhamento hexagonal). Laranja de verdade não é esfera perfeita.",
+      "fonte": "https://arxiv.org/pdf/1501.02155"
+    }
+  ]
+}

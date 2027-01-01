@@ -1,0 +1,52 @@
+{
+ "pilha": {
+  "quadros": 200,
+  "inicio": 6,
+  "toque": 16,
+  "assim": 52,
+  "quase": 108,
+  "provar": 160
+ },
+ "solta": {
+  "quadros": 150,
+  "enchem": 57,
+  "sessenta": 78
+ },
+ "vao": {
+  "quadros": 160,
+  "senta": 60,
+  "outras": 94,
+  "setenta": 120
+ },
+ "infinito": {
+  "quadros": 156,
+  "maximo": 45,
+  "infinitos": 82
+ },
+ "casos": {
+  "quadros": 160,
+  "reduziu": 66,
+  "milhares": 112
+ },
+ "limites": {
+  "quadros": 200,
+  "programacao": 11,
+  "achar": 56,
+  "maximo": 74,
+  "furar": 92,
+  "quase": 138
+ },
+ "certeza": {
+  "quadros": 216,
+  "noventa": 38,
+  "certeza": 88,
+  "computador": 138,
+  "passo": 186
+ },
+ "fim": {
+  "quadros": 190,
+  "feirante": 14,
+  "puxa": 66,
+  "baixo": 98
+ }
+}

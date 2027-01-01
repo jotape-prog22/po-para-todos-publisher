@@ -1,0 +1,51 @@
+{
+  "tipo": "artigo",
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "SCHEDULING THE BRAZILIAN SOCCER TOURNAMENT: SOLUTION APPROACH AND PRACTICE",
+      "autores": "Celso C. Ribeiro, Sebastián Urrutia",
+      "onde": "Interfaces, 2012"
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "A decisão",
+      "texto": "O Brasileirão tem 20 times e 38 rodadas. A CBF precisa decidir em que rodada cada jogo acontece e quem joga em casa. O segundo turno repete a ordem do primeiro, com o mando de campo trocado. Então basta montar as 19 rodadas do primeiro turno."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "As regras",
+      "texto": "Cada exigência vira uma restrição. A CBF forma duplas de times, como Flamengo e Vasco em 2010, que nunca jogam em casa na mesma rodada. Há no máximo um clássico por cidade em cada rodada, por segurança. E nenhum time faz dois clássicos seguidos."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "As quebras",
+      "texto": "Quebra é jogar duas vezes seguidas em casa, ou duas fora. Zerar as quebras é impossível: só 2 sequências não têm nenhuma, e cada um dos 20 times precisa da sua. O mínimo, com as regras da CBF, são duas por time em cada turno: uma em casa e uma fora."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "O modelo",
+      "texto": "É programação inteira, com variáveis de sim ou não. Uma diz se o time A recebe o time B na rodada 7; outra, qual sequência de casa e fora cada dupla segue. O objetivo é pôr o máximo de clássicos em rodadas que caem no fim de semana nos dois turnos."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Dividir para resolver",
+      "texto": "Inteiro, o modelo não foi resolvido nem em um dia de computador. Os autores o dividiram em três fases: listar as 84 sequências de casa e fora permitidas, sortear as de cada dupla e só então otimizar os jogos. Assim, leva poucos minutos."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Contra a tabela manual",
+      "texto": "No teste com 2005 e 2006, as tabelas oficiais tinham 156 e 172 quebras e violavam exigências. As do modelo cumpriam todas. Nelas, a TV aberta podia passar os 56 jogos mais atraentes; nas oficiais, só 43 e 47."
+    },
+    {
+      "tipo": "ideia",
+      "titulo": "Na prática",
+      "texto": "O sistema fez a tabela oficial das Séries A e B em 2009 e foi usado de novo em 2010 e 2011. Ele não dá uma resposta só: gera várias tabelas, e a CBF, os patrocinadores e as autoridades de segurança avaliam, pedem ajustes e escolhem."
+    },
+    {
+      "tipo": "fim",
+      "texto": "RIBEIRO, C. C.; URRUTIA, S. Scheduling the Brazilian Soccer Tournament: Solution Approach and Practice. Interfaces, v. 42, n. 3, p. 260-272, 2012.",
+      "link": "doi.org/10.1287/inte.1110.0566"
+    }
+  ]
+}

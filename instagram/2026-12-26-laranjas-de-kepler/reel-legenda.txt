@@ -1,0 +1,19 @@
+O feirante já sabia. A matemática levou 387 anos pra provar.
+
+Qual é o jeito mais apertado de empilhar laranjas? Em 1611, Johannes Kepler afirmou que era a pilha da feira, com cada laranja sentada no vão das de baixo. Ela ocupa cerca de 74% do espaço. Laranjas jogadas numa caixa e chacoalhadas ficam perto de 64%.
+
+Provar foi o difícil, porque há infinitos arranjos possíveis. Em 1998, Thomas Hales, com o aluno Samuel Ferguson, reduziu o problema a cerca de 5 mil casos e usou programação linear, uma ferramenta da Pesquisa Operacional que acha o melhor valor possível respeitando uma lista de limites. Foram quase 100 mil problemas desses no computador.
+
+Os revisores disseram ter 99% de certeza, mas não conseguiram conferir todas as contas. Hales então liderou uma prova formal, em que o computador confere cada passo da lógica. Ela foi concluída em 2014 e publicada em 2017.
+
+Os percentuais valem para pilhas bem grandes. Numa caixa pequena, as paredes desperdiçam espaço.
+
+Fontes: T. Hales, An overview of the Kepler conjecture (arXiv math/9811071); Hales e outros, A formal proof of the Kepler conjecture (Forum of Mathematics, Pi, 2017).
+
+📲 Manda pra quem precisa ver isso · mais Pesquisa Operacional no canal, link na bio.
+
+🎙️ Narração com voz gerada por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #ConjecturaDeKepler #ProgramacaoLinear #Matematica #Laranja #Otimização #UNIRIO

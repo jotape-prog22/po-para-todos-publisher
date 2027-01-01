@@ -1,0 +1,15 @@
+Três pessoas, um carro só, R$ 36. Dividir em partes iguais é justo com quem desce primeiro?
+
+Nem sempre. No vídeo, a Bia pagaria R$ 12 indo sozinha e R$ 12 dividindo por igual: ela não economiza nada. A saída é dividir por trecho. Em cada pedaço do caminho, só paga quem ainda está no carro.
+
+Os números são um exemplo: três casas no mesmo caminho e R$ 12 por trecho. A Bia paga R$ 4, a Dona Cida paga R$ 10 e o Seu Zé paga R$ 22. A soma continua em R$ 36, e cada um gasta menos do que gastaria sozinho.
+
+Essa divisão coincide com o valor de Shapley, da teoria dos jogos. Em 1977, Littlechild e Thompson aplicaram a mesma ideia a um estudo das tarifas de pista do aeroporto de Birmingham: o avião grande precisa de uma pista que o pequeno não usa inteira.
+
+📲 Manda pra quem precisa ver isso · mais Pesquisa Operacional no canal, link na bio.
+
+🎙️ Personagens desenhados e vozes geradas por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #ValorDeShapley #TeoriaDosJogos #RacharConta #Otimização #UNIRIO

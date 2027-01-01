@@ -1,0 +1,209 @@
+{
+  "tipo": "colinha",
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": [
+        "O JANTAR",
+        "SEM ATRASO",
+        "EM 4 PASSOS"
+      ],
+      "tam": 116,
+      "fundo": "cozinha",
+      "opcoes": {
+        "entardecer": true,
+        "panelas": false,
+        "hora": 17.16,
+        "relogio": false
+      },
+      "camera": {
+        "x": 470,
+        "y": 900,
+        "z": 1.1
+      },
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 430,
+          "y": 1500,
+          "escala": 1.25,
+          "pose": "comemora",
+          "humor": "rindo",
+          "olha": 0.3
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "ceia",
+          "modo": "peru",
+          "camada": "frente",
+          "x": 440,
+          "y": 1262,
+          "escala": 1.05,
+          "vapor": false
+        }
+      ],
+      "selo": {
+        "x": 890,
+        "y": 1060
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Liste tudo",
+      "texto": "Cada tarefa, e quanto tempo ela leva.",
+      "cor": "azulEscuro",
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 180,
+          "y": 1570,
+          "pose": "apontar-cima",
+          "humor": "feliz",
+          "olha": 0.6,
+          "escala": 0.96
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "ceia",
+          "modo": "lista",
+          "y": 250
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Marque o que depende do quê",
+      "texto": "O peru só assa depois de temperado.",
+      "cor": "roxo",
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 180,
+          "y": 1570,
+          "pose": "cintura",
+          "humor": "esperto",
+          "olha": 0.6,
+          "escala": 0.96
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "ceia",
+          "modo": "depende",
+          "y": 270
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Some cada sequência",
+      "texto": "A mais longa manda na hora do jantar!",
+      "cor": "azulEscuro",
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 180,
+          "y": 1570,
+          "pose": "apontar-cima",
+          "humor": "surpreso",
+          "olha": 0.6,
+          "escala": 0.96
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "ceia",
+          "modo": "soma",
+          "y": 290
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "passo",
+      "titulo": "Comece por ela",
+      "texto": "O resto se encaixa na folga. Jantar às 21h!",
+      "cor": "roxo",
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 180,
+          "y": 1570,
+          "pose": "comemora",
+          "humor": "rindo",
+          "olha": 0.4,
+          "escala": 0.96
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "ceia",
+          "modo": "relogio",
+          "y": 280
+        }
+      ],
+      "balao": {
+        "x": 680,
+        "y": 1080
+      }
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "O JANTAR SEM ATRASO",
+      "cor": "azulEscuro",
+      "itens": [
+        {
+          "titulo": "Liste tudo",
+          "texto": "e quanto tempo cada coisa leva"
+        },
+        {
+          "titulo": "Marque o que depende",
+          "texto": "o peru só assa *depois* de temperado"
+        },
+        {
+          "titulo": "Some cada sequência",
+          "texto": "peru: 30 + 180 + 20 = *230 min*"
+        },
+        {
+          "titulo": "Comece pela mais longa",
+          "texto": "jantar às 21h, peru às *17h10*"
+        }
+      ],
+      "pergunta": "Qual é o seu peru?",
+      "pergunta_larg": 560,
+      "elenco": [
+        {
+          "quem": "cida",
+          "x": 840,
+          "y": 1590,
+          "escala": 1.05,
+          "pose": "apontar",
+          "humor": "esperto",
+          "olha": -0.7
+        }
+      ],
+      "objetos": [],
+      "larg": 820,
+      "conceito": "caminho crítico"
+    }
+  ],
+  "aviso": {
+    "camera": {
+      "x": 470,
+      "y": 880
+    }
+  }
+}

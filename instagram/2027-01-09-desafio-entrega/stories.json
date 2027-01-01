@@ -1,0 +1,319 @@
+{
+  "tipo": "stories",
+  "publicacao": "api",
+  "stories": [
+    {
+      "tipo": "historia",
+      "planos": [
+        {
+          "fundo": "cor",
+          "minimo": 14,
+          "camera": [
+            {
+              "em": 0,
+              "x": 540,
+              "y": 960,
+              "z": 1
+            }
+          ],
+          "letreiros": [
+            {
+              "em": 0,
+              "texto": [
+                "A ENTREGA",
+                "DO SEU ZÉ"
+              ],
+              "y": 436,
+              "cor": "amarelo",
+              "tam": 108
+            }
+          ],
+          "elenco": [],
+          "objetos": [
+            {
+              "tipo": "mapa-entrega",
+              "modo": "mapa",
+              "x": 540,
+              "y": 1076,
+              "distancias": {
+                "em": 4.4
+              },
+              "escala": 0.92
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 1,
+              "texto": "Pão em *três casas*, e de volta à padaria",
+              "y": 604,
+              "tam": 42,
+              "larg": 940
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 4.2,
+              "texto": "os números são *quarteirões*",
+              "y": 1458,
+              "tam": 42
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 8.6,
+              "texto": "Qual é o caminho mais curto?",
+              "y": 1572,
+              "tam": 52,
+              "larg": 800,
+              "cor": "vermelho",
+              "letra": "branco"
+            }
+          ],
+          "sons": [
+            {
+              "em": 0.05,
+              "som": "impacto"
+            },
+            {
+              "em": 1,
+              "som": "tick"
+            },
+            {
+              "em": 4.4,
+              "som": "pop"
+            },
+            {
+              "em": 8.6,
+              "som": "sino"
+            }
+          ],
+          "opcoes": {
+            "cor": "azulEscuro"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "planos": [
+        {
+          "fundo": "cor",
+          "minimo": 14.5,
+          "camera": [
+            {
+              "em": 0,
+              "x": 540,
+              "y": 960,
+              "z": 1
+            }
+          ],
+          "letreiros": [
+            {
+              "em": 0,
+              "texto": "12 QUARTEIRÕES",
+              "y": 392,
+              "cor": "amarelo",
+              "tam": 102
+            }
+          ],
+          "elenco": [],
+          "objetos": [
+            {
+              "tipo": "mapa-entrega",
+              "modo": "mapa",
+              "x": 540,
+              "y": 866,
+              "escala": 0.94,
+              "rota": {
+                "em": 1.4,
+                "ordem": [
+                  "bia",
+                  "cida",
+                  "leo"
+                ],
+                "seg": 1.6
+              }
+            },
+            {
+              "tipo": "mapa-entrega",
+              "modo": "voltas",
+              "x": 540,
+              "y": 1478,
+              "marcos": [
+                8.4,
+                9.3,
+                10.2
+              ],
+              "escala": 0.9
+            }
+          ],
+          "sons": [
+            {
+              "em": 0.05,
+              "som": "impacto"
+            },
+            {
+              "em": 1.4,
+              "som": "whoosh"
+            },
+            {
+              "em": 3,
+              "som": "pop"
+            },
+            {
+              "em": 4.6,
+              "som": "pop"
+            },
+            {
+              "em": 6.2,
+              "som": "pop"
+            },
+            {
+              "em": 7.8,
+              "som": "sino"
+            },
+            {
+              "em": 8.4,
+              "som": "tick"
+            },
+            {
+              "em": 9.3,
+              "som": "tick"
+            },
+            {
+              "em": 10.2,
+              "som": "tick"
+            }
+          ],
+          "opcoes": {
+            "cor": "azulEscuro"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "planos": [
+        {
+          "fundo": "cor",
+          "minimo": 15,
+          "camera": [
+            {
+              "em": 0,
+              "x": 540,
+              "y": 960,
+              "z": 1
+            }
+          ],
+          "letreiros": [
+            {
+              "em": 0,
+              "texto": [
+                "E COM",
+                "10 CASAS?"
+              ],
+              "y": 440,
+              "cor": "amarelo",
+              "tam": 116
+            }
+          ],
+          "elenco": [
+            {
+              "quem": "ze",
+              "x": 540,
+              "y": 1840,
+              "escala": 0.85,
+              "olha": 0.2,
+              "pose": "parado",
+              "humor": "feliz",
+              "acoes": [
+                {
+                  "em": 2.4,
+                  "pose": "barriga",
+                  "humor": "duvida"
+                },
+                {
+                  "em": 4.4,
+                  "pose": "mao-na-cabeca",
+                  "humor": "surpreso",
+                  "pulo": 40
+                },
+                {
+                  "em": 10.2,
+                  "pose": "ombros",
+                  "humor": "cansado"
+                }
+              ]
+            }
+          ],
+          "objetos": [
+            {
+              "tipo": "mapa-entrega",
+              "camada": "tela",
+              "modo": "conta",
+              "x": 540,
+              "y": 680,
+              "marcos": [
+                0.9,
+                2.4,
+                4
+              ]
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 6.8,
+              "texto": "Na mão, testar uma por uma\n*não dá*. É preciso um método.",
+              "y": 1570,
+              "tam": 46,
+              "larg": 860,
+              "ate": 10.2
+            },
+            {
+              "tipo": "caixa-texto",
+              "camada": "tela",
+              "em": 10.4,
+              "texto": "Na Pesquisa Operacional, é o *problema do caixeiro viajante*.",
+              "y": 1570,
+              "tam": 46,
+              "larg": 860
+            }
+          ],
+          "sons": [
+            {
+              "em": 0.05,
+              "som": "impacto"
+            },
+            {
+              "em": 0.9,
+              "som": "pop"
+            },
+            {
+              "em": 2.4,
+              "som": "pop"
+            },
+            {
+              "em": 4,
+              "som": "digitar"
+            },
+            {
+              "em": 5.8,
+              "som": "sino"
+            },
+            {
+              "em": 6.8,
+              "som": "pop"
+            },
+            {
+              "em": 10.4,
+              "som": "pop"
+            }
+          ],
+          "opcoes": {
+            "cor": "azulEscuro"
+          }
+        }
+      ]
+    }
+  ]
+}

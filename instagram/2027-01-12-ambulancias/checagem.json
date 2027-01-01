@@ -1,0 +1,90 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "card 2",
+      "texto": "Em 1998, 10 ambulâncias para urgências em Campinas (8 básicas e 2 avançadas, UTIs móveis), todas na mesma base no centro quando livres; a pergunta é reposicioná-las sem comprar.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/bMBZ8TRYy36bS55zCPMxpcG/?lang=pt",
+      "resultado": "confirmada",
+      "como": "Li o texto completo no SciELO (HTML e PDF, 33 p.). Seção 2.1: 'No ano de 1998 ... dez ambulâncias eram dedicadas, de fato, às operações de urgência (dois VSA's e oito VSB's)'; VSA's 'também denominados UTI's móveis'; 'Todos os veículos, quando disponíveis, permaneciam centralizados na base operacional'. Seção 3.5: base 'na região Central'. Seção 4: 'uma reconfiguração da estrutura já existente ... sem exigir que sejam feitos grandes investimentos'."
+    },
+    {
+      "onde": "card 3",
+      "texto": "Pico das 10h às 14h; cerca de 5 chamados por hora; atendimento de pouco mais de uma hora; chegadas ao acaso.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/bMBZ8TRYy36bS55zCPMxpcG/?lang=pt",
+      "resultado": "confirmada",
+      "como": "Seção 2.2: intervalo de pico 'inicia-se às 10 e termina às 14 horas'. Tabela 4: total de 5,4054 chamados/hora. Seção 3.1: 'o tempo médio de atendimento ... é de 63 minutos para chamados atendidos por VSA's e de 66 minutos para ... VSB's', do preparo à volta à base; chegadas segundo processo de Poisson, hipótese não rejeitada pelo teste de Kolmogorov-Smirnov."
+    },
+    {
+      "onde": "card 3",
+      "texto": "Cerca de 5 chamados por hora no pico.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "209 chamados em 10 dias × 4 horas = 5,2 por hora; a Tabela 4 dá 5,4 pela média dos intervalos. As duas contas arredondam para 5."
+    },
+    {
+      "onde": "card 4",
+      "texto": "Cada ambulância livre (0) ou ocupada (1); 1.024 combinações; 1.024 equações lineares; o nome vem dos vértices de um hipercubo.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/bMBZ8TRYy36bS55zCPMxpcG/?lang=pt",
+      "resultado": "confirmada",
+      "como": "Seção 3: 'Cada servidor pode estar livre (0) ou ocupado (1)'; 'pelo conjunto de vértices de um hipercubo'. Seção 3.2: 'existem 2^10 = 1024 estados possíveis no sistema, além dos 10 estados saturados ... que definem a fila'. Seção 3.3: '1024 equações lineares (ou seja, uma para cada estado)'. Os 10 estados de fila ficaram fora do card por espaço."
+    },
+    {
+      "onde": "card 4",
+      "texto": "2 elevado a 10 = 1.024, e o modelo se comporta como uma fila com 10 atendentes.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "2^10 = 1.024. Teste independente, sem o hipercubo: uma fila M/M/10 com até 10 esperando, 5,4054 chamados/hora e 63 a 66 min por atendimento dá sistema vazio 0,003 e saturado 0,075 a 0,096; o artigo relata 0,003 e 0,09. Ocupação média de 0,57 a 0,59; o artigo, 0,58."
+    },
+    {
+      "onde": "card 5",
+      "texto": "209 chamados no pico, dez dias úteis de novembro, cinco regiões; lista de despacho com reserva; diferença de 0,7 minuto em relação aos 14,5 observados.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/bMBZ8TRYy36bS55zCPMxpcG/?lang=pt",
+      "resultado": "confirmada",
+      "como": "Seção 2.2: 'O mês sorteado foi novembro e dele, selecionou-se uma amostra de dez dias úteis'; 'Neste período, ocorreram 209 observações'. Seção 3.1: 'Se o primeiro servidor desta lista estiver disponível, ele é despachado ... caso contrário, o próximo'. Seção 3.5: 'este tempo foi calculado em 13,8 minutos, enquanto o valor observado na amostra foi de 14,5 minutos (diferença de 0,7 minutos...)'. O artigo chama o desvio de 4,5%; pela conta com os valores arredondados seria 4,8%, por isso o card usa os minutos."
+    },
+    {
+      "onde": "card 6",
+      "texto": "Com 6 das 8 básicas fora da base, viagem média de 13,6 para 11,4 min; tirar as 8, como a equipe sugeria, dá resultado pior, porque o centro também chama muito.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/bMBZ8TRYy36bS55zCPMxpcG/?lang=pt",
+      "resultado": "confirmada",
+      "como": "Tabela 14, linha Sistema: cenário 0 = 13,6; cenário 6 = 11,4 (redução de 16,2%; refeita: 2,2/13,6 = 16,2%). Seção 4.1: a descentralização de sete e a dos oito VSB's, 'conforme sugerido inicialmente pela equipe do SAMU-192', deram resultados 'sempre inferiores aos dos cenários 1 a 6 (isto se explica pelo fato de que a região Central é responsável pela segunda maior taxa de solicitações)'. O cenário original aparece como 13,8 na validação e 13,6 nas comparações; a seção 3.6 diz que os tempos de atendimento são recalibrados para os resultados da seção 4."
+    },
+    {
+      "onde": "card 7",
+      "texto": "Chamados básicos: oeste de 15,8 para 11,5 min, centro de 5,5 para 9,0 min (cenário original e cenário 6); o hipercubo avalia, não otimiza.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/bMBZ8TRYy36bS55zCPMxpcG/?lang=pt",
+      "resultado": "confirmada",
+      "como": "Tabela 15, conferida no PDF: OB 15,8 → 11,5; CB 5,5 → 9,0. Introdução: 'O hipercubo não é um modelo de otimização que determina uma configuração ótima para o sistema, mas fornece uma completa avaliação de desempenho de cada configuração sugerida'."
+    },
+    {
+      "onde": "card 8",
+      "texto": "Uma básica a mais: 10,3 min; duas básicas e uma avançada a mais: 7,9 min; o artigo não informa se algum cenário foi adotado.",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/bMBZ8TRYy36bS55zCPMxpcG/?lang=pt",
+      "resultado": "confirmada",
+      "como": "Tabela 14, linha Sistema: cenário 7 (um novo VSB) = 10,3; cenário 9 (dois novos VSB's e um novo VSA) = 7,9. Seção 4.2: os cenários 7 a 9 partem do cenário 6. Li as conclusões: falam em auxiliar decisões e em difundir a experiência na Rede Brasileira de Cooperação em Emergências, sem relatar mudança de bases em Campinas."
+    },
+    {
+      "onde": "card 9",
+      "texto": "Pesquisa Operacional, v. 24, n. 1, p. 39-71, 2004.",
+      "tipo": "fonte",
+      "fonte": "https://doi.org/10.1590/S0101-74382004000100004",
+      "resultado": "confirmada",
+      "como": "Metadados da página do SciELO: volume 24, páginas 39 a 71, 2004; rodapé do PDF: 'Pesquisa Operacional, v.24, n.1, p.39-71, Janeiro a Abril de 2004'. A capa corta o título (limite de 110 caracteres); o título inteiro vai no card 9."
+    },
+    {
+      "onde": "legenda",
+      "texto": "Autores da USP de São Carlos e da UFSCar; as ambulâncias básicas ficavam 63% do tempo ocupadas no pico; o modelo nasceu para o patrulhamento policial (Larson, 1974).",
+      "tipo": "fonte",
+      "fonte": "https://www.scielo.br/j/pope/a/bMBZ8TRYy36bS55zCPMxpcG/?lang=pt",
+      "resultado": "confirmada",
+      "como": "Afiliações: EESC-USP (Takeda e Widmer) e UFSCar (Morabito). Seção 3.5: 'Os VSB's ficam, em média, 63% do tempo ocupados' (resultado do modelo, período de pico). Introdução: 'desenvolvido por Larson (1974)'; 'A aplicação original do modelo hipercubo foi para o problema de patrulhamento policial'."
+    }
+  ]
+}

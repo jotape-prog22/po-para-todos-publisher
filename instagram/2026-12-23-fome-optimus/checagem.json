@@ -1,0 +1,67 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "card 1 (título)",
+      "texto": "Cesta otimizada poupou US$ 25 milhões à ONU (no Iraque, como diz o texto do card).",
+      "tipo": "fonte",
+      "fonte": "https://optimization-online.org/wp-content/uploads/2019/05/7198.pdf",
+      "resultado": "confirmada",
+      "como": "Li a versão aberta dos autores (manuscrito de 2019, Optimization Online), não o PDF final da revista. Seção 4.1: 'The optimized food basket was distributed throughout 2016 and 2017, representing total savings of more than 25M USD'; 'all savings result from changing the food basket'. O artigo diz 'mais de' 25 milhões; o título arredonda para baixo e a legenda traz o 'mais de'."
+    },
+    {
+      "onde": "card 1 (texto)",
+      "texto": "A ONU usa um modelo de otimização para montar a ajuda alimentar; ele decide o que comprar, de onde e por onde levar.",
+      "tipo": "fonte",
+      "fonte": "https://optimization-online.org/wp-content/uploads/2019/05/7198.pdf",
+      "resultado": "confirmada",
+      "como": "Resumo: 'a mixed integer linear programming model that simultaneously optimizes the food basket to be delivered, the sourcing plan, the routing plan, and the transfer modality'. A agência da ONU é o Programa Mundial de Alimentos (WFP), nomeado na legenda. O resumo da versão publicada (OpenAlex, DOI 10.1287/ijoo.2019.0047) repete a frase com 'delivery plan'."
+    },
+    {
+      "onde": "card 1 (texto)",
+      "texto": "No Iraque, a nova cesta custou 12% menos e perdeu só 3 das 1.844 quilocalorias por dia.",
+      "tipo": "fonte",
+      "fonte": "https://optimization-online.org/wp-content/uploads/2019/05/7198.pdf",
+      "resultado": "confirmada",
+      "como": "Seção 4.1: a cesta antiga tinha '1844 kilocalories (daily) at a cost of 13.13 USD per beneficiary per month'; a adotada tem '1841 kilocalories (only 3 kcal less) and 69% of the nutrient gap (same as BR4) at a cost of 11.54 USD per beneficiary per month (12% reduction)'. Os 12% aparecem também no resumo da versão publicada."
+    },
+    {
+      "onde": "card 1 e legenda",
+      "texto": "12% de redução; 3 quilocalorias a menos; 109 mil pessoas a mais.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "(13,13 − 11,54) / 13,13 = 12,1%. 1.844 − 1.841 = 3. Com 800.000 pessoas: 800.000 × 1,59 = US$ 1,27 milhão por mês (o artigo arredonda para 1,3); 1,27 milhão / 11,54 = 110 mil pessoas, coerente com as 109 mil do artigo. Em 24 meses a US$ 1,27 milhão daria cerca de US$ 30 milhões, coerente com \"mais de 25\"."
+    },
+    {
+      "onde": "legenda",
+      "texto": "O modelo é de programação linear inteira mista; as variáveis incluem gramas de cada alimento por pessoa e toneladas em cada trecho; as restrições cobrem nutrientes, capacidades e uma cesta aceitável.",
+      "tipo": "fonte",
+      "fonte": "https://optimization-online.org/wp-content/uploads/2019/05/7198.pdf",
+      "resultado": "confirmada",
+      "como": "Seção 3.1: 'Rk represents the gram per person per day of commodity k'; apêndice A: fluxos Fijkt em toneladas, restrições (16) a (25): nutrientes (22), capacidade de compra (18), de transporte (20) e de manuseio nos nós (21), limites mínimo e máximo por grupo de alimentos (Tabela 3, 'sensible food basket')."
+    },
+    {
+      "onde": "legenda",
+      "texto": "O WFP atende dezenas de milhões de pessoas por ano.",
+      "tipo": "fonte",
+      "fonte": "https://optimization-online.org/wp-content/uploads/2019/05/7198.pdf",
+      "resultado": "confirmada",
+      "como": "Introdução: 'In 2017, a total of 91.4 million people spread across 83 countries were reached directly by WFP assistance'."
+    },
+    {
+      "onde": "legenda",
+      "texto": "Com o mesmo dinheiro, dava para atender mais 109 mil pessoas por mês; a economia não veio do transporte.",
+      "tipo": "fonte",
+      "fonte": "https://optimization-online.org/wp-content/uploads/2019/05/7198.pdf",
+      "resultado": "confirmada",
+      "como": "Seção 4.1: 'could be used to supply an additional 109,000 (14%) beneficiaries with a FFP every month'; 'we did not identify any significant savings on the existing supply chain network'."
+    },
+    {
+      "onde": "legenda",
+      "texto": "A ferramenta se chama Optimus, já foi usada em 44 operações e ajudou o WFP a ganhar o Prêmio Franz Edelman de 2021.",
+      "tipo": "fonte",
+      "fonte": "https://innovation.wfp.org/project/optimus",
+      "resultado": "confirmada",
+      "como": "Página do WFP Innovation, lida inteira (atualizada em 08/04/2025): 'Optimus has already been used in 44 of WFP’s operations'; 'In 2021, Optimus helped WFP secure the Franz Edelman Award'. O artigo não usa o nome Optimus; a ligação vem da história igual nas duas fontes (protótipo de 2014 com Georgia Tech e Tilburg, coordenado por Koen Peters)."
+    }
+  ]
+}

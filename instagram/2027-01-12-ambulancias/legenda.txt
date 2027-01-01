@@ -1,0 +1,15 @@
+Todas as ambulâncias na mesma base ou espalhadas pela cidade? Um artigo fez essa conta com o SAMU de Campinas.
+
+Pela estimativa do modelo, as ambulâncias básicas passavam 63% do horário de pico ocupadas. Por isso não basta olhar o mapa e medir distâncias: é preciso saber com que chance a ambulância mais próxima está livre quando o telefone toca.
+
+É o que calcula o modelo hipercubo, criado por Richard Larson em 1974 para o patrulhamento policial. Renata Takeda e João Alexandre Widmer (USP São Carlos) e Reinaldo Morabito (UFSCar) o aplicaram com dados do próprio SAMU.
+
+Os números retratam Campinas no fim dos anos 1990, não o serviço de hoje. O método continua útil: comparar no papel antes de mudar uma base de lugar.
+
+✍️ Autores: Renata Algisi Takeda, João Alexandre Widmer, Reinaldo Morabito
+
+💾 Salve este post para ler depois · mais conteúdo no link da bio.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #TeoriaDasFilas #SAMU #Localizacao #SaudePublica #Otimização #UNIRIO

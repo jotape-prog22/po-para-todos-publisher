@@ -1,0 +1,59 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "card 1 (título)",
+      "texto": "A otimização tirou 50 ônibus escolares das ruas de Boston.",
+      "tipo": "fonte",
+      "fonte": "https://www.mit.edu/~dbertsim/papers/Optimization/Optimizing%20schools%E2%80%99%20start%20time%20and%20bus%20routes.pdf",
+      "resultado": "confirmada",
+      "como": "Li o texto completo (PDF na página de D. Bertsimas, MIT). Introdução: 'it allowed Boston Public Schools (BPS) to take 50 buses off the road and save almost $5 million in the fall of 2017 without increasing the average student's walking or riding times'. É resultado implantado, não simulação."
+    },
+    {
+      "onde": "card 1 (texto)",
+      "texto": "Antes as rotas eram feitas à mão; economia de cerca de US$ 5 milhões por ano; tempo médio de viagem dos alunos não aumentou.",
+      "tipo": "fonte",
+      "fonte": "https://www.mit.edu/~dbertsim/papers/Optimization/Optimizing%20schools%E2%80%99%20start%20time%20and%20bus%20routes.pdf",
+      "resultado": "confirmada",
+      "como": "Application in Boston: 'Before we started working with BPS, bus routes for 125 public schools and over 80 private and charter schools were computed and maintained manually'; 'the average student ride time stayed constant from 2016 to 2017 (around 23 min)'. Resumo: 'its implementation in Boston has led to $5 million in yearly savings'. A economia é estimativa do artigo; não conferi na contabilidade da rede."
+    },
+    {
+      "onde": "card 1 (fonte) e legenda",
+      "texto": "Dimitris Bertsimas, Arthur Delarue e Sébastien Martin, então no MIT; PNAS, 2019.",
+      "tipo": "fonte",
+      "fonte": "https://www.mit.edu/~dbertsim/papers/Optimization/Optimizing%20schools%E2%80%99%20start%20time%20and%20bus%20routes.pdf",
+      "resultado": "confirmada",
+      "como": "Cabeçalho do PDF: 'Operations Research Center, Massachusetts Institute of Technology'. PNAS v. 116, n. 13, p. 5943-5948, março de 2019, DOI 10.1073/pnas.1811462116 (DSpace@MIT e RePEc)."
+    },
+    {
+      "onde": "legenda",
+      "texto": "Etapas: alunos aos pontos com limite de caminhada, opções de rotas por escola, escolha conjunta para reaproveitar ônibus.",
+      "tipo": "fonte",
+      "fonte": "https://www.mit.edu/~dbertsim/papers/Optimization/Optimizing%20schools%E2%80%99%20start%20time%20and%20bus%20routes.pdf",
+      "resultado": "confirmada",
+      "como": "School Transportation: 'integer optimization formulation of the assignment problem with maximum walking distance constraints'; 'we use the single-school routing method to generate not one but several varied optimized routing scenarios for each school'; 'we jointly select one scenario for each school in a way that favors maximal reuse of buses from school to school'. 'What is optimal for one school may not be optimal for the entire system'."
+    },
+    {
+      "onde": "legenda",
+      "texto": "A solução do modelo usava 530 ônibus contra 650 da manual; a rede decidiu tirar só 50 no primeiro ano, para uma transição suave.",
+      "tipo": "fonte",
+      "fonte": "https://www.mit.edu/~dbertsim/papers/Optimization/Optimizing%20schools%E2%80%99%20start%20time%20and%20bus%20routes.pdf",
+      "resultado": "confirmada",
+      "como": "'we solved the Boston school bus routing problem using only 530 buses vs. 650 for the manual solution. This represents an 18% reduction'; 'To ensure a smooth transition, BPS decided to only take 50 buses off the road in the first year of implementation'."
+    },
+    {
+      "onde": "legenda",
+      "texto": "530 contra 650: 120 a menos.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "650 − 530 = 120; 120/650 = 18,5%, compatível com os 18% do artigo."
+    },
+    {
+      "onde": "legenda",
+      "texto": "Os novos horários de entrada das 125 escolas foram propostos e não implantados, por preocupação dos pais.",
+      "tipo": "fonte",
+      "fonte": "https://www.mit.edu/~dbertsim/papers/Optimization/Optimizing%20schools%E2%80%99%20start%20time%20and%20bus%20routes.pdf",
+      "resultado": "confirmada",
+      "como": "'Our STSP model was used by BPS to ... propose bell times for all 125 BPS schools. These start times have not been implemented yet due to parents concern with the magnitude of the change'. O que o comitê escolar aprovou por unanimidade em dezembro de 2017 foi a política de horários, não a execução deles. Situação até a publicação (2019); não verifiquei o que houve depois."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Vinte pessoas na sua frente. Dá pra saber quanto vai demorar?
+
+Dá, e a conta cabe na cabeça: conte quantas pessoas estão na sua frente e divida por quantas são atendidas em um minuto.
+
+Os números do vídeo são um exemplo: 20 pessoas na frente, 2 atendidas por minuto, 10 minutos de espera. É uma estimativa, e só vale enquanto o ritmo do atendimento se mantiver. Se um caixa fecha no meio, refaça a conta.
+
+Essa divisão vem da lei de Little, da teoria das filas. Ela liga três médias: quanta gente está na fila, quanta gente passa por minuto e quanto tempo cada pessoa espera. Serve para padaria, banco e pedágio.
+
+📲 Manda pra quem precisa ver isso · mais Pesquisa Operacional no canal, link na bio.
+
+🎙️ Personagens desenhados e vozes geradas por computador.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #LeiDeLittle #TeoriaDasFilas #Fila #Matematica #Otimização #UNIRIO

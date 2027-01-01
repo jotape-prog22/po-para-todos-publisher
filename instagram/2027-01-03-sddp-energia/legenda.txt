@@ -1,0 +1,17 @@
+Usar a água do reservatório hoje ou guardar para a seca? O método que ajuda a decidir nasceu no Brasil.
+
+Mario Pereira e Leontina Pinto assinaram o artigo de 1991 pela PUC-Rio. O método ficou conhecido como programação dinâmica dual estocástica (SDDP, na sigla em inglês). A água não tem preço de mercado, mas tem valor: cada metro cúbico guardado pode evitar queimar combustível depois. O método calcula esse valor da água.
+
+A conta boa equilibra os dois lados: usa-se água até que o valor dela se iguale ao custo da térmica mais cara em uso.
+
+Segundo Pereira, o SDDP já é aplicado em mais de 70 países. O artigo original é pago. Este post se baseia em uma resenha dele, em uma palestra do autor e em estudos abertos sobre o sistema brasileiro.
+
+No canal, as aulas de dualidade explicam de onde vem esse valor da água.
+
+✍️ Autores: Mario V. F. Pereira, Leontina M. V. G. Pinto
+
+💾 Salve este post para ler depois · mais conteúdo no link da bio.
+
+📚 PO para Todos — projeto de extensão da UNIRIO que leva Pesquisa Operacional a todo mundo.
+
+#PesquisaOperacional #PO #ProgramacaoDinamica #EnergiaEletrica #OtimizacaoEstocastica #Dualidade #Otimização #UNIRIO

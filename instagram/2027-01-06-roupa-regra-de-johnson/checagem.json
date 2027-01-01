@@ -1,0 +1,63 @@
+{
+  "afirmacoes": [
+    {
+      "onde": "planos 2, 3, 4 e 6",
+      "texto": "Uniforme 60/20, camisetas 40/40, toalhas 20/60 (lavar/secar, em min).",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Números de exemplo da história, ditos como exemplo na legenda. Conferi que as fichas, os blocos das máquinas e a regra usam os mesmos seis valores."
+    },
+    {
+      "onde": "plano 3",
+      "texto": "Uniforme primeiro (uniforme, camisetas, toalhas): a secadora passa uma hora parada, esperando; tudo leva 3h20.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Simulação: lava até 60, 100 e 120; seca 60-80, 100-140 e 140-200 = 200 min = 3h20. A hora da fala é a espera inicial, de 0 a 60, o bloco vermelho '1 HORA PARADA'. Há ainda uma segunda espera, de 80 a 100, que a tela mostra apagada com '20'; a fala continua verdadeira porque fala da espera pelo uniforme. Segundo caminho, maior soma 'lava até k, seca de k em diante': também 200."
+    },
+    {
+      "onde": "plano 4",
+      "texto": "Toalha primeiro (toalhas, camisetas, uniforme): a secadora começa aos 20 min, o resto vai lavando enquanto ela trabalha e tudo leva 2h20.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "Simulação: lava até 20, 60 e 120; seca 20-80, 80-120 e 120-140 = 140 min = 2h20, com uma só espera da secadora, de 0 a 20. As camisetas e o uniforme lavam de 20 a 120, todo esse tempo com a secadora ligada. Segundo caminho (maior soma) dá 140. A diferença de espera, 80 − 20 = 60 min, bate com a hora ganha."
+    },
+    {
+      "onde": "planos 1, 4, 5 e 8",
+      "texto": "Uma hora a menos, só trocando a ordem.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "200 − 140 = 60 min. Enumerei as 6 ordens por simulação e pela maior soma: 140, 160, 160, 180, 180 e 200. O mínimo é 2h20, só na ordem toalhas, camisetas, uniforme. A hora é a diferença entre a pior ordem (a dos cestos do plano 1) e a melhor; de uma ordem intermediária o ganho seria de 20 ou 40 min. Mesmo com ordens diferentes em cada máquina (36 combinações), o mínimo continua 140."
+    },
+    {
+      "onde": "plano 6",
+      "texto": "É a regra de Johnson: quem lava rápido vai primeiro; quem seca rápido, por último.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "Li o material de aula hospedado na NYU (página do Pinedo): primeiro vão os trabalhos com p1 < p2, em ordem crescente de p1; depois os com p1 ≥ p2, em ordem decrescente de p2; o resultado é ótimo para duas máquinas. Aplicada aqui: toalhas, camisetas, uniforme. A fala resume a regra.",
+      "fonte": "https://web-static.stern.nyu.edu/om/faculty/pinedo/scheduling/shakhlevich/handout08.pdf"
+    },
+    {
+      "onde": "plano 8",
+      "texto": "Em duas etapas, quem é rápido na primeira começa e quem é rápido na segunda fica pro fim.",
+      "tipo": "conta",
+      "resultado": "confirmada",
+      "como": "É a regra de Johnson em linguagem simples, a mesma do plano 6. A regra completa manda procurar o menor tempo que resta: se é da 1ª etapa, a tarefa entra no começo; se é da 2ª, no fim. Testada em 4.000 casos sorteados de 5 tarefas contra todas as 120 ordens: deu o ótimo em todos. A fala não diz o critério quando uma tarefa é rápida nas duas."
+    },
+    {
+      "onde": "legenda",
+      "texto": "A regra de Johnson é de 1954.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "O mesmo material diz: 'It was first presented in 1954 and is usually considered as the first result of scheduling theory'. Não abri o artigo original de S. M. Johnson.",
+      "fonte": "https://web-static.stern.nyu.edu/om/faculty/pinedo/scheduling/shakhlevich/handout08.pdf"
+    },
+    {
+      "onde": "legenda",
+      "texto": "Vale para tarefas que passam por duas máquinas, sempre na mesma sequência.",
+      "tipo": "fonte",
+      "resultado": "confirmada",
+      "como": "É a definição do problema F2||Cmax no material lido: todos os trabalhos passam pelas máquinas na mesma sequência, e o algoritmo de Johnson minimiza o tempo total.",
+      "fonte": "https://web-static.stern.nyu.edu/om/faculty/pinedo/scheduling/shakhlevich/handout08.pdf"
+    }
+  ]
+}
